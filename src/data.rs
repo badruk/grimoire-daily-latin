@@ -63,10 +63,10 @@ mod tests {
 
     #[test]
     fn every_passage_has_all_its_parts() {
-        let mut firsts = std::collections::HashSet::new();
+        let mut texts = std::collections::HashSet::new();
         for t in 0..TOPICS {
             for l in 0..LEVELS {
-                assert!(passages(t, l).len() >= 60, "{t} {l}");
+                assert_eq!(passages(t, l).len(), 365, "{t} {l}");
                 for p in passages(t, l) {
                     for part in [Part::Latin, Part::Words, Part::Hint, Part::Translation] {
                         assert!(!p.part(part).is_empty(), "{} {part:?}", p.source);
@@ -74,11 +74,11 @@ mod tests {
                     assert_eq!(p.part(Part::Translation).len(), 1, "{}", p.source);
                     assert!(p.part(Part::Words).iter().all(|w| w.contains(':')), "{}", p.source);
                     assert!(p.body.lines().all(|l| l.starts_with(['q', 'l', 'h', 't'])), "{}", p.source);
-                    assert!(firsts.insert(p.part(Part::Latin)[0]), "{} is there twice", p.source);
+                    assert!(texts.insert(p.part(Part::Latin)), "{} is there twice", p.source);
                 }
             }
         }
-        assert_eq!(firsts.len(), 365);
+        assert_eq!(texts.len(), 6 * 365);
     }
 
     #[test]
