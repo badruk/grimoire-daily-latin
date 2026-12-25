@@ -66,7 +66,7 @@ mod tests {
         let mut firsts = std::collections::HashSet::new();
         for t in 0..TOPICS {
             for l in 0..LEVELS {
-                assert_eq!(passages(t, l).len(), 12, "{t} {l}");
+                assert!(passages(t, l).len() >= 60, "{t} {l}");
                 for p in passages(t, l) {
                     for part in [Part::Latin, Part::Words, Part::Hint, Part::Translation] {
                         assert!(!p.part(part).is_empty(), "{} {part:?}", p.source);
@@ -78,13 +78,15 @@ mod tests {
                 }
             }
         }
+        assert_eq!(firsts.len(), 365);
     }
 
     #[test]
     fn no_repeat_until_the_list_ends() {
-        let ids: std::collections::HashSet<_> = (20_000..20_012).map(|d| of_day(1, 0, d).body).collect();
-        assert_eq!(ids.len(), 12);
-        assert_eq!(of_day(1, 0, 20_000).body, of_day(1, 0, 20_012).body);
+        let n = passages(1, 0).len() as i64;
+        let ids: std::collections::HashSet<_> = (20_000..20_000 + n).map(|d| of_day(1, 0, d).body).collect();
+        assert_eq!(ids.len() as i64, n);
+        assert_eq!(of_day(1, 0, 20_000).body, of_day(1, 0, 20_000 + n).body);
     }
 
     #[test]

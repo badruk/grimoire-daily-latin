@@ -49,11 +49,17 @@ pub fn draw(k: &mut impl Kit, c: &mut Cache, m: &mut Model, w: i32, h: i32) {
     }
     y += chip_h + half;
 
-    let p = of_day(m.topic, m.level, m.day);
-    let (year, month, day) = civil(m.day);
+    let p = of_day(m.topic, m.level, m.day());
+    let (year, month, day) = civil(m.day());
     let month = MONTHS[month - 1];
-    k.text(x, y, inner, f.small, &format!("{day} {month} {year}"), ROLE_SMALL, TONE_MUTED);
-    y += f.small;
+    let side = chip_h * 5 / 4;
+    k.chip(HIT_DAY_BACK, x, y, side, chip_h, "<", false);
+    k.chip(HIT_DAY_ON, x + inner - side, y, side, chip_h, ">", false);
+    let date = format!("{day} {month} {year}");
+    // away from today, the date is a button back to it
+    let label = if m.shift == 0 { format!("{}, {date}", "Oggi") } else { date };
+    k.chip(HIT_TODAY, x + side + half, y, inner - 2 * (side + half), chip_h, &label, m.shift != 0);
+    y += chip_h + half;
     k.text(x, y, inner, f.small, p.source, ROLE_CAPTION, 0);
     y += f.small + half;
     k.divider(x, y, inner);
@@ -66,7 +72,7 @@ pub fn draw(k: &mut impl Kit, c: &mut Cache, m: &mut Model, w: i32, h: i32) {
         k.button(HIT_WORDS + i as i32, cx, buttons, cw, button_h, s, style);
     }
 
-    let key = (m.day, m.topic, m.level, m.open, inner);
+    let key = (m.day(), m.topic, m.level, m.open, inner);
     if c.text.as_ref().map(|t| t.0) != Some(key) {
         // a verse too long for the width goes on further in
         let hang = if m.topic == 1 { f.body } else { 0 };
@@ -192,7 +198,7 @@ mod tests {
                     for d in 0..passages(topic, level).len() as i64 {
                         for open in [None, Some(HIT_WORDS), Some(HIT_HINT), Some(HIT_TRANSLATION)] {
                             let mut m = Model::new(&[1, topic as u8, level as u8]);
-                            m.set_day(d);
+                            m.set_today(d);
                             open.map(|id| m.tap(id));
                             let mut c = Cache::default();
                             loop {

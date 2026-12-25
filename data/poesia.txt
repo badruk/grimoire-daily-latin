@@ -1,99 +1,34 @@
 @poesia facile
-#phi0472|Catullo, 85
-qOdi et amo. Quare id faciam fortasse requiris.
-qNescio, sed fieri sentio et excrucior.
-lodi, odisti, odisse: odiare
-lquare: perché
-lrequiro 3: chiedere
-lfio, fis, factus sum, fieri: accadere
-lexcrucio 1: mettere in croce, tormentare
-hOdi è un perfetto con valore di presente.
-hQuare faciam è interrogativa indiretta: per questo il congiuntivo.
-hFieri è infinitiva retta da sentio: "sento che accade".
-tOdio e amo. Forse chiedi perché io lo faccia. Non lo so, ma sento che accade, e mi tormento.
-#phi1294|Marziale, Epigrammi 1, 32
-qNon amo te, Sabidi, nec possum dicere quare:
-qHoc tantum possum dicere, non amo te.
-lquare: perché
-ltantum: soltanto
-hSabidi è vocativo di Sabidius.
-hHoc anticipa le ultime parole: "questo soltanto: ...".
-tNon ti amo, Sabidio, e non so dire perché: questo soltanto posso dire, non ti amo.
-#phi1294|Marziale, Epigrammi 1, 47
-qNuper erat medicus, nunc est vispillo Diaulus:
-qQuod vispillo facit, fecerat et medicus.
-lnuper: poco fa
-lvispillo, -onis m.: becchino
-hMedicus e vispillo sono nomi del predicato; il soggetto è Diaulus.
-hEt nel secondo verso vale etiam: "anche". Fecerat è piuccheperfetto: "aveva già fatto".
-tPoco fa Diaulo era medico, ora è becchino: quello che fa da becchino, lo faceva già da medico.
-#phi1294|Marziale, Epigrammi 1, 10
-qPetit Gemellus nuptias Maronillae
-qEt cupit et instat et precatur et donat.
-qAdeone pulchra est? Immo foedius nil est.
-qQuid ergo in illa petitur et placet? Tussit.
-lnuptiae, -arum f.: nozze
-linsto 1: insistere
-lprecor 1: pregare
-ladeo: a tal punto
-lfoedus, -a, -um: brutto
-ltussio 4: tossire
-hAdeone = adeo + -ne interrogativo. Foedius è comparativo neutro con nil.
-hLa battuta è nell'ultima parola: la donna è malata, e Gemello punta all'eredità.
-tGemello vuole sposare Maronilla: la desidera, insiste, prega, fa regali. È così bella? Anzi, non c'è nulla di più brutto. Che cosa cerca allora, che cosa gli piace in lei? Tossisce.
-#phi1294|Marziale, Epigrammi 2, 38
-qQuid mihi reddat ager quaeris, Line, Nomentanus?
-qHoc mihi reddit ager: te, Line, non video.
-lreddo 3: rendere, fruttare
-lager, agri m.: campo, podere
-lNomentanus, -a, -um: di Nomento (città vicina a Roma)
-hOrdina: quaeris quid mihi reddat ager Nomentanus. Reddat è congiuntivo di interrogativa indiretta.
-hLine è vocativo di Linus.
-tMi chiedi, Lino, che cosa mi renda il podere di Nomento? Ecco che cosa mi rende: non vedo te, Lino.
-#phi1294|Marziale, Epigrammi 5, 43
-qThais habet nigros, niveos Laecania dentes.
-qQuae ratio est? Emptos haec habet, illa suos.
-lniveus, -a, -um: bianco come neve
-lratio, -onis f.: motivo
+#phi1294|Marziale, Epigrammi 5, 58, 7-8
+qCras vives? Hodie iam vivere, Postume, serum est:
+qIlle sapit, quisquis, Postume, vixit heri.
+lcras: domani
+lserus, -a, -um: tardivo
+lsapio 3: essere saggio
+lheri: ieri
+hVivere è il soggetto di serum est: "vivere oggi è già tardi".
+hOrdina: ille, quisquis vixit heri, sapit.
+tVivrai domani? Vivere oggi, Postumo, è già tardi: è saggio, Postumo, chi è vissuto ieri.
+#stoa0045|Ausonio, Epigrammi 7
+qEmptis quod libris tibi bibliotheca referta est,
+qdoctum et grammaticum te, Philomuse, putas?
 lemo 3, emi, emptum: comprare
-hDentes è in comune: nigros (dentes) habet Thais, niveos dentes Laecania.
-hHaec è la più vicina (Lecania), illa la più lontana (Taide).
-tTaide ha i denti neri, Lecania li ha bianchi come neve. Qual è il motivo? Questa li ha comprati, quella ha i suoi.
-#phi1294|Marziale, Epigrammi 7, 3
-qCur non mitto meos tibi, Pontiliane, libellos?
-qNe mihi tu mittas, Pontiliane, tuos.
-lcur: perché
-llibellus, -i m.: libretto
-hMeos... libellos: aggettivo e nome sono lontani tra loro.
-hNe mittas risponde alla domanda ed è finale negativa: "perché tu non mandi".
-tPerché non ti mando i miei libretti, Pontiliano? Perché tu, Pontiliano, non mi mandi i tuoi.
-#phi1294|Marziale, Epigrammi 12, 46
-qDifficilis facilis, iucundus acerbus es idem:
-qNec tecum possum vivere, nec sine te.
-lfacilis, -e: (di persona) accomodante
-liucundus, -a, -um: piacevole
-lacerbus, -a, -um: aspro
-hIdem è nominativo e unisce gli opposti: "sei, tu stesso, nello stesso tempo".
-hTecum = cum te.
-tSei insieme difficile e accomodante, piacevole e aspro: non posso vivere né con te né senza di te.
-#phi1294|Marziale, Epigrammi 1, 38
-qQuem recitas meus est, o Fidentine, libellus:
-qSed male cum recitas, incipit esse tuus.
-lrecito 1: leggere in pubblico
-llibellus, -i m.: libretto
-lincipio 3: cominciare
-hOrdina: libellus, quem recitas, meus est.
-hCum con l'indicativo è temporale: "quando".
-tIl libretto che leggi in pubblico, Fidentino, è mio; ma quando lo leggi male comincia a essere tuo.
-#phi1294|Marziale, Epigrammi 5, 81
-qSemper pauper eris, si pauper es, Aemiliane.
-qDantur opes nullis nunc nisi divitibus.
-lpauper, -eris: povero
-lopes, -um f. pl.: ricchezze
-ldives, -itis: ricco
-hNullis... nisi: "a nessuno se non", cioè "soltanto a". Sono dativi.
-hDantur è presente passivo; il soggetto è opes.
-tSarai sempre povero, se sei povero, Emiliano: oggi le ricchezze si danno soltanto ai ricchi.
+lrefertus, -a, -um (+ ablativo): pieno zeppo di
+lgrammaticus, -i m.: maestro di lettere, studioso
+lputo 1: credere
+hQuod è causale: "poiché". Emptis va con libris, retto da referta.
+hTibi è dativo di possesso: "la tua biblioteca". Doctum et grammaticum sono predicativi di te.
+hPhilomusus in greco significa "amico delle Muse".
+tPoiché hai la biblioteca piena zeppa di libri comprati, ti credi dotto e maestro di lettere, Filomuso?
+#phi1294|Marziale, Epigrammi 12, 80
+qNe laudet dignos, laudat Callistratus omnes.
+qCui malus est nemo, quis bonus esse potest?
+ldignus, -a, -um: degno, meritevole
+llaudo 1: lodare
+lnemo: nessuno
+hNe laudet è finale negativa: "per non lodare".
+hCui è dativo di giudizio: "agli occhi di uno per il quale nessuno è cattivo".
+tPer non lodare chi lo merita, Callistrato loda tutti. Per chi nessuno è cattivo, chi può essere buono?
 #phi0975|Fedro, Favole 1, 7
 qPersonam tragicam forte vulpes viderat:
 q"O quanta species", inquit, "cerebrum non habet!"
@@ -108,6 +43,530 @@ hPersona non è "persona": è la maschera del teatro.
 hQuibus è dativo e vale per tribuit e per abstulit: "a cui diede... e tolse".
 hTra i due verbi c'è asindeto: in italiano serve un "ma".
 tUna volpe aveva visto per caso una maschera da tragedia: "Che grande bellezza", disse, "ma non ha cervello!". Questo è detto per quelli a cui la Fortuna ha concesso onore e gloria, ma ha tolto il buon senso.
+#phi1294|Marziale, Epigrammi 7, 3
+qCur non mitto meos tibi, Pontiliane, libellos?
+qNe mihi tu mittas, Pontiliane, tuos.
+lcur: perché
+llibellus, -i m.: libretto
+hMeos... libellos: aggettivo e nome sono lontani tra loro.
+hNe mittas risponde alla domanda ed è finale negativa: "perché tu non mandi".
+tPerché non ti mando i miei libretti, Pontiliano? Perché tu, Pontiliano, non mi mandi i tuoi.
+#phi0959|Ovidio, Fasti 1, 493-494
+qOmne solum forti patria est, ut piscibus aequor,
+qut volucri, vacuo quicquid in orbe patet.
+lsolum, -i n.: suolo, terra
+laequor, -oris n.: mare
+lvolucris, -is f.: uccello
+lvacuus, -a, -um: vuoto
+lpateo 2: aprirsi, estendersi
+hForti, piscibus e volucri sono dativi: "per il forte".
+hUt è comparativo: "come". Ordina: quicquid patet in vacuo orbe.
+hSono parole di conforto a Evandro, che va in esilio.
+tPer l'uomo forte ogni terra è patria, come per i pesci il mare, come per l'uccello tutto lo spazio che si apre nel vuoto del mondo.
+#phi1294|Marziale, Epigrammi 2, 58
+qPexatus pulchre rides mea, Zoile, trita.
+qSunt haec trita quidem, Zoile, sed mea sunt.
+lpexatus, -a, -um: vestito di stoffa nuova, ancora con il pelo
+lrideo 2: (con accusativo) deridere
+ltritus, -a, -um: logoro, consumato
+lquidem: certo, è vero
+hMea trita è neutro plurale: "i miei panni logori".
+hLa battuta è in mea: quelli di Zoilo non sono suoi, perché non li ha pagati.
+tTu, Zoilo, ben vestito di stoffa nuova, deridi i miei panni logori. Certo, Zoilo, sono logori, ma sono miei.
+#phi0975|Fedro, Favole 1, prologo 1-4
+qAesopus auctor quam materiam repperit,
+qHanc ego polivi versibus senariis.
+qDuplex libelli dos est: quod risum movet
+qEt quod prudenti vitam consilio monet.
+lauctor, -oris m.: inventore, iniziatore
+lreperio 4, repperi, repertum: trovare
+lpolio 4: levigare, rifinire
+ldos, dotis f.: dote, pregio
+lmoneo 2: ammonire, guidare
+hOrdina: ego polivi hanc materiam, quam Aesopus auctor repperit.
+hI due quod sono dichiarativi: "il fatto che". Prudenti va con consilio.
+hI senari sono i versi usati da Fedro, vicini al parlato.
+tLa materia che trovò Esopo, l'inventore, io l'ho rifinita in versi senari. Doppio è il pregio del libretto: muove il riso e con saggi consigli guida la vita.
+#phi1294|Marziale, Epigrammi 12, 46
+qDifficilis facilis, iucundus acerbus es idem:
+qNec tecum possum vivere, nec sine te.
+lfacilis, -e: (di persona) accomodante
+liucundus, -a, -um: piacevole
+lacerbus, -a, -um: aspro
+hIdem è nominativo e unisce gli opposti: "sei, tu stesso, nello stesso tempo".
+hTecum = cum te.
+tSei insieme difficile e accomodante, piacevole e aspro: non posso vivere né con te né senza di te.
+#phi0472|Catullo, 85
+qOdi et amo. Quare id faciam fortasse requiris.
+qNescio, sed fieri sentio et excrucior.
+lodi, odisti, odisse: odiare
+lquare: perché
+lrequiro 3: chiedere
+lfio, fis, factus sum, fieri: accadere
+lexcrucio 1: mettere in croce, tormentare
+hOdi è un perfetto con valore di presente.
+hQuare faciam è interrogativa indiretta: per questo il congiuntivo.
+hFieri è infinitiva retta da sentio: "sento che accade".
+tOdio e amo. Forse chiedi perché io lo faccia. Non lo so, ma sento che accade, e mi tormento.
+#phi1294|Marziale, Epigrammi 1, 63
+qUt recitem tibi nostra rogas epigrammata. Nolo.
+qNon audire, Celer, sed recitare cupis.
+lrecito 1: leggere in pubblico
+lrogo 1: chiedere
+lnolo, non vis, nolui, nolle: non volere
+hOrdina: rogas ut recitem tibi nostra epigrammata.
+hNostra vale mea. Audire e recitare dipendono entrambi da cupis.
+hLa battuta: Celere spera di poter leggere a sua volta i propri versi.
+tMi chiedi di leggerti i miei epigrammi. Non voglio. Tu non desideri ascoltare, Celere, ma leggere.
+#phi0975|Fedro, Favole 4, 23
+qMons parturibat, gemitus immanes ciens,
+qEratque in terris maxima exspectatio.
+qAt ille murem peperit. Hoc scriptum est tibi,
+qQui, magna cum minaris, extricas nihil.
+lparturio 4: avere le doglie
+lcieo 2: (qui) emettere
+lmus, muris m.: topo
+lpario 3, peperi, partum: partorire
+lminor 1: minacciare
+lextrico 1: portare a termine, combinare
+hParturibat = parturiebat. Ciens è participio presente con oggetto gemitus immanes.
+hTibi: "per te". Cum minaris: cum con l'indicativo, "quando minacci"; magna è neutro plurale.
+tUn monte aveva le doglie, emettendo gemiti spaventosi, e sulla terra c'era un'attesa grandissima. Ma quello partorì un topo. Questo è scritto per te, che, quando minacci grandi cose, non combini nulla.
+#phi1294|Marziale, Epigrammi 2, 38
+qQuid mihi reddat ager quaeris, Line, Nomentanus?
+qHoc mihi reddit ager: te, Line, non video.
+lreddo 3: rendere, fruttare
+lager, agri m.: campo, podere
+lNomentanus, -a, -um: di Nomento (città vicina a Roma)
+hOrdina: quaeris quid mihi reddat ager Nomentanus. Reddat è congiuntivo di interrogativa indiretta.
+hLine è vocativo di Linus.
+tMi chiedi, Lino, che cosa mi renda il podere di Nomento? Ecco che cosa mi rende: non vedo te, Lino.
+#phi0975|Fedro, Favole 3, 14, 10-13
+qCito rumpes arcum, semper si tensum habueris;
+qAt si laxaris, cum voles, erit utilis.
+qSic lusus animo debent aliquando dari,
+qAd cogitandum melior ut redeat tibi.
+lcito: presto
+ltendo 3, tetendi, tensum: tendere
+llaxo 1: allentare
+llusus, -us m.: gioco, svago
+laliquando: ogni tanto
+hHabueris e laxaris (= laxaveris) sono futuri anteriori.
+hLusus è nominativo plurale, soggetto di debent; dari è infinito passivo.
+hOrdina: ut (animus) redeat tibi melior ad cogitandum. È una finale.
+tRomperai presto l'arco, se lo terrai sempre teso; ma se lo allenterai, quando vorrai sarà utile. Così ogni tanto bisogna concedere degli svaghi alla mente, perché ti ritorni migliore per pensare.
+#phi1294|Marziale, Epigrammi 1, 91
+qCum tua non edas, carpis mea carmina, Laeli.
+qCarpere vel noli nostra vel ede tua.
+ledo 3, edidi, editum: pubblicare
+lcarpo 3: (qui) criticare
+lvel... vel: o... o
+hCum edas: cum e congiuntivo con valore avversativo, "mentre non pubblichi".
+hNoli + infinito è l'imperativo negativo. Laeli è vocativo di Laelius.
+tNon pubblichi i tuoi versi, Lelio, e critichi i miei. O smetti di criticare i miei, o pubblica i tuoi.
+#phi0975|Fedro, Favole 1, 10, 1-2
+qQuicumque turpi fraude semel innotuit,
+qEtiam si verum dicit, amittit fidem.
+lfraus, fraudis f.: inganno
+lsemel: una volta sola
+linnotesco 3, innotui: farsi conoscere
+lfides, -ei f.: (qui) credibilità
+hQuicumque è relativo indefinito: "chiunque". Turpi va con fraude, ablativo di causa.
+hEtiam si con l'indicativo è concessiva: "anche se".
+tChiunque si è fatto conoscere anche una sola volta per un turpe inganno, anche se dice la verità, non è più creduto.
+#phi1294|Marziale, Epigrammi 11, 67
+qNil mihi das vivus; dicis post fata daturum.
+qSi non es stultus, scis, Maro, quid cupiam.
+lvivus, -a, -um: vivo
+lfatum, -i n.: destino, morte
+lstultus, -a, -um: sciocco
+hVivus è predicativo del soggetto: "da vivo".
+hDaturum: sottintendi te... esse, infinito futuro retto da dicis.
+hQuid cupiam è interrogativa indiretta al congiuntivo.
+tDa vivo non mi dai nulla; dici che mi darai dopo la morte. Se non sei sciocco, Marone, sai che cosa desidero.
+#stoa0045|Ausonio, Epigrammi 15
+qIncipe: dimidium facti est coepisse, superfit
+qdimidium: rursum hoc incipe et efficies.
+lincipio 3: cominciare
+ldimidium, -i n.: metà
+lcoepi, coepisse: avere cominciato
+lsuperfio, superfieri: restare, avanzare
+lrursum: di nuovo
+lefficio 3: portare a termine
+hCoepisse è infinito perfetto, soggetto di est: "avere cominciato è metà dell'opera".
+hFacti è genitivo di factum, "azione". Hoc è la metà che resta.
+tComincia: avere cominciato è metà dell'opera. Ne resta metà: comincia di nuovo questa e finirai.
+#phi1294|Marziale, Epigrammi 1, 32
+qNon amo te, Sabidi, nec possum dicere quare:
+qHoc tantum possum dicere, non amo te.
+lquare: perché
+ltantum: soltanto
+hSabidi è vocativo di Sabidius.
+hHoc anticipa le ultime parole: "questo soltanto: ...".
+tNon ti amo, Sabidio, e non so dire perché: questo soltanto posso dire, non ti amo.
+#phi0975|Fedro, Favole 4, 3
+qFame coacta vulpes alta in vinea
+qUvam appetebat summis saliens viribus;
+qQuam tangere ut non potuit, discedens ait:
+q"Nondum matura est; nolo acerbam sumere."
+qQui facere quae non possunt verbis elevant,
+qAscribere hoc debebunt exemplum sibi.
+lcogo 3, coegi, coactum: costringere
+lappeto 3: cercare di prendere
+lsalio 4: saltare
+lacerbus, -a, -um: acerbo
+lelevo 1: (qui) sminuire
+lascribo 3: attribuire, riferire
+hFame è ablativo di causa efficiente retto da coacta.
+hQuam è nesso relativo: "e questa". Ut con l'indicativo è temporale: "quando".
+hOrdina: (ii) qui verbis elevant (ea) quae facere non possunt.
+tUna volpe, spinta dalla fame, in un'alta vigna cercava di prendere dell'uva saltando con tutte le forze; quando non riuscì a toccarla, disse andandosene: "Non è ancora matura; non voglio prenderla acerba". Chi sminuisce a parole ciò che non può fare dovrà riferire a sé questo esempio.
+#phi1294|Marziale, Epigrammi 1, 33
+qAmissum non flet cum sola est Gellia patrem,
+qSi quis adest, iussae prosiliunt lacrimae.
+qNon luget quisquis laudari, Gellia, quaerit,
+qIlle dolet vere, qui sine teste dolet.
+lamitto 3, amisi, amissum: perdere
+lfleo 2: piangere
+lprosilio 4: balzare fuori, sgorgare
+llugeo 2: essere in lutto
+ltestis, -is m.: testimone
+hAmissum... patrem: participio e nome incorniciano il verso.
+hCum con l'indicativo è temporale. Si quis = si aliquis.
+hIussae: "comandate". Laudari è infinito passivo retto da quaerit.
+tGellia non piange il padre perduto quando è sola; se c'è qualcuno, le lacrime sgorgano a comando. Non è in lutto, Gellia, chi cerca di essere lodato: soffre davvero chi soffre senza testimoni.
+#stoa0045|Ausonio, Epigrammi 14
+qQui laqueum collo nectebat, repperit aurum
+qthesaurique loco deposuit laqueum.
+llaqueus, -i m.: laccio, cappio
+lnecto 3: legare, annodare
+lreperio 4, repperi, repertum: trovare
+lthesaurus, -i m.: tesoro
+ldepono 3, deposui, depositum: deporre
+hDavanti a repperit sottintendi is. Collo è dativo: "al collo".
+hNectebat: l'imperfetto indica un'azione in corso, "si stava legando".
+hThesauri loco: "al posto del tesoro". Loco è ablativo.
+tUno che si stava legando un cappio al collo trovò dell'oro, e al posto del tesoro lasciò il cappio.
+#phi1294|Marziale, Epigrammi 1, 38
+qQuem recitas meus est, o Fidentine, libellus:
+qSed male cum recitas, incipit esse tuus.
+lrecito 1: leggere in pubblico
+llibellus, -i m.: libretto
+lincipio 3: cominciare
+hOrdina: libellus, quem recitas, meus est.
+hCum con l'indicativo è temporale: "quando".
+tIl libretto che leggi in pubblico, Fidentino, è mio; ma quando lo leggi male comincia a essere tuo.
+#stoa0045|Ausonio, Epigrammi 17
+qSi bene quid facias, facias cito. Nam cito factum
+qgratum erit. Ingratum gratia tarda facit.
+lcito: presto, in fretta
+lgratus, -a, -um: gradito
+lingratus, -a, -um: sgradito
+lgratia, -ae f.: favore, gentilezza
+ltardus, -a, -um: lento
+hSi quid = si aliquid. Il secondo facias è congiuntivo esortativo: "fallo".
+hFactum è participio: "ciò che è fatto". Gratia tarda è soggetto di facit; ingratum è predicativo dell'oggetto sottinteso.
+tSe fai qualcosa di bene, fallo presto: ciò che è fatto presto sarà gradito. Un favore lento a venire rende sgradito il beneficio.
+#phi1294|Marziale, Epigrammi 3, 9
+qVersiculos in me narratur scribere Cinna.
+qNon scribit, cuius carmina nemo legit.
+lversiculus, -i m.: versucolo, verso da poco
+lin (+ accusativo): (qui) contro
+lnarro 1: raccontare, dire
+hNarratur è costruzione personale: Cinna narratur scribere, "si dice che Cinna scriva".
+hDavanti a cuius sottintendi is: "non scrive colui di cui...".
+tSi dice che Cinna scriva versucoli contro di me. Non scrive colui di cui nessuno legge le poesie.
+#phi0975|Fedro, Favole 1, 13, 1-2
+qQui se laudari gaudet verbis subdolis,
+qFere dat poenas turpi paenitentia.
+lgaudeo 2, gavisus sum: rallegrarsi, godere
+lsubdolus, -a, -um: ingannevole
+lfere: quasi sempre
+lpoenas do 1: pagare la pena
+hÈ la morale del corvo e della volpe. Davanti a dat sottintendi is.
+hSe laudari è infinitiva passiva retta da gaudet: "di essere lodato".
+hTurpi va con paenitentia, ablativo.
+tChi gode di essere lodato con parole ingannevoli, quasi sempre ne paga la pena con un vergognoso pentimento.
+#phi1294|Marziale, Epigrammi 2, 20
+qCarmina Paulus emit, recitat sua carmina Paulus.
+qNam quod emas, possis iure vocare tuum.
+lemo 3, emi, emptum: comprare
+lrecito 1: leggere in pubblico
+liure: a buon diritto
+hIl "tu" di emas e possis è generico: "ciò che uno compra". Possis è congiuntivo potenziale.
+hTuum è predicativo: "chiamare tuo".
+tPaolo compra poesie, Paolo legge in pubblico le sue poesie. Infatti ciò che compri, puoi chiamarlo tuo a buon diritto.
+#phi0975|Fedro, Favole 1, 4
+qAmittit merito proprium qui alienum adpetit.
+qCanis per flumen carnem cum ferret natans,
+qLympharum in speculo vidit simulacrum suum,
+qAliamque praedam ab altero ferri putans
+qEripere voluit; verum decepta aviditas
+qEt quem tenebat ore dimisit cibum,
+qNec quem petebat potuit adeo adtingere.
+lmerito: giustamente
+lno 1: nuotare
+llympha, -ae f.: acqua
+lsimulacrum, -i n.: immagine
+leripio 3: strappare via
+ladeo: (qui, con nec) neppure
+hCum ferret è cum narrativo; natans è participio di no: "nuotando".
+hAliam praedam ab altero ferri: infinitiva passiva retta da putans.
+hOrdina: et dimisit cibum quem ore tenebat, nec potuit adtingere (cibum) quem petebat.
+tPerde giustamente il proprio chi desidera l'altrui. Un cane, mentre nuotando portava un pezzo di carne attraverso un fiume, vide nello specchio dell'acqua la propria immagine e, credendo che un'altra preda fosse portata da un altro cane, volle strappargliela; ma la sua avidità fu ingannata: lasciò cadere il cibo che teneva in bocca e non poté neppure toccare quello che cercava.
+#phi1294|Marziale, Epigrammi 5, 43
+qThais habet nigros, niveos Laecania dentes.
+qQuae ratio est? Emptos haec habet, illa suos.
+lniveus, -a, -um: bianco come neve
+lratio, -onis f.: motivo
+lemo 3, emi, emptum: comprare
+hDentes è in comune: nigros (dentes) habet Thais, niveos dentes Laecania.
+hHaec è la più vicina (Lecania), illa la più lontana (Taide).
+tTaide ha i denti neri, Lecania li ha bianchi come neve. Qual è il motivo? Questa li ha comprati, quella ha i suoi.
+#phi0959|Ovidio, Tristezze 4, 10, 21-26
+qSaepe pater dixit: "Studium quid inutile temptas?
+qMaeonides nullas ipse reliquit opes."
+qMotus eram dictis, totoque Helicone relicto
+qscribere temptabam verba soluta modis.
+qSponte sua carmen numeros veniebat ad aptos,
+qet quod temptabam scribere versus erat.
+lMaeonides, -ae m.: il Meonio, cioè Omero
+lopes, -um f. pl.: ricchezze
+lHelicon, -onis m.: Elicona, il monte delle Muse
+lsolvo 3, solvi, solutum: sciogliere, liberare
+lmodus, -i m.: (qui) ritmo, metro
+lnumerus, -i m.: (qui) ritmo, verso
+hQuid qui vale "perché". Ipse va con Maeonides: "perfino Omero".
+hToto Helicone relicto è ablativo assoluto. Verba soluta modis: "parole sciolte dai metri", cioè prosa.
+hOrdina: et (id) quod temptabam scribere erat versus.
+tSpesso mio padre disse: "Perché tenti uno studio inutile? Perfino Omero non lasciò nessuna ricchezza". Ero scosso dalle sue parole e, abbandonato del tutto l'Elicona, tentavo di scrivere parole sciolte dai metri. Da sé la poesia veniva nei ritmi adatti, e ciò che tentavo di scrivere era un verso.
+#phi1294|Marziale, Epigrammi 4, 41
+qQuid recitaturus circumdas vellera collo?
+qConveniunt nostris auribus ista magis.
+lcircumdo 1: mettere intorno
+lvellus, -eris n.: lana, (qui) sciarpa di lana
+lcollum, -i n.: collo
+lconvenio 4 (+ dativo): essere adatto a
+lauris, -is f.: orecchio
+hQuid qui vale "perché". Recitaturus è participio futuro: "quando stai per leggere".
+hCollo è dativo. Ista, neutro plurale, riprende vellera.
+hI lettori si proteggevano così la gola.
+tPerché, quando stai per leggere in pubblico, ti metti la lana intorno al collo? È più adatta alle nostre orecchie.
+#phi0959|Ovidio, L'arte di amare 2, 113-116
+qForma bonum fragile est, quantumque accedit ad annos
+qFit minor, et spatio carpitur ipsa suo.
+qNec violae semper nec hiantia lilia florent,
+qEt riget amissa spina relicta rosa.
+lforma, -ae f.: bellezza
+lspatium, -i n.: (qui) durata, tempo
+lcarpo 3: (qui) consumare
+lhio 1: aprirsi, schiudersi
+lrigeo 2: essere rigido, duro
+hBonum è nome: "un bene". Quantum accedit ad annos: "quanto più si aggiunge agli anni".
+hAmissa... rosa è ablativo assoluto; spina relicta è nominativo, soggetto di riget.
+tLa bellezza è un bene fragile: quanto più crescono gli anni, tanto più diminuisce, e si consuma per la sua stessa durata. Non fioriscono sempre le viole né i gigli che si schiudono, e, perduta la rosa, la spina che resta è dura.
+#phi1294|Marziale, Epigrammi 12, 30
+qSiccus, sobrius est Aper; quid ad me?
+qServum sic ego laudo, non amicum.
+lsiccus, -a, -um: asciutto, (qui) che non beve
+lsobrius, -a, -um: sobrio
+lservus, -i m.: schiavo
+hQuid ad me? è ellittico, sottintendi attinet: "che cosa mi riguarda?".
+hSic: "in questo modo", cioè con questi due aggettivi.
+tApro non beve, è sobrio; che me ne importa? Così io lodo uno schiavo, non un amico.
+#phi0975|Fedro, Favole 4, 17, 9-10
+qParce gaudere oportet et sensim queri,
+qTotam aeque vitam miscet dolor et gaudium.
+lparce: con moderazione
+loportet 2: bisogna
+lsensim: piano, con misura
+lqueror 3: lamentarsi
+laeque: ugualmente
+hOportet è impersonale e regge i due infiniti gaudere e queri.
+hMiscet è singolare, ma ha due soggetti: dolor et gaudium. Totam va con vitam.
+tBisogna gioire con moderazione e lamentarsi con misura: dolore e gioia si mescolano ugualmente in tutta la vita.
+#phi1294|Marziale, Epigrammi 1, 47
+qNuper erat medicus, nunc est vispillo Diaulus:
+qQuod vispillo facit, fecerat et medicus.
+lnuper: poco fa
+lvispillo, -onis m.: becchino
+hMedicus e vispillo sono nomi del predicato; il soggetto è Diaulus.
+hEt nel secondo verso vale etiam: "anche". Fecerat è piuccheperfetto: "aveva già fatto".
+tPoco fa Diaulo era medico, ora è becchino: quello che fa da becchino, lo faceva già da medico.
+#phi0959|Ovidio, L'arte di amare 1, 475-476
+qQuid magis est saxo durum, quid mollius unda?
+qDura tamen molli saxa cavantur aqua.
+lsaxum, -i n.: pietra
+lmollis, -e: molle, tenero
+lunda, -ae f.: onda, acqua
+lcavo 1: scavare
+hSaxo e unda sono ablativi di paragone: magis durum e mollius sono comparativi.
+hDura va con saxa, molli con aqua: nomi e aggettivi sono intrecciati.
+tChe cosa è più duro della pietra, che cosa più molle dell'acqua? Eppure le dure pietre sono scavate dalla molle acqua.
+#phi1294|Marziale, Epigrammi 5, 9
+qLanguebam: sed tu comitatus protinus ad me
+qVenisti centum, Symmache, discipulis.
+qCentum me tetigere manus aquilone gelatae:
+qNon habui febrem, Symmache, nunc habeo.
+llangueo 2: sentirsi debole
+lcomitatus, -a, -um (+ ablativo): accompagnato da
+lprotinus: subito
+ltango 3, tetigi, tactum: toccare
+laquilo, -onis m.: aquilone, vento del nord
+hSimmaco è un medico e porta con sé gli allievi. Centum discipulis dipende da comitatus.
+hTetigere = tetigerunt; il soggetto è centum manus gelatae.
+tMi sentivo debole: ma tu, Simmaco, sei venuto subito da me accompagnato da cento allievi. Mi hanno toccato cento mani gelate dall'aquilone: non avevo la febbre, Simmaco; ora ce l'ho.
+#phi0959|Ovidio, Tristezze 1, 9, 5-6
+qDonec eris sospes, multos numerabis amicos:
+qtempora si fuerint nubila, solus eris.
+ldonec: finché
+lsospes, -itis: sano e salvo, fortunato
+lnumero 1: contare
+lnubilus, -a, -um: nuvoloso, scuro
+hDonec con l'indicativo futuro eris: "finché sarai".
+hFuerint è futuro anteriore; in italiano basta il futuro semplice.
+tFinché sarai fortunato, conterai molti amici: se i tempi si faranno nuvolosi, sarai solo.
+#phi1294|Marziale, Epigrammi 5, 47
+qNumquam se cenasse domi Philo iurat, et hoc est:
+qNon cenat, quotiens nemo vocavit eum.
+lceno 1: cenare
+liuro 1: giurare
+lquotiens: tutte le volte che
+lvoco 1: chiamare, (qui) invitare
+hSe cenasse (= cenavisse) è infinitiva retta da iurat. Domi è locativo: "a casa".
+hEt hoc est: "ed è vero".
+tFilone giura di non aver mai cenato a casa, ed è vero: non cena, tutte le volte che nessuno lo ha invitato.
+#phi0975|Fedro, Favole 5, 9
+qAngusto in aditu taurus luctans cornibus
+qCum vix intrare posset ad praesepia,
+qMonstrabat vitulus quo se pacto plecteret.
+q"Tace", inquit, "ante hoc novi quam tu natus es."
+qQui doctiorem emendat sibi dici putet.
+laditus, -us m.: ingresso
+lluctor 1: lottare
+lpraesepium, -i n.: mangiatoia, stalla
+lplecto 3: piegare
+lnosco 3, novi, notum: conoscere; perfetto: sapere
+hOrdina: cum taurus, luctans cornibus in angusto aditu, vix posset intrare. È cum narrativo.
+hQuo pacto: "in che modo", interrogativa indiretta con plecteret.
+hAnte... quam è antequam diviso. Putet è congiuntivo esortativo: "pensi".
+tPoiché un toro, lottando con le corna in un ingresso stretto, riusciva a stento a entrare nella stalla, un vitello gli mostrava in che modo piegarsi. "Taci", disse il toro, "lo sapevo prima che tu nascessi". Chi corregge uno più esperto pensi che questo sia detto per lui.
+#phi1294|Marziale, Epigrammi 1, 13
+qCasta suo gladium cum traderet Arria Paeto,
+qQuem de visceribus strinxerat ipsa suis,
+q"Si qua fides, vulnus quod feci non dolet," inquit,
+q"Sed tu quod facies, hoc mihi, Paete, dolet."
+lcastus, -a, -um: virtuoso, fedele
+ltrado 3: consegnare
+lstringo 3, strinxi, strictum: (qui) estrarre
+lviscera, -um n. pl.: viscere, corpo
+lvulnus, -eris n.: ferita
+hPeto è condannato a morte: la moglie Arria si trafigge per prima, per dargli coraggio.
+hCum traderet è cum narrativo: "nel consegnare". Suo va con Paeto, casta con Arria.
+hSi qua fides: sottintendi est; qua = aliqua, "se hai qualche fiducia in me".
+tLa virtuosa Arria, nel consegnare al suo Peto la spada che lei stessa si era estratta dal corpo, disse: "Se mi credi, la ferita che mi sono fatta non fa male; ma quella che ti farai tu, Peto, quella mi fa male".
+#phi0959|Ovidio, Tristezze 1, 3, 1-4
+qCum subit illius tristissima noctis imago,
+qqua mihi supremum tempus in urbe fuit,
+qcum repeto noctem, qua tot mihi cara reliqui,
+qlabitur ex oculis nunc quoque gutta meis.
+lsubeo 4: (qui) venire in mente
+lsupremus, -a, -um: ultimo
+lrepeto 3: (qui) ricordare, rivivere
+lrelinquo 3, reliqui, relictum: lasciare
+lgutta, -ae f.: goccia, lacrima
+hOvidio ricorda la notte in cui lasciò Roma per l'esilio sul mar Nero.
+hIllius va con noctis. Qua è ablativo di tempo: "nella quale".
+hTot cara è neutro plurale: "tante cose care". Meis va con oculis.
+tQuando mi torna in mente l'immagine tristissima di quella notte in cui trascorsi i miei ultimi momenti a Roma, quando rivivo la notte in cui lasciai tante cose a me care, ancora oggi una lacrima mi scende dagli occhi.
+#phi1294|Marziale, Epigrammi 1, 10
+qPetit Gemellus nuptias Maronillae
+qEt cupit et instat et precatur et donat.
+qAdeone pulchra est? Immo foedius nil est.
+qQuid ergo in illa petitur et placet? Tussit.
+lnuptiae, -arum f.: nozze
+linsto 1: insistere
+lprecor 1: pregare
+ladeo: a tal punto
+lfoedus, -a, -um: brutto
+ltussio 4: tossire
+hAdeone = adeo + -ne interrogativo. Foedius è comparativo neutro con nil.
+hLa battuta è nell'ultima parola: la donna è malata, e Gemello punta all'eredità.
+tGemello vuole sposare Maronilla: la desidera, insiste, prega, fa regali. È così bella? Anzi, non c'è nulla di più brutto. Che cosa cerca allora, che cosa gli piace in lei? Tossisce.
+#phi0959|Ovidio, Rimedi contro l'amore 91-92
+qPrincipiis obsta; sero medicina paratur,
+qCum mala per longas convaluere moras.
+lprincipium, -i n.: inizio
+lobsto 1 (+ dativo): opporsi a
+lsero: tardi
+lconvalesco 3, convalui: prendere forza
+lmora, -ae f.: indugio
+hPrincipiis è dativo retto dall'imperativo obsta.
+hConvaluere = convaluerunt; il soggetto è mala, "i mali".
+tOpponiti agli inizi: la medicina si prepara tardi, quando i mali hanno preso forza per i lunghi indugi.
+#phi1294|Marziale, Epigrammi 5, 81
+qSemper pauper eris, si pauper es, Aemiliane.
+qDantur opes nullis nunc nisi divitibus.
+lpauper, -eris: povero
+lopes, -um f. pl.: ricchezze
+ldives, -itis: ricco
+hNullis... nisi: "a nessuno se non", cioè "soltanto a". Sono dativi.
+hDantur è presente passivo; il soggetto è opes.
+tSarai sempre povero, se sei povero, Emiliano: oggi le ricchezze si danno soltanto ai ricchi.
+#phi0975|Fedro, Favole 5, 3, 1-5
+qCalvi momordit musca nudatum caput;
+qQuam opprimere captans alapam sibi duxit gravem.
+qTunc illa irridens: "Punctum volucris parvulae
+qVoluisti morte ulcisci; quid facies tibi,
+qIniuriae qui addideris contumeliam?"
+lmordeo 2, momordi, morsum: mordere, pungere
+lcapto 1 (+ infinito): cercare di
+lalapa, -ae f.: schiaffo
+lpunctum, -i n.: puntura
+lulciscor 3: vendicare, punire
+hQuam è nesso relativo: "e questa", oggetto di opprimere.
+hCon illa irridens sottintendi dixit. Morte è ablativo di mezzo.
+hIniuriae è dativo retto da addideris. Qui addideris: relativa causale al congiuntivo, "tu che hai aggiunto".
+tUna mosca punse la testa nuda di un calvo; lui, cercando di schiacciarla, si diede un forte schiaffo. Allora quella, deridendolo: "Hai voluto punire con la morte la puntura di un piccolo insetto alato; che cosa farai a te stesso, che al danno hai aggiunto la beffa?".
+#phi1294|Marziale, Epigrammi 1, 110
+qScribere me quereris, Velox, epigrammata longa.
+qIpse nihil scribis: tu breviora facis.
+lqueror 3: lamentarsi
+lbrevis, -e: breve
+lipse, -a, -um: egli stesso, proprio lui
+hScribere me epigrammata longa è infinitiva retta da quereris: "che io scriva".
+hBreviora è comparativo: sottintendi epigrammata.
+hIl nome Velox, "Veloce", si adatta alla battuta.
+tTi lamenti, Veloce, che io scriva epigrammi lunghi. Tu non scrivi nulla: li fai più brevi.
+#phi0975|Fedro, Favole 3, 12, 1-5
+qIn sterquilino pullus gallinaceus
+qDum quaerit escam, margaritam repperit.
+q"Iaces indigno quanta res", inquit, "loco!
+qHoc si quis pretii cupidus vidisset tui,
+qOlim redisses ad splendorem pristinum."
+lsterquilinum, -i n.: letamaio
+lpullus gallinaceus m.: galletto
+lesca, -ae f.: cibo
+lmargarita, -ae f.: perla
+lpristinus, -a, -um: di prima, originario
+hOrdina: quanta res iaces indigno loco! Il galletto parla alla perla.
+hDum con il presente quaerit: "mentre cercava". Hoc è oggetto di vidisset; pretii tui è genitivo retto da cupidus.
+hSi vidisset, redisses: periodo ipotetico dell'irrealtà nel passato. Si quis = si aliquis.
+tUn galletto, mentre cercava cibo in un letamaio, trovò una perla. "Che cosa preziosa sei", disse, "e in che luogo indegno giaci! Se lo avesse visto qualcuno avido del tuo valore, da tempo saresti tornata allo splendore di prima".
+#phi1294|Marziale, Epigrammi 1, 19
+qSi memini, fuerant tibi quattuor, Aelia, dentes:
+qExpulit una duos tussis et una duos.
+qIam secura potes totis tussire diebus:
+qNil istic quod agat tertia tussis habet.
+lmemini, meminisse: ricordare
+lexpello 3, expuli, expulsum: cacciare fuori
+ltussis, -is f.: tosse, colpo di tosse
+lsecurus, -a, -um: tranquillo, senza preoccupazioni
+listic: costì, lì da te
+hTibi fuerant è dativo di possesso: "avevi avuto".
+hUna... et una: "un colpo di tosse... e un altro".
+hQuod agat è relativa al congiuntivo: "nulla da fare".
+tSe ricordo bene, Elia, avevi quattro denti: un colpo di tosse ne ha buttati fuori due e un altro due. Ormai puoi tossire tranquilla per giorni interi: un terzo colpo di tosse lì non ha più nulla da fare.
 #phi0975|Fedro, Favole 4, 10
 qPeras imposuit Iuppiter nobis duas:
 qPropriis repletam vitiis post tergum dedit,
@@ -122,7 +581,338 @@ ldelinquo 3: sbagliare
 hOrdina: Iuppiter imposuit nobis duas peras. Sottintendi unam... alteram con repletam e gravem.
 hAlienis: sottintendi vitiis. Hac re: "per questo".
 tGiove ci ha messo addosso due bisacce: quella piena dei nostri difetti ce l'ha data dietro la schiena, quella carica dei difetti altrui l'ha appesa davanti al petto. Per questo non possiamo vedere i nostri mali; appena gli altri sbagliano, siamo censori.
+#phi1294|Marziale, Epigrammi 7, 81
+q"Triginta toto mala sunt epigrammata libro."
+qSi totidem bona sunt, Lause, bonus liber est.
+ltriginta: trenta
+ltotus, -a, -um: tutto intero
+ltotidem: altrettanti
+hIl primo verso è la critica di Lauso, il secondo la risposta del poeta.
+hToto libro è ablativo di stato in luogo, senza in perché c'è totus.
+t"In tutto il libro ci sono trenta epigrammi brutti". Se altrettanti sono belli, Lauso, il libro è bello.
+#phi0959|Ovidio, Fasti 6, 771-772
+qTempora labuntur, tacitisque senescimus annis,
+qet fugiunt freno non remorante dies.
+llabor 3: scorrere via
+ltacitus, -a, -um: silenzioso
+lsenesco 3: invecchiare
+lfrenum, -i n.: freno
+lremoror 1: trattenere
+hTacitis annis è ablativo: "con gli anni che passano in silenzio".
+hFreno non remorante è ablativo assoluto: "senza che un freno li trattenga".
+tIl tempo scorre via, invecchiamo negli anni silenziosi, e i giorni fuggono senza un freno che li trattenga.
+#phi1294|Marziale, Epigrammi 2, 88
+qNil recitas et vis, Mamerce, poeta videri.
+qQuidquid vis esto, dummodo nil recites.
+lvideor 2: sembrare, passare per
+lquidquid: qualunque cosa
+ldummodo (+ congiuntivo): purché
+hPoeta è nominativo: predicativo del soggetto con videri.
+hEsto è imperativo futuro di sum: "sii pure".
+tNon leggi mai nulla in pubblico, Mamerco, e vuoi passare per poeta. Sii pure quello che vuoi, purché tu non legga nulla.
+#phi0959|Ovidio, L'arte di amare 1, 1-4
+qSiquis in hoc artem populo non novit amandi,
+qHoc legat et lecto carmine doctus amet.
+qArte citae veloque rates remoque moventur,
+qArte leves currus: arte regendus amor.
+lcitus, -a, -um: veloce
+lratis, -is f.: nave
+lvelum, -i n.: vela
+lremus, -i m.: remo
+lcurrus, -us m.: carro
+lrego 3: guidare
+hIn hoc... populo: tra le due parole c'è artem. Amandi è gerundio al genitivo.
+hLegat e amet sono congiuntivi esortativi. Lecto carmine è ablativo assoluto.
+hRegendus: sottintendi est, perifrastica passiva.
+tSe qualcuno in questo popolo non conosce l'arte di amare, legga questo poema e, dopo averlo letto, ami da esperto. Con l'arte le navi si muovono veloci a vela e a remi, con l'arte si muovono i carri leggeri: con l'arte va guidato l'amore.
+#phi1294|Marziale, Epigrammi 12, 10
+qHabet Africanus miliens, tamen captat.
+qFortuna multis dat nimis, satis nulli.
+lmiliens: mille volte, (qui) cento milioni di sesterzi
+lcapto 1: dare la caccia (alle eredità)
+lnimis: troppo
+lsatis: abbastanza
+hMultis e nulli sono dativi retti da dat.
+hNimis, satis: i due avverbi sono accostati a contrasto, in chiasmo con i dativi.
+tAfricano ha cento milioni, eppure dà la caccia alle eredità. La Fortuna a molti dà troppo, a nessuno abbastanza.
+#phi0959|Ovidio, L'arte di amare 3, 63-66
+qNec quae praeteriit, iterum revocabitur unda,
+qNec quae praeteriit, hora redire potest.
+qUtendum est aetate: cito pede labitur aetas,
+qNec bona tam sequitur, quam bona prima fuit.
+lpraetereo 4, praeterii: passare oltre
+literum: di nuovo
+lutor 3, usus sum (+ ablativo): usare, godere di
+laetas, -atis f.: età, giovinezza
+llabor 3: scorrere via
+hOrdina: nec unda quae praeteriit revocabitur; allo stesso modo il secondo verso con hora.
+hUtendum est è perifrastica passiva impersonale: "bisogna usare". Cito è aggettivo di pede.
+hTam bona... quam bona: "tanto buona... quanto". Il soggetto è aetas.
+tL'onda che è passata non sarà richiamata indietro, né può tornare l'ora che è passata. Bisogna godere dell'età: l'età scorre via con passo veloce, e quella che segue non è buona quanto fu buona la prima.
+#phi1294|Marziale, Epigrammi 10, 8
+qNubere Paula cupit nobis, ego ducere Paulam
+qNolo: anus est. Vellem, si magis esset anus.
+lnubo 3 (+ dativo): sposare (della donna)
+lduco 3 (uxorem): sposare (dell'uomo)
+lanus, -us f.: vecchia
+lmagis: di più
+hNobis vale mihi: plurale al posto del singolare.
+hVellem, si esset: periodo ipotetico dell'irrealtà nel presente.
+hLa battuta allude all'eredità: una moglie più vecchia morirebbe prima.
+tPaola desidera sposare me, io non voglio sposare Paola: è vecchia. Vorrei, se fosse più vecchia.
+#phi1294|Marziale, Epigrammi 12, 23
+qDentibus atque comis - nec te pudet - uteris emptis.
+qQuid facies oculo, Laelia? Non emitur.
+lcoma, -ae f.: chioma, capelli
+lpudet 2: (impersonale) provare vergogna
+lutor 3, usus sum (+ ablativo): usare
+lemo 3, emi, emptum: comprare
+hDentibus, comis ed emptis sono ablativi retti da uteris.
+hTe pudet: chi prova vergogna va in accusativo.
+hA Lelia manca un occhio: è l'ultima sorpresa dell'epigramma.
+tUsi denti e capelli comprati, e non te ne vergogni. Che farai per l'occhio, Lelia? Non si compra.
+#phi1294|Marziale, Epigrammi 1, 15, 11-12
+qNon est, crede mihi, sapientis dicere "Vivam":
+qSera nimis vita est crastina: vive hodie.
+lsapiens, -entis m.: uomo saggio
+lserus, -a, -um: tardivo
+lnimis: troppo
+lcrastinus, -a, -um: di domani
+hSapientis è genitivo di pertinenza: est sapientis dicere, "è da saggio dire".
+hVivam qui è futuro: "vivrò".
+tNon è da saggio, credimi, dire "Vivrò": la vita di domani è troppo tardi. Vivi oggi.
+#phi1294|Marziale, Epigrammi 1, 16
+qSunt bona, sunt quaedam mediocria, sunt mala plura
+qQuae legis hic: aliter non fit, Avite, liber.
+lplures, plura: più numerosi
+lhic: qui
+laliter: altrimenti, in altro modo
+lfio, fis, factus sum, fieri: essere fatto
+hI neutri plurali si riferiscono a epigrammata, sottinteso.
+hSunt ripetuto: "ce ne sono di buoni, ce ne sono...". Non fit: "non si fa".
+tTra gli epigrammi che leggi qui ce ne sono di buoni, ce ne sono alcuni mediocri, e sono di più quelli cattivi: un libro, Avito, non si fa altrimenti.
+#phi1294|Marziale, Epigrammi 3, 61
+qEsse nihil dicis quidquid petis, inprobe Cinna:
+qSi nil, Cinna, petis, nil tibi, Cinna, nego.
+lquidquid: qualunque cosa
+lpeto 3: chiedere
+linprobus, -a, -um: sfacciato
+lnego 1: negare, rifiutare
+hOrdina: dicis nihil esse quidquid petis. L'infinitiva dipende da dicis.
+hLa battuta prende "nulla" alla lettera.
+tDici che è un nulla qualunque cosa tu chieda, sfacciato Cinna: se non chiedi nulla, Cinna, nulla ti nego, Cinna.
 @poesia medio
+#phi0959|Ovidio, Amori 1, 1, 1-4
+qArma gravi numero violentaque bella parabam
+qedere, materia conveniente modis.
+qPar erat inferior versus: risisse Cupido
+qdicitur atque unum surripuisse pedem.
+lnumerus, -i m.: (qui) ritmo, metro
+ledo 3, edidi, editum: comporre, pubblicare
+lconvenio 4 (+ dativo): adattarsi a
+lpar, paris: uguale
+lsurripio 3, surripui, surreptum: rubare
+hMateria conveniente modis è ablativo assoluto; modi sono i ritmi del verso.
+hIl verso inferior è il secondo della coppia: tolto un piede, l'esametro diventa pentametro e l'epica si fa elegia d'amore.
+hDicitur ha costruzione personale: Cupido dicitur risisse, "si dice che Cupido abbia riso".
+tMi preparavo a cantare in metro solenne le armi e le guerre violente, con una materia adatta al ritmo. Il secondo verso era uguale al primo: si dice che Cupido abbia riso e gli abbia rubato un piede.
+#phi0472|Catullo, 8
+qMiser Catulle, desinas ineptire,
+qet quod vides perisse perditum ducas.
+qFulsere quondam candidi tibi soles.
+ldesino 3: smettere
+lineptio 4: fare sciocchezze
+lpereo 4, perii: andare perduto
+lduco 3: (qui) considerare
+lfulgeo 2, fulsi: splendere
+lquondam: un tempo
+hDesinas e ducas sono congiuntivi esortativi: il poeta parla a se stesso.
+hOrdina: ducas perditum (id) quod vides perisse.
+hFulsere = fulserunt.
+tInfelice Catullo, smetti di fare sciocchezze, e ciò che vedi perduto consideralo perduto. Splendettero un tempo per te luminosi i soli.
+#phi0959|Ovidio, Metamorfosi 3, 463-466
+qIste ego sum: sensi, nec me mea fallit imago.
+qUror amore mei, flammas moveoque feroque.
+qQuid faciam? Roger, anne rogem? Quid deinde rogabo?
+qQuod cupio mecum est: inopem me copia fecit.
+luro 3, ussi, ustum: bruciare
+lfero, fers, tuli, latum, ferre: (qui) subire
+lanne: o, oppure
+linops, inopis: povero
+lcopia, -ae f.: abbondanza
+hNarciso capisce che il ragazzo riflesso nell'acqua è lui stesso.
+hMei è genitivo oggettivo di ego: "l'amore per me stesso".
+hFaciam, roger e rogem sono congiuntivi dubitativi; roger è passivo: "devo farmi pregare?".
+tQuello sono io: l'ho capito, e la mia immagine non mi inganna. Brucio d'amore per me stesso, accendo le fiamme e le subisco. Che devo fare? Farmi pregare o pregare? E poi che cosa chiederò? Ciò che desidero è con me: l'abbondanza mi ha reso povero.
+#phi0660|Tibullo, Elegie 1, 4, 17-20
+qLonga dies homini docuit parere leones,
+qlonga dies molli saxa peredit aqua;
+qannus in apricis maturat collibus uvas,
+qannus agit certa lucida signa vice.
+lpareo 2 (+ dativo): ubbidire
+lperedo 3, peredi, peresum: consumare
+lapricus, -a, -um: soleggiato
+lsignum, -i n.: (qui) costellazione
+lvicis (genitivo) f.: avvicendamento, turno
+hDies al femminile vale qui "tempo": longa dies è "il lungo passare del tempo".
+hDocuit regge leones (accusativo) e parere (infinito): "insegnò ai leoni a ubbidire all'uomo".
+hMolli aqua e certa vice sono ablativi; lucida va con signa.
+tIl lungo passare del tempo ha insegnato ai leoni a ubbidire all'uomo, il lungo passare del tempo ha consumato le rocce con l'acqua molle; l'anno fa maturare l'uva sui colli soleggiati, l'anno guida in un ordine sicuro le costellazioni lucenti.
+#phi0959|Ovidio, Metamorfosi 1, 548-551
+qVix prece finita torpor gravis occupat artus:
+qmollia cinguntur tenui praecordia libro,
+qin frondem crines, in ramos bracchia crescunt,
+qpes modo tam velox pigris radicibus haeret.
+lprex, precis f.: preghiera
+lartus, -us m.: arto
+lpraecordia, -orum n.: petto
+lliber, -bri m.: corteccia
+lpiger, -gra, -grum: pigro, immobile
+lhaereo 2: restare attaccato
+hÈ Dafne che si trasforma in alloro. Prece finita è ablativo assoluto; vix: "appena".
+hLiber qui non è "libro" ma "corteccia": tenui libro è ablativo di mezzo.
+hModo è avverbio: "poco fa".
+tAppena finita la preghiera, un pesante torpore le invade le membra: il morbido petto è avvolto da una corteccia sottile, i capelli crescono in fronde, le braccia in rami, il piede poco fa così veloce resta fisso in pigre radici.
+#phi0975|Fedro, Favole 1, 1
+qAd rivum eundem lupus et agnus venerant
+qSiti compulsi; superior stabat lupus
+qLongeque inferior agnus. Tunc fauce improba
+qLatro incitatus iurgii causam intulit.
+lsitis, -is f. (abl. siti): sete
+lcompello 3, compuli, compulsum: spingere
+lfaux, faucis f.: gola; (figurato) ingordigia
+liurgium, -i n.: litigio
+linfero, -fers, intuli: portare, causare
+hSiti è ablativo di causa efficiente retto da compulsi.
+hSuperior e inferior sono predicativi: "più in alto... più in basso" lungo il ruscello.
+hFauce improba si lega a incitatus. Latro è il lupo.
+tAllo stesso ruscello erano venuti un lupo e un agnello, spinti dalla sete; il lupo stava più in alto e l'agnello molto più in basso. Allora il predone, stimolato dalla gola insaziabile, tirò fuori un pretesto per litigare.
+#phi0959|Ovidio, Amori 1, 9, 1-4
+qMilitat omnis amans, et habet sua castra Cupido;
+qAttice, crede mihi, militat omnis amans.
+qQuae bello est habilis, Veneri quoque convenit aetas.
+qTurpe senex miles, turpe senilis amor.
+lmilito 1: fare il soldato
+lcastra, -orum n.: accampamento
+lhabilis, -e (+ dativo): adatto a
+lconvenio 4 (+ dativo): addirsi, convenire a
+lsenilis, -e: da vecchio
+hAmans è participio sostantivato: "chi ama". Attico è l'amico a cui è rivolta l'elegia.
+hOrdina: aetas quae bello est habilis, Veneri quoque convenit. Venere sta per l'amore.
+hTurpe è neutro sostantivato, "cosa vergognosa"; sottintendi est.
+tOgni innamorato è un soldato, e Cupido ha il suo accampamento; credimi, Attico, ogni innamorato è un soldato. L'età che è adatta alla guerra va bene anche per l'amore: è vergognoso un vecchio soldato, vergognoso un amore da vecchio.
+#phi0472|Catullo, 76, 13-16
+qDifficile est longum subito deponere amorem;
+qdifficile est, verum hoc qua libet efficias.
+qUna salus haec est, hoc est tibi pervincendum;
+qhoc facias, sive id non pote sive pote.
+lsubito: all'improvviso, di colpo
+lverum: ma
+lqua libet: in qualunque modo
+lefficio 3, effeci, effectum: portare a termine, riuscire a fare
+lpervinco 3, pervici, pervictum: vincere fino in fondo
+hIl soggetto di difficile est è l'infinito deponere.
+hEfficias e facias sono congiuntivi esortativi: il poeta parla a se stesso.
+hEst pervincendum è perifrastica passiva, con tibi dativo d'agente. Con pote sottintendi est: "è possibile".
+tÈ difficile deporre di colpo un lungo amore; è difficile, ma devi riuscirci in qualunque modo. Questa è la sola salvezza, questa vittoria la devi ottenere; fallo, che sia possibile o che non lo sia.
+#phi0959|Ovidio, Metamorfosi 8, 231-235
+qAt pater infelix, nec iam pater, "Icare," dixit,
+q"Icare," dixit "ubi es? Qua te regione requiram?"
+q"Icare" dicebat: pennas adspexit in undis
+qdevovitque suas artes corpusque sepulcro
+qcondidit, et tellus a nomine dicta sepulti.
+lrequiro 3, requisivi, requisitum: cercare
+ladspicio 3, adspexi, adspectum: scorgere
+ldevoveo 2, devovi, devotum: maledire
+lcondo 3, condidi, conditum: riporre, seppellire
+lsepelio 4, sepelivi, sepultum: seppellire
+hNec iam pater: "e ormai non più padre", perché Icaro è caduto in mare.
+hRequiram: "devo cercare", congiuntivo dubitativo. Qua regione: "in quale luogo".
+hCon dicta sottintendi est: l'isola di Icaria prese il nome dal ragazzo sepolto.
+tMa il padre infelice, ormai non più padre, "Icaro," disse "Icaro, dove sei? In quale luogo devo cercarti?" "Icaro" ripeteva: scorse le penne tra le onde e maledisse la propria arte, e chiuse il corpo in un sepolcro, e quella terra fu chiamata con il nome del sepolto.
+#phi0472|Catullo, 87
+qNulla potest mulier tantum se dicere amatam
+qvere, quantum a me Lesbia amata mea es.
+qNulla fides ullo fuit unquam in foedere tanta
+qquanta in amore tuo ex parte reperta mea est.
+lvere: veramente
+lfides, -ei f.: fedeltà, lealtà
+lfoedus, -eris n.: patto
+lunquam: mai
+lreperio 4, repperi, repertum: trovare
+hOrdina: nulla mulier potest vere dicere se tantum amatam (esse)...
+hLesbia mea è vocativo: il verbo è alla seconda persona, amata es.
+hIn amore tuo: "nell'amore per te". Ex parte mea: "da parte mia".
+tNessuna donna può dire con verità di essere stata amata tanto quanto tu sei stata amata da me, Lesbia mia. In nessun patto ci fu mai una fedeltà così grande come quella che si è trovata, da parte mia, nell'amore per te.
+#phi1294|Marziale, Epigrammi 5, 34
+qHanc tibi, Fronto pater, genetrix Flaccilla, puellam
+qOscula commendo deliciasque meas,
+qParvola ne nigras horrescat Erotion umbras
+qOraque Tartarei prodigiosa canis.
+losculum, -i n.: bacio
+lcommendo 1: affidare
+lhorresco 3: rabbrividire davanti a
+los, oris n.: bocca, muso
+lprodigiosus, -a, -um: mostruoso
+hMarziale affida ai genitori morti la piccola schiava Erotion.
+hOscula e delicias sono apposizioni di puellam: "miei baci e mia gioia".
+hNe horrescat è finale negativa; parvola (= parvula) va con Erotion. Il cane è Cerbero.
+tA te, padre Frontone, a te, madre Flaccilla, affido questa bambina, miei baci e mia gioia, perché la piccola Erotion non rabbrividisca davanti alle nere ombre e alle bocche mostruose del cane del Tartaro.
+#phi0959|Ovidio, Metamorfosi 1, 84-86
+qPronaque cum spectent animalia cetera terram,
+qos homini sublime dedit, caelumque videre
+qiussit et erectos ad sidera tollere vultus.
+lpronus, -a, -um: chino in avanti
+lceteri, -ae, -a: tutti gli altri
+los, oris n.: viso
+lsublimis, -e: alto, rivolto verso l'alto
+lerigo 3, erexi, erectum: alzare
+hIl soggetto di dedit e iussit è Prometeo, che ha plasmato l'uomo con terra e acqua.
+hCum spectent ha valore avversativo: "mentre gli altri animali guardano...".
+hIussit regge gli infiniti videre e tollere; sottintendi hominem o eum.
+tE mentre tutti gli altri animali, chini, guardano la terra, all'uomo diede un viso rivolto verso l'alto, e gli ordinò di guardare il cielo e di levare il volto eretto alle stelle.
+#phi0690|Virgilio, Bucoliche 5, 45-47
+qTale tuum carmen nobis, divine poeta,
+qquale sopor fessis in gramine, quale per aestum
+qdulcis aquae saliente sitim restinguere rivo.
+lsopor, -oris m.: sonno
+lgramen, -inis n.: erba
+laestus, -us m.: calura
+lsalio 4, salui: saltare, zampillare
+lsitis, -is f.: sete
+lrestinguo 3, restinxi, restinctum: spegnere
+hTale... quale: "tale... quale". Sottintendi est.
+hNobis e fessis sono dativi: "per noi", "per chi è stanco".
+hSaliente va con rivo, da cui dipende il genitivo dulcis aquae; restinguere sitim è infinito con valore di soggetto.
+tIl tuo canto, divino poeta, è per noi come il sonno sull'erba per chi è stanco, come nella calura spegnere la sete in un ruscello zampillante d'acqua dolce.
+#phi0472|Catullo, 92
+qLesbia mi dicit semper male nec tacet unquam
+qde me: Lesbia me dispeream nisi amat.
+qQuo signo? Quia sunt totidem mea: deprecor illam
+qadsidue, verum dispeream nisi amo.
+lmale dico 3 (+ dativo): parlare male di
+ldispereo 4: andare in rovina, morire
+ltotidem: altrettanti
+ldeprecor 1: (qui) imprecare contro
+ladsidue: continuamente
+hDispeream è congiuntivo desiderativo: "possa io morire se non...", cioè "sono sicurissimo che...".
+hOrdina: dispeream nisi Lesbia me amat.
+hQuo signo: "da quale segno (lo capisco)?". Con totidem mea sottintendi signa: i miei segni sono gli stessi.
+tLesbia parla sempre male di me e di me non tace mai: possa io morire se Lesbia non mi ama. Da che cosa lo capisco? Dal fatto che per me è lo stesso: impreco contro di lei di continuo, ma possa io morire se non la amo.
+#phi0959|Ovidio, Metamorfosi 8, 203-206
+qInstruit et natum: "Medio"que "ut limite curras,
+qIcare," ait "moneo, ne, si demissior ibis,
+qunda gravet pennas, si celsior, ignis adurat.
+qInter utrumque vola."
+linstruo 3, instruxi, instructum: istruire
+llimes, -itis m.: sentiero, via
+ldemissus, -a, -um: basso
+lgravo 1: appesantire
+laduro 3, adussi, adustum: bruciare
+hIl soggetto è Dedalo. Et natum: "anche il figlio". Ordina: aitque: "Icare, moneo ut medio limite curras...".
+hUt curras è retto da moneo; ne... gravet... adurat spiega che cosa evitare: "perché non...".
+hDemissior e celsior sono predicativi del soggetto: "più in basso", "più in alto".
+tIstruisce anche il figlio: "Icaro," dice "ti raccomando di correre per la via di mezzo, perché, se andrai troppo in basso, l'onda non appesantisca le penne, se troppo in alto, il fuoco non le bruci. Vola tra l'una e l'altro."
 #phi0472|Catullo, 70
 qNulli se dicit mulier mea nubere malle
 qquam mihi, non si se Iuppiter ipse petat.
@@ -137,6 +927,569 @@ hMulier dicit se malle nubere nulli quam mihi: infinitiva retta da dicit.
 hNon si: "neppure se". Petat è congiuntivo di possibilità.
 hQuod mulier dicit cupido amanti è l'oggetto di scribere.
 tLa mia donna dice che non vorrebbe sposare nessuno più di me, neppure se la chiedesse Giove in persona. Lo dice: ma ciò che una donna dice all'amante appassionato bisogna scriverlo nel vento e nell'acqua che corre.
+#phi0690|Virgilio, Bucoliche 8, 37-41
+qSaepibus in nostris parvam te roscida mala
+q(dux ego vester eram) vidi cum matre legentem.
+qAlter ab undecimo tum me iam acceperat annus;
+qiam fragilis poteram ab terra contingere ramos.
+qUt vidi, ut perii! Ut me malus abstulit error!
+lsaepes, -is f.: siepe, recinto
+lroscidus, -a, -um: bagnato di rugiada
+lmalum, -i n.: mela
+lpereo 4, perii: morire, essere perduto
+laufero, -fers, abstuli, ablatum: portare via
+hOrdina: vidi te parvam cum matre legentem roscida mala in nostris saepibus.
+hAlter ab undecimo annus è l'anno che segue l'undicesimo, cioè il dodicesimo. Fragilis = fragiles, accusativo.
+hUt vidi, ut perii: il primo ut è temporale ("appena"), il secondo esclamativo ("come").
+tNel nostro recinto ti vidi, piccola, con tua madre (ero io la vostra guida), mentre coglievi mele bagnate di rugiada. Ero allora già entrato nel mio dodicesimo anno; già potevo da terra toccare i fragili rami. Appena ti vidi, come fui perduto! Come mi trascinò via una funesta follia!
+#phi0472|Catullo, 46
+qIam ver egelidos refert tepores,
+qiam caeli furor aequinoctialis
+qiucundis Zephyri silescit auris.
+qLinquantur Phrygii, Catulle, campi
+qNicaeaeque ager uber aestuosae:
+qad claras Asiae volemus urbes.
+legelidus, -a, -um: non più gelido, mite
+lsilesco 3: farsi silenzioso, calmarsi
+llinquo 3, liqui: lasciare
+luber, -eris: fertile
+laestuosus, -a, -um: torrido
+hIucundis auris è ablativo: "alle brezze gradevoli". Zephyri è genitivo.
+hLinquantur e volemus sono congiuntivi esortativi: volemus viene da volo 1, "volare", non da volo, velle.
+hCatullo parla a se stesso: sta per lasciare la Bitinia, dove si trova Nicea.
+tOrmai la primavera riporta i miti tepori, ormai la furia del cielo d'equinozio si placa alle dolci brezze di Zefiro. Si lascino, Catullo, le pianure di Frigia e la fertile campagna della torrida Nicea: voliamo alle illustri città dell'Asia.
+#phi0690|Virgilio, Bucoliche 4, 4-7
+qUltima Cumaei venit iam carminis aetas;
+qmagnus ab integro saeclorum nascitur ordo:
+qiam redit et Virgo, redeunt Saturnia regna;
+qiam nova progenies caelo demittitur alto.
+laetas, -atis f.: età, epoca
+lab integro: da capo, di nuovo
+lsaeclum, -i n. (= saeculum): secolo, generazione
+lprogenies, -ei f.: stirpe, discendenza
+ldemitto 3, demisi, demissum: far scendere
+hCumaeum carmen è la profezia della Sibilla di Cuma, da cui il poeta ricava il ritorno dell'età dell'oro.
+hLa Virgo è Astrea, la Giustizia, che aveva lasciato per ultima la terra; i Saturnia regna sono l'età dell'oro.
+hCaelo alto è ablativo di allontanamento: "dall'alto del cielo".
+tÈ ormai giunta l'ultima età della profezia di Cuma; nasce di nuovo la grande successione dei secoli: ormai torna anche la Vergine, tornano i regni di Saturno; ormai una nuova stirpe viene fatta scendere dall'alto del cielo.
+#phi0660|Tibullo, Elegie 1, 1, 25-28
+qIam modo iam possim contentus vivere parvo
+qnec semper longae deditus esse viae,
+qsed Canis aestivos ortus vitare sub umbra
+qarboris ad rivos praetereuntis aquae.
+lcontentus, -a, -um (+ ablativo): contento di
+ldeditus, -a, -um (+ dativo): dedito a, votato a
+lortus, -us m.: il sorgere
+lrivus, -i m.: ruscello
+lpraetereo 4, praeterii, praeteritum: passare accanto, scorrere via
+hPossim è congiuntivo desiderativo e regge vivere, esse e vitare.
+hParvo è neutro sostantivato: "poco". Longae viae allude alle spedizioni militari.
+hCanis è genitivo: la costellazione del Cane, con la stella Sirio, che sorge nel periodo più caldo dell'estate.
+tOra, finalmente ora, possa io vivere contento di poco e non essere sempre votato a lunghe marce, ma evitare il sorgere estivo del Cane sotto l'ombra di un albero, presso un ruscello d'acqua che scorre.
+#phi0959|Ovidio, Metamorfosi 1, 89-93
+qAurea prima sata est aetas, quae vindice nullo,
+qsponte sua, sine lege fidem rectumque colebat.
+qPoena metusque aberant, nec verba minantia fixo
+qaere legebantur, nec supplex turba timebat
+qiudicis ora sui, sed erant sine vindice tuti.
+lsero 3, sevi, satum: seminare, generare
+lvindex, -icis m.: chi punisce
+lsponte sua: spontaneamente
+laes, aeris n.: bronzo
+lminor 1: minacciare
+hVindice nullo è ablativo assoluto nominale: "senza nessuno che punisse".
+hFixo aere: le leggi erano esposte su tavole di bronzo. Verba minantia è il soggetto di legebantur.
+hOra è accusativo plurale di os, oris: "il volto". Con erant tuti il soggetto passa a "gli uomini".
+tPer prima nacque l'età dell'oro, che senza nessuno che punisse, spontaneamente, senza legge, coltivava la lealtà e la giustizia. Non c'erano pena e paura, non si leggevano parole minacciose sul bronzo affisso, né la folla supplice temeva il volto del suo giudice: erano sicuri senza chi li difendesse.
+#phi0690|Virgilio, Bucoliche 1, 79-83
+qHic tamen hanc mecum poteras requiescere noctem
+qfronde super viridi: sunt nobis mitia poma,
+qcastaneae molles, et pressi copia lactis;
+qet iam summa procul villarum culmina fumant,
+qmaioresque cadunt altis de montibus umbrae.
+lfrons, frondis f.: fronda, foglie
+lmitis, -e: (qui) maturo, dolce
+lpremo 3, pressi, pressum: premere
+lcopia, -ae f.: abbondanza
+lculmen, -inis n.: tetto, cima
+hTitiro invita Melibeo, che va in esilio, a fermarsi da lui: poteras equivale a "potresti".
+hHanc noctem è accusativo di tempo continuato: "per questa notte". Fronde super viridi = super viridi fronde.
+hLac pressum è il formaggio. Nobis è dativo di possesso.
+tQui però potresti riposare con me per questa notte, sopra un letto di foglie verdi: abbiamo frutti maturi, castagne tenere e formaggio in abbondanza; e già lontano fumano i tetti delle case, e più grandi scendono le ombre dagli alti monti.
+#phi0959|Ovidio, Metamorfosi 2, 134-137
+qUtque ferant aequos et caelum et terra calores,
+qnec preme nec summum molire per aethera currum.
+qAltius egressus caelestia tecta cremabis,
+qinferius terras: medio tutissimus ibis.
+laequus, -a, -um: uguale
+lpremo 3, pressi, pressum: (qui) abbassare
+lmolior 4: spingere con fatica
+laether, -eris m.: etere, cielo
+lcremo 1: bruciare
+hIl Sole dà consigli al figlio Fetonte, che vuole guidare il suo carro. Ut ferant è finale.
+hNec preme nec molire sono imperativi negativi, forma poetica; molire è l'imperativo del deponente molior. Aethera è accusativo alla greca.
+hAltius e inferius sono avverbi comparativi; egressus equivale a "se uscirai". Medio: "nel mezzo".
+tE perché cielo e terra ricevano un uguale calore, non abbassare il carro e non spingerlo in cima all'etere. Se uscirai troppo in alto brucerai le dimore celesti, se troppo in basso la terra: nel mezzo andrai sicurissimo.
+#phi0660|Tibullo, Elegie 1, 1, 1-6
+qDivitias alius fulvo sibi congerat auro
+qet teneat culti iugera multa soli,
+qquem labor adsiduus vicino terreat hoste,
+qMartia cui somnos classica pulsa fugent:
+qme mea paupertas vita traducat inerti,
+qdum meus adsiduo luceat igne focus.
+liugerum, -i n.: iugero, misura di terreno
+lclassicum, -i n.: segnale di tromba
+lfugo 1: mettere in fuga, scacciare
+ltraduco 3, traduxi, traductum: condurre
+liners, inertis: inattivo, tranquillo
+lfocus, -i m.: focolare
+hCongerat e teneat sono congiuntivi: "ammassi pure un altro...". Quem e cui si riferiscono ad alius.
+hOrdina il quarto verso: cui Martia classica pulsa fugent somnos. Fugent viene da fugo 1, non da fugio 3.
+hVita inerti è ablativo: "per una vita tranquilla". Dum con il congiuntivo vale "purché".
+tUn altro ammassi pure per sé ricchezze di oro fulvo e possieda molti iugeri di terreno coltivato, lui che una continua fatica spaventa per la vicinanza del nemico, e a cui i segnali delle trombe di guerra scacciano il sonno: me la mia povertà conduca per una vita tranquilla, purché il mio focolare splenda di un fuoco sempre acceso.
+#phi0472|Catullo, 22, 18-21
+qNimirum idem omnes fallimur, neque est quisquam
+qquem non in aliqua re videre Suffenum
+qpossis. Suus cuique attributus est error,
+qsed non videmus manticae quod in tergo est.
+lnimirum: certamente, senza dubbio
+lfallo 3, fefelli: ingannare; passivo: ingannarsi
+lattribuo 3, attribui, attributum: assegnare
+lmantica, -ae f.: bisaccia
+ltergum, -i n.: schiena
+hSuffeno è un pessimo poeta convinto di essere bravissimo.
+hIdem è accusativo neutro: "commettiamo lo stesso errore". Neque est quisquam quem possis: "e non c'è nessuno che tu non possa...".
+hOrdina: non videmus (id) manticae quod in tergo est, con manticae genitivo partitivo. Nella favola di Esopo portiamo i difetti altrui davanti e i nostri dietro.
+tCerto, tutti cadiamo nello stesso errore, e non c'è nessuno in cui tu non possa vedere, in qualche cosa, un Suffeno. A ciascuno è stato assegnato il suo difetto, ma non vediamo la parte di bisaccia che ci sta sulla schiena.
+#phi0959|Ovidio, Metamorfosi 8, 707-710
+q"Esse sacerdotes delubraque vestra tueri
+qposcimus; et quoniam concordes egimus annos,
+qauferat hora duos eadem, ne coniugis umquam
+qbusta meae videam neu sim tumulandus ab illa."
+ldelubrum, -i n.: tempio
+ltueor 2: custodire
+laufero, -fers, abstuli, ablatum: portare via
+lbustum, -i n.: tomba
+ltumulo 1: seppellire
+hIl vecchio Filemone risponde agli dèi, che hanno invitato lui e la moglie Bauci a esprimere un desiderio.
+hAuferat è congiuntivo desiderativo, con soggetto hora eadem e oggetto duos ("noi due").
+hNe... neu introducono due finali negative. Sim tumulandus è perifrastica passiva, con ab illa come agente.
+t"Chiediamo di essere sacerdoti e di custodire il vostro tempio; e poiché abbiamo trascorso gli anni in concordia, la stessa ora ci porti via tutti e due, perché io non veda mai la tomba di mia moglie e non debba essere sepolto da lei."
+#phi0472|Catullo, 13
+qCenabis bene, mi Fabulle, apud me
+qpaucis, si tibi di favent, diebus,
+qsi tecum attuleris bonam atque magnam
+qcenam, non sine candida puella
+qet vino et sale et omnibus cachinnis.
+lfaveo 2 (+ dativo): favorire
+ladfero, adfers, attuli, allatum: portare
+lsal, salis m.: sale; (figurato) spirito
+lcachinnus, -i m.: risata
+hPaucis diebus: "fra pochi giorni". Di = dei.
+hAttuleris è futuro anteriore: prima porti, poi ceni.
+hNon sine è una litote e regge anche vino, sale, cachinnis.
+tCenerai bene da me, caro Fabullo, tra pochi giorni, se gli dèi ti sono favorevoli e se porterai con te una cena buona e abbondante, non senza una bella ragazza e vino e spirito e risate d'ogni genere.
+#phi0959|Ovidio, Metamorfosi 4, 73-77
+q"Invide" dicebant "paries, quid amantibus obstas?
+qQuantum erat, ut sineres toto nos corpore iungi,
+qaut hoc si nimium est, vel ad oscula danda pateres?
+qNec sumus ingrati: tibi nos debere fatemur,
+qquod datus est verbis ad amicas transitus aures."
+lparies, -etis m.: parete
+lobsto 1 (+ dativo): essere d'ostacolo
+lsino 3, sivi, situm: permettere
+lpateo 2, patui: essere aperto, aprirsi
+lfateor 2, fassus sum: riconoscere
+hPiramo e Tisbe si parlano attraverso la fessura di un muro. Invide paries è vocativo.
+hQuantum erat, ut...: "quanto ti costava lasciare che...?". Ad oscula danda è ad + gerundivo, finale.
+hQuod datus est spiega che cosa gli devono: "il fatto che fu dato un passaggio alle parole".
+t"Parete invidiosa," dicevano "perché ostacoli due innamorati? Che cosa ti costava lasciarci unire con tutto il corpo o, se questo è troppo, almeno aprirti perché ci dessimo dei baci? Ma non siamo ingrati: riconosciamo di dovere a te se alle nostre parole fu dato un passaggio fino alle orecchie amate."
+#phi0472|Catullo, 1
+qCui dono lepidum novum libellum
+qarido modo pumice expolitum?
+qCorneli, tibi; namque tu solebas
+qmeas esse aliquid putare nugas.
+llepidus, -a, -um: grazioso, elegante
+lpumex, -icis m.: pietra pomice
+lexpolio 4: levigare, lucidare
+lsoleo 2, solitus sum: essere solito
+lnugae, -arum f.: cose da nulla, bagattelle
+hCon la pomice si levigavano i bordi del rotolo di papiro: arido pumice è ablativo di strumento, modo vale "or ora".
+hCorneli è vocativo: è lo storico Cornelio Nepote. Con tibi sottintendi dono.
+hMeas nugas esse aliquid è infinitiva retta da putare; aliquid vale "qualcosa di valore".
+tA chi dono questo grazioso libretto nuovo, appena levigato con l'arida pomice? A te, Cornelio: perché tu eri solito pensare che le mie cosette valessero qualcosa.
+#phi0690|Virgilio, Bucoliche 9, 51-54
+qOmnia fert aetas, animum quoque: saepe ego longos
+qcantando puerum memini me condere soles:
+qnunc oblita mihi tot carmina; vox quoque Moerim
+qiam fugit ipsa; lupi Moerim videre priores.
+laetas, -atis f.: età, tempo
+lanimus, -i m.: (qui) memoria
+lmemini, meminisse: ricordare
+lcondo 3, condidi, conditum: (qui) portare a termine, veder tramontare
+lobliviscor 3, oblitus sum: dimenticare
+hParla il vecchio pastore Meri, che dice di sé Moerim. Fert vale aufert, "porta via".
+hOrdina: memini me puerum saepe condere longos soles cantando. Soles sono le giornate.
+hOblita (sunt) ha qui senso passivo, con mihi dativo d'agente. Si credeva che perdesse la voce chi era visto da un lupo per primo; videre = viderunt.
+tTutto porta via il tempo, anche la memoria: ricordo che spesso, da ragazzo, facevo tramontare cantando le lunghe giornate; ora ho dimenticato tanti canti; anche la voce stessa ormai abbandona Meri; i lupi hanno visto Meri per primi.
+#phi0472|Catullo, 3
+qLugete, o Veneres Cupidinesque
+qet quantum est hominum venustiorum!
+qPasser mortuus est meae puellae,
+qpasser, deliciae meae puellae,
+qquem plus illa oculis suis amabat.
+llugeo 2: piangere
+lvenustus, -a, -um: sensibile alla bellezza
+lpasser, -eris m.: passero
+ldeliciae, -arum f.: gioia, delizia
+hQuantum est + genitivo partitivo: "quanti uomini ci sono".
+hMeae puellae è genitivo nel terzo e nel quarto verso; deliciae è apposizione, plurale con senso singolare.
+hOculis suis è ablativo di paragone retto da plus.
+tPiangete, Veneri e Amorini, e quanti uomini sensibili alla bellezza ci sono! È morto il passero della mia ragazza, il passero, gioia della mia ragazza, che lei amava più dei suoi occhi.
+#phi0959|Ovidio, Metamorfosi 1, 107-112
+qVer erat aeternum, placidique tepentibus auris
+qmulcebant zephyri natos sine semine flores.
+qMox etiam fruges tellus inarata ferebat,
+qnec renovatus ager gravidis canebat aristis;
+qflumina iam lactis, iam flumina nectaris ibant,
+qflavaque de viridi stillabant ilice mella.
+lmulceo 2, mulsi, mulsum: accarezzare
+lfruges, -um f.: messi
+linaratus, -a, -um: non arato
+lcaneo 2: biancheggiare
+larista, -ae f.: spiga
+lilex, -icis f.: leccio
+hÈ l'età dell'oro. Tepentibus auris è ablativo di strumento, retto da mulcebant.
+hCanebat viene da caneo, "biancheggiare", non da cano, "cantare". Nec nega renovatus: "e il campo, non rinnovato (dall'aratro)...".
+hFlava va con mella, plurale poetico; viridi con ilice.
+tLa primavera era eterna, e i placidi zefiri accarezzavano con tiepide brezze i fiori nati senza seme. Presto la terra, senza essere arata, produceva anche le messi, e il campo, mai rinnovato, biancheggiava di spighe pesanti; scorrevano ora fiumi di latte, ora fiumi di nettare, e biondo miele stillava dal verde leccio.
+#phi0472|Catullo, 96
+qSi quicquam mutis gratum acceptumve sepulcris
+qaccidere a nostro, Calve, dolore potest,
+qquo desiderio veteres renovamus amores
+qatque olim missas flemus amicitias,
+qcerte non tanto mors immatura dolori est
+qQuintiliae, quantum gaudet amore tuo.
+lmutus, -a, -um: muto, silenzioso
+lacceptus, -a, -um: gradito
+lolim: un tempo
+lmitto 3, misi, missum: (qui) lasciare andare, perdere
+limmaturus, -a, -um: prematuro
+hIl poeta consola l'amico Calvo per la morte dell'amata Quintilia.
+hQuo desiderio: "il rimpianto con cui", spiega nostro dolore.
+hTanto dolori est Quintiliae è un doppio dativo: "è di così grande dolore per Quintilia".
+tSe ai muti sepolcri può giungere qualcosa di caro e gradito dal nostro dolore, Calvo, dal rimpianto con cui facciamo rivivere gli antichi amori e piangiamo le amicizie perdute un tempo, certo per Quintilia la morte prematura non è un dolore così grande quanto è grande la gioia del tuo amore.
+#phi0959|Ovidio, Eroidi 1, 53-56
+qIam seges est, ubi Troia fuit, resecandaque falce
+qluxuriat Phrygio sanguine pinguis humus;
+qsemisepulta virum curvis feriuntur aratris
+qossa, ruinosas occulit herba domos.
+lseges, -etis f.: campo di grano, messe
+lreseco 1, resecui, resectum: tagliare, mietere
+lluxurio 1: essere rigoglioso
+lhumus, -i f.: terra
+lferio 4: colpire
+locculo 3, occului, occultum: nascondere
+hPenelope scrive a Ulisse, che non è ancora tornato da Troia.
+hResecanda e pinguis vanno con humus, femminile: "la terra da mietere", "grassa di sangue".
+hVirum = virorum. Ordina: semisepulta ossa virum feriuntur curvis aratris.
+tOrmai c'è un campo di grano dove fu Troia, e la terra, pronta per la falce, è rigogliosa, grassa di sangue frigio; gli aratri ricurvi urtano le ossa semisepolte degli uomini, l'erba nasconde le case in rovina.
+#phi0472|Catullo, 31, 7-10
+qO quid solutis est beatius curis,
+qcum mens onus reponit, ac peregrino
+qlabore fessi venimus larem ad nostrum
+qdesideratoque adquiescimus lecto?
+lsolvo 3, solvi, solutum: sciogliere
+lrepono 3, reposui, repositum: deporre
+lperegrinus, -a, -um: straniero, in terra straniera
+lLar, Laris m.: Lare, dio del focolare; (figurato) casa
+ladquiesco 3, adquievi: riposare
+hIl poeta è tornato nella sua villa di Sirmione dopo un viaggio in Asia.
+hSolutis curis è ablativo di paragone retto da beatius: "che cosa è più felice degli affanni dissolti?".
+hPeregrino labore è ablativo di causa retto da fessi; larem ad nostrum = ad nostrum larem.
+tChe cosa c'è di più felice degli affanni dissolti, quando la mente depone il suo peso e, stanchi per le fatiche in terra straniera, arriviamo alla nostra casa e riposiamo nel letto tanto desiderato?
+#phi0959|Ovidio, Metamorfosi 4, 55-58
+qPyramus et Thisbe, iuvenum pulcherrimus alter,
+qaltera, quas Oriens habuit, praelata puellis,
+qcontiguas tenuere domos, ubi dicitur altam
+qcoctilibus muris cinxisse Semiramis urbem.
+lalter... altera: l'uno... l'altra
+lpraefero, -fers, -tuli, praelatum (+ dativo): preferire a
+lcoctilis, -e: di mattoni cotti
+lcingo 3, cinxi, cinctum: circondare
+hAltera praelata puellis quas Oriens habuit: la relativa precede il suo antecedente.
+hTenuere = tenuerunt. Dicitur è personale: Semiramis dicitur cinxisse.
+hAltam va con urbem: è Babilonia.
+tPiramo e Tisbe, lui il più bello dei giovani, lei superiore a tutte le ragazze che ebbe l'Oriente, abitavano case vicine, là dove si dice che Semiramide abbia cinto l'alta città con mura di mattoni.
+#phi0472|Catullo, 49
+qDisertissime Romuli nepotum,
+qquot sunt quotque fuere, Marce Tulli,
+qquotque post aliis erunt in annis,
+qgratias tibi maximas Catullus
+qagit pessimus omnium poeta,
+qtanto pessimus omnium poeta
+qquanto tu optimus omnium patronus.
+ldisertus, -a, -um: eloquente
+lnepos, -otis m.: nipote, discendente
+lquot: quanti
+lgratias ago 3 (+ dativo): ringraziare
+lpatronus, -i m.: avvocato difensore
+hMarco Tullio è Cicerone, chiamato con solenni vocativi: non è chiaro se Catullo sia sincero o ironico.
+hFuere = fuerunt. I nipoti di Romolo sono i Romani.
+hTanto... quanto: "di tanto... di quanto"; nell'ultimo verso sottintendi es.
+tO più eloquente dei nipoti di Romolo, quanti sono e quanti furono, Marco Tullio, e quanti saranno poi negli anni futuri, ti ringrazia moltissimo Catullo, il peggior poeta di tutti, tanto il peggior poeta di tutti quanto tu sei il miglior avvocato di tutti.
+#phi0690|Virgilio, Bucoliche 1, 1-5
+qTityre, tu patulae recubans sub tegmine fagi
+qsilvestrem tenui Musam meditaris avena;
+qnos patriae fines et dulcia linquimus arva:
+qnos patriam fugimus; tu, Tityre, lentus in umbra
+qformosam resonare doces Amaryllida silvas.
+lpatulus, -a, -um: ampio, dai larghi rami
+ltegmen, -inis n.: copertura
+lfagus, -i f.: faggio
+lmeditor 1: (qui) comporre, provare
+lavena, -ae f.: canna; (figurato) zampogna
+llentus, -a, -um: tranquillo, pigro
+hParla Melibeo, costretto a lasciare le sue terre, confiscate per darle ai soldati.
+hNota gli iperbati: patulae... fagi, silvestrem... Musam, tenui... avena. Musa sta per "canto".
+hDoces regge silvas (accusativo) e resonare: "insegni ai boschi a far risuonare...". Amaryllida è accusativo alla greca.
+tTitiro, tu, sdraiato al riparo di un ampio faggio, provi sulla zampogna sottile un canto di bosco; noi lasciamo la terra dei nostri padri e i dolci campi: noi fuggiamo dalla patria; tu, Titiro, tranquillo nell'ombra, insegni ai boschi a ripetere il nome della bella Amarilli.
+#phi0472|Catullo, 101
+qMultas per gentes et multa per aequora vectus
+qadvenio has miseras, frater, ad inferias,
+qut te postremo donarem munere mortis
+qet mutam nequiquam adloquerer cinerem.
+laequor, -oris n.: mare
+lveho 3, vexi, vectum: trasportare; passivo: viaggiare
+linferiae, -arum f.: offerte ai morti
+lmunus, -eris n.: dono
+lnequiquam: invano
+ladloquor 3: parlare a
+hVectus è participio perfetto riferito al soggetto, il poeta.
+hDonare aliquem aliqua re: te (accusativo) donarem munere (ablativo).
+hUt... donarem et adloquerer è finale. Cinis qui è femminile.
+tCondotto per molte genti e per molti mari, giungo, fratello, a queste tristi offerte funebri, per farti l'ultimo dono di morte e per parlare invano alla cenere muta.
+#phi0660|Tibullo, Elegie 1, 3, 47-50
+qNon acies, non ira fuit, non bella, nec ensem
+qinmiti saevus duxerat arte faber.
+qNunc Iove sub domino caedes et vulnera semper,
+qnunc mare, nunc leti mille repente viae.
+lacies, -ei f.: schiera di battaglia
+lensis, -is m.: spada
+linmitis, -e: spietato, crudele
+lduco 3, duxi, ductum: (qui) forgiare
+lcaedes, -is f.: strage
+lletum, -i n.: morte
+hI primi due versi parlano dell'età dell'oro, sotto il regno di Saturno; poi viene il presente, sotto Giove.
+hInmiti va con arte, saevus con faber: gli aggettivi si intrecciano con i nomi.
+hNegli ultimi due versi sottintendi sunt.
+tNon c'erano schiere, non c'era ira, non c'erano guerre, né il fabbro crudele aveva forgiato la spada con arte spietata. Ora, sotto il dominio di Giove, sempre stragi e ferite, ora il mare, ora all'improvviso mille vie di morte.
+#phi0472|Catullo, 86
+qQuintia formosa est multis, mihi candida, longa,
+qrecta est. Haec ego sic singula confiteor,
+qtotum illud formosa nego: nam nulla venustas,
+qnulla in tam magno est corpore mica salis.
+qLesbia formosa est, quae cum pulcherrima tota est,
+qtum omnibus una omnis subripuit Veneres.
+lconfiteor 2, confessus sum: ammettere
+lvenustas, -atis f.: grazia, fascino
+lmica, -ae f.: granello
+lsal, salis m.: sale; (figurato) spirito, brio
+lsubripio 3, subripui, subreptum: rubare
+hMultis e mihi sono dativi di giudizio: "per molti", "per me".
+hTotum illud formosa: "quella parola nel suo insieme, bella". Il poeta ammette i singoli pregi, non la bellezza.
+hCum... tum: "non solo... ma anche". Omnibus è dativo retto da subripuit; omnis = omnes, accusativo con Veneres.
+tPer molti Quinzia è bella; per me è candida, alta, ben dritta. Questi pregi, uno per uno, li ammetto, ma nego che nell'insieme sia bella: perché non c'è nessuna grazia, non c'è un granello di sale in un corpo così grande. Bella è Lesbia, che non solo è tutta splendida, ma da sola ha rubato a tutte ogni seduzione.
+#phi0660|Tibullo, Elegie 1, 10, 1-4
+qQuis fuit, horrendos primus qui protulit enses?
+qQuam ferus et vere ferreus ille fuit!
+qTum caedes hominum generi, tum proelia nata,
+qtum brevior dirae mortis aperta via est.
+lprofero, -fers, protuli, prolatum: tirare fuori, far conoscere
+lensis, -is m.: spada
+lferreus, -a, -um: di ferro, spietato
+lproelium, -ii n.: battaglia
+ldirus, -a, -um: terribile, funesto
+hOrdina: quis fuit (ille) qui primus protulit horrendos enses? Primus è predicativo: "per primo".
+hNota il gioco di suoni tra ferus e ferreus.
+hCon nata sottintendi sunt; hominum generi è dativo: "per il genere umano".
+tChi fu il primo che mise in mano agli uomini le spade orrende? Quanto fu feroce, e davvero di ferro! Allora nacquero per il genere umano le stragi, allora le battaglie, allora si aprì una via più breve per la morte funesta.
+#phi0959|Ovidio, Metamorfosi 2, 775-779
+qPallor in ore sedet, macies in corpore toto,
+qnusquam recta acies, livent rubigine dentes,
+qpectora felle virent, lingua est suffusa veneno.
+qRisus abest, nisi quem visi movere dolores.
+qNec fruitur somno, vigilacibus excita curis.
+lmacies, -ei f.: magrezza
+lacies, -ei f.: (qui) sguardo
+lrubigo, -inis f.: ruggine
+lfel, fellis n.: fiele, bile
+lsuffundo 3, suffudi, suffusum: cospargere, bagnare
+lfruor 3 (+ ablativo): godere di
+hÈ il ritratto dell'Invidia personificata. Con recta acies sottintendi est.
+hMovere = moverunt, perfetto. Quem è riferito a risus: "se non quello che...".
+hVisi dolores: "la vista dei dolori" (degli altri), alla lettera "i dolori visti".
+tIl pallore le sta sul viso, la magrezza in tutto il corpo, lo sguardo non è mai diritto, i denti sono lividi di ruggine, il petto è verde di fiele, la lingua è intrisa di veleno. Non ride mai, se non quando la muove al riso la vista del dolore; e non gode del sonno, tenuta desta da ansie insonni.
+#phi0134|Terenzio, Il punitore di se stesso 77-79
+qHomo sum: humani nihil a me alienum puto.
+qVel me monere hoc, vel percontari puta.
+qRectum est? Ego ut faciam; non est? Te ut deterream.
+lalienus, -a, -um (a + ablativo): estraneo a
+lvel... vel: o... oppure
+lpercontor 1: chiedere, informarsi
+lrectus, -a, -um: giusto
+ldeterreo 2: distogliere
+hCremete risponde al vicino Menedemo, che lo ha accusato di occuparsi dei fatti altrui.
+hHumani è genitivo partitivo retto da nihil. Alienum (esse) è retto da puto; puta è imperativo.
+hUt faciam e ut deterream sono finali e dipendono dall'idea di "te lo chiedo".
+tSono un uomo: niente di ciò che è umano lo considero estraneo a me. Pensa pure che io ti dia un consiglio, oppure che ti faccia una domanda. È giusto quello che fai? Chiedo per farlo anch'io; non lo è? Per distoglierti.
+#phi0959|Ovidio, Eroidi 10, 21-24
+qInterea toto clamavi in litore "Theseu!":
+qreddebant nomen concava saxa tuum,
+qet quotiens ego te, totiens locus ipse vocabat.
+qIpse locus miserae ferre volebat opem.
+llitus, -oris n.: spiaggia
+lreddo 3, reddidi, redditum: restituire
+lconcavus, -a, -um: cavo
+lquotiens... totiens: quante volte... altrettante volte
+lops, opis f.: aiuto
+hArianna, abbandonata su un'isola, scrive a Teseo. Theseu è vocativo alla greca.
+hOrdina: concava saxa reddebant nomen tuum: è l'eco.
+hCon ego te sottintendi vocabam. Miserae è dativo: "a me infelice".
+tIntanto per tutta la spiaggia gridai "Teseo!": le rocce cave rimandavano il tuo nome, e quante volte io ti chiamavo, altrettante ti chiamava il luogo stesso. Il luogo stesso voleva portare aiuto a me infelice.
+#phi0134|Terenzio, Il punitore di se stesso 503-506
+qIta comparatam esse hominum naturam omnium,
+qaliena ut melius videant et diiudicent
+qquam sua! An eo fit quia in re nostra aut gaudio
+qsumus praepediti nimio aut aegritudine?
+lcomparo 1: preparare, costituire
+lalienus, -a, -um: altrui
+ldiiudico 1: giudicare, distinguere
+lpraepedio 4, praepedivi, praepeditum: ostacolare, impacciare
+laegritudo, -inis f.: afflizione, dolore
+hComparatam esse naturam è infinitiva esclamativa, senza verbo reggente: "che la natura sia fatta così!".
+hIta... ut videant et diiudicent: consecutiva; aliena e sua sono neutri plurali.
+hEo... quia: "per questo, perché". Gaudio nimio e aegritudine sono ablativi retti da praepediti.
+tPossibile che la natura di tutti gli uomini sia fatta in modo che vedano e giudichino meglio le cose altrui che le proprie! O forse accade perché nelle nostre faccende siamo impacciati dalla troppa gioia o dal dolore?
+#phi0959|Ovidio, Metamorfosi 7, 17-21
+q"Excute virgineo conceptas pectore flammas,
+qsi potes, infelix! Si possem, sanior essem.
+qSed trahit invitam nova vis, aliudque cupido,
+qmens aliud suadet. Video meliora proboque,
+qdeteriora sequor."
+lexcutio 3, excussi, excussum: scuotere via
+lconcipio 3, concepi, conceptum: accogliere dentro di sé
+linvitus, -a, -um: contro voglia
+lsuadeo 2, suasi, suasum: consigliare
+ldeterior, -ius: peggiore
+hMedea si è innamorata di Giasone e parla a se stessa. Excute è imperativo.
+hSi possem, essem: periodo ipotetico dell'irrealtà, nel presente.
+hAliud... aliud: "una cosa... un'altra". Con invitam sottintendi me.
+t"Scaccia dal tuo cuore di ragazza le fiamme che vi si sono accese, se puoi, infelice! Se potessi, sarei più assennata. Ma una forza nuova mi trascina contro la mia volontà; una cosa consiglia il desiderio, un'altra la ragione. Vedo il meglio e lo approvo, ma seguo il peggio."
+#phi0472|Catullo, 75
+qHuc est mens deducta tua, mea Lesbia, culpa,
+qatque ita se officio perdidit ipsa suo,
+qut iam nec bene velle queat tibi, si optuma fias,
+qnec desistere amare, omnia si facias.
+lhuc: qui, a questo punto
+lofficium, -i n.: dovere, devozione
+lbene velle (+ dativo): voler bene, stimare
+lqueo, quis, quivi, quire: potere
+ldesisto 3: smettere
+hTua va con culpa, ablativo di causa: "per colpa tua, Lesbia mia". Mens è la mente, l'animo del poeta.
+hUt... queat è consecutiva, annunciata da huc e ita.
+hSi fias, si facias: ipotesi presentate come possibili. Optuma = optima.
+tA questo punto è stato ridotto il mio animo per colpa tua, Lesbia mia, e così si è rovinato da sé con la sua devozione, che ormai non potrebbe volerti bene, se tu diventassi la migliore delle donne, né smettere di amarti, qualunque cosa tu facessi.
+#phi0959|Ovidio, Metamorfosi 6, 349-351
+q"Quid prohibetis aquis? Usus communis aquarum est.
+qNec solem proprium natura nec aera fecit
+qnec tenues undas: ad publica munera veni."
+lprohibeo 2: tenere lontano
+lusus, -us m.: uso
+lproprius, -a, -um: di proprietà privata
+laer, aeris m.: aria
+ltenuis, -e: leggero, sottile
+lmunus, -eris n.: dono
+hLatona, assetata, parla ai contadini che non la lasciano bere da uno stagno.
+hAquis è ablativo di allontanamento retto da prohibetis; sottintendi me.
+hProprium è predicativo dell'oggetto e vale anche per aera (accusativo alla greca) e undas.
+t"Perché mi tenete lontana dall'acqua? L'uso dell'acqua è comune a tutti. La natura non ha fatto proprietà di qualcuno né il sole né l'aria né le onde leggere: sono venuta a prendere un dono che è di tutti."
+#phi0472|Catullo, 109
+qIucundum, mea vita, mihi proponis amorem
+qhunc nostrum inter nos perpetuumque fore.
+qDi magni, facite ut vere promittere possit
+qatque id sincere dicat et ex animo,
+qut liceat nobis tota perducere vita
+qaeternum hoc sanctae foedus amicitiae.
+liucundus, -a, -um: felice, piacevole
+lpropono 3, proposui, propositum: promettere, prospettare
+lsincere: sinceramente
+lperduco 3, perduxi, perductum: condurre fino in fondo
+lfoedus, -eris n.: patto
+hHunc amorem nostrum fore iucundum perpetuumque: infinitiva retta da proponis. Fore = futurum esse.
+hFacite ut... possit... dicat: "fate che possa... e lo dica".
+hTota vita è ablativo: "per tutta la vita".
+tTu mi prometti, vita mia, che questo nostro amore sarà felice e durerà per sempre tra noi. Grandi dèi, fate che possa prometterlo davvero e che lo dica sinceramente e con il cuore, perché ci sia concesso di portare avanti per tutta la vita questo eterno patto di sacra amicizia.
+#phi0959|Ovidio, Metamorfosi 1, 5-9
+qAnte mare et terras et quod tegit omnia caelum
+qunus erat toto naturae vultus in orbe,
+qquem dixere chaos: rudis indigestaque moles
+qnec quicquam nisi pondus iners congestaque eodem
+qnon bene iunctarum discordia semina rerum.
+lvultus, -us m.: volto, aspetto
+lindigestus, -a, -um: disordinato
+lmoles, -is f.: massa
+lcongero 3, congessi, congestum: ammucchiare
+liungo 3, iunxi, iunctum: unire
+hQuod è riferito a caelum, che lo segue: et caelum quod tegit omnia.
+hDixere = dixerunt, con doppio accusativo: quem (oggetto) e chaos (predicativo).
+hEodem è avverbio: "nello stesso luogo". Ordina: semina discordia rerum non bene iunctarum.
+tPrima del mare, delle terre e del cielo che tutto ricopre, unico era l'aspetto della natura in tutto l'universo, e lo chiamarono caos: una massa informe e disordinata, nient'altro che un peso inerte e, ammucchiati nello stesso luogo, i semi discordi di cose non bene congiunte.
+#phi0660|Tibullo, Elegie 1, 10, 45-48
+qInterea pax arva colat. Pax candida primum
+qduxit araturos sub iuga curva boves,
+qpax aluit vites et sucos condidit uvae,
+qfunderet ut nato testa paterna merum.
+larvum, -i n.: campo
+liugum, -i n.: giogo
+lalo 3, alui, altum: nutrire
+lsucus, -i m.: succo
+ltesta, -ae f.: anfora di terracotta
+lmerum, -i n.: vino puro
+hColat è congiuntivo esortativo: "coltivi la pace i campi". La pace è rappresentata come una dea.
+hAraturos è participio futuro con valore finale: "i buoi perché arassero".
+hOrdina: ut testa paterna funderet merum nato, finale.
+tIntanto sia la pace a coltivare i campi. La candida pace per prima condusse i buoi ad arare sotto il giogo ricurvo, la pace nutrì le viti e ripose il succo dell'uva, perché l'anfora del padre versasse vino al figlio.
+#phi0472|Catullo, 51
+qIlle mi par esse deo videtur,
+qille, si fas est, superare divos
+qqui sedens adversus identidem te
+qspectat et audit
+qdulce ridentem, misero quod omnis
+qeripit sensus mihi.
+lpar, paris (+ dativo): pari, uguale
+lfas n. indeclinabile: ciò che è lecito
+ldivus, -i m.: dio
+lidentidem: più volte, di continuo
+leripio 3, eripui, ereptum: strappare
+hMi = mihi. Videtur ha costruzione personale: ille videtur esse... superare, "mi sembra che lui sia...".
+hTe... dulce ridentem è l'oggetto di spectat et audit; dulce è neutro con valore di avverbio.
+hQuod riassume quanto precede: "e questo". Omnis = omnes, accusativo con sensus; misero mihi è dativo retto da eripit.
+tMi sembra pari a un dio, mi sembra, se è lecito dirlo, superiore agli dèi colui che, sedendo di fronte a te, di continuo ti guarda e ti ascolta ridere dolcemente: e questo a me, infelice, strappa tutti i sensi.
+#phi0660|Tibullo, Elegie 1, 1, 59-62
+qTe spectem, suprema mihi cum venerit hora,
+qte teneam moriens deficiente manu.
+qFlebis et arsuro positum me, Delia, lecto,
+qtristibus et lacrimis oscula mixta dabis.
+lsupremus, -a, -um: ultimo
+ldeficio 3, defeci, defectum: venire meno
+lfleo 2, flevi, fletum: piangere
+lardeo 2, arsi, arsum: bruciare
+lmisceo 2, miscui, mixtum: mescolare
+hSpectem e teneam sono congiuntivi desiderativi: "possa io guardarti".
+hArsuro è participio futuro concordato con lecto: è il letto funebre, che sarà bruciato sul rogo.
+hOrdina: et dabis oscula mixta tristibus lacrimis.
+tPossa io guardare te, quando sarà venuta la mia ultima ora, possa io, morendo, tenere te con la mano che vien meno. Piangerai, Delia, me deposto sul letto destinato alle fiamme, e mi darai baci mescolati a lacrime tristi.
 #phi0472|Catullo, 5
 qVivamus, mea Lesbia, atque amemus,
 qrumoresque senum severiorum
@@ -153,49 +1506,21 @@ hVivamus, amemus, aestimemus sono congiuntivi esortativi.
 hUnius assis è genitivo di stima: "un soldo solo". Severiorum è comparativo assoluto: "troppo severi".
 hNox est dormienda è perifrastica passiva; nobis è dativo d'agente.
 tViviamo, mia Lesbia, e amiamo, e i mormorii dei vecchi troppo severi stimiamoli tutti un soldo solo. I soli possono tramontare e tornare: noi, quando la breve luce è tramontata una volta, dobbiamo dormire una sola notte eterna.
-#phi0472|Catullo, 101
-qMultas per gentes et multa per aequora vectus
-qadvenio has miseras, frater, ad inferias,
-qut te postremo donarem munere mortis
-qet mutam nequiquam adloquerer cinerem.
-laequor, -oris n.: mare
-lveho 3, vexi, vectum: trasportare; passivo: viaggiare
-linferiae, -arum f.: offerte ai morti
-lmunus, -eris n.: dono
-lnequiquam: invano
-ladloquor 3: parlare a
-hVectus è participio perfetto riferito al soggetto, il poeta.
-hDonare aliquem aliqua re: te (accusativo) donarem munere (ablativo).
-hUt... donarem et adloquerer è finale. Cinis qui è femminile.
-tCondotto per molte genti e per molti mari, giungo, fratello, a queste tristi offerte funebri, per farti l'ultimo dono di morte e per parlare invano alla cenere muta.
-#phi0472|Catullo, 8
-qMiser Catulle, desinas ineptire,
-qet quod vides perisse perditum ducas.
-qFulsere quondam candidi tibi soles.
-ldesino 3: smettere
-lineptio 4: fare sciocchezze
-lpereo 4, perii: andare perduto
-lduco 3: (qui) considerare
-lfulgeo 2, fulsi: splendere
-lquondam: un tempo
-hDesinas e ducas sono congiuntivi esortativi: il poeta parla a se stesso.
-hOrdina: ducas perditum (id) quod vides perisse.
-hFulsere = fulserunt.
-tInfelice Catullo, smetti di fare sciocchezze, e ciò che vedi perduto consideralo perduto. Splendettero un tempo per te luminosi i soli.
-#phi0472|Catullo, 13
-qCenabis bene, mi Fabulle, apud me
-qpaucis, si tibi di favent, diebus,
-qsi tecum attuleris bonam atque magnam
-qcenam, non sine candida puella
-qet vino et sale et omnibus cachinnis.
-lfaveo 2 (+ dativo): favorire
-ladfero, adfers, attuli, allatum: portare
-lsal, salis m.: sale; (figurato) spirito
-lcachinnus, -i m.: risata
-hPaucis diebus: "fra pochi giorni". Di = dei.
-hAttuleris è futuro anteriore: prima porti, poi ceni.
-hNon sine è una litote e regge anche vino, sale, cachinnis.
-tCenerai bene da me, caro Fabullo, tra pochi giorni, se gli dèi ti sono favorevoli e se porterai con te una cena buona e abbondante, non senza una bella ragazza e vino e spirito e risate d'ogni genere.
+#phi0134|Terenzio, I fratelli 74-77
+qHoc patrium est, potius consuefacere filium
+qsua sponte recte facere quam alieno metu.
+qHoc pater ac dominus interest; hoc qui nequit,
+qfateatur nescire imperare liberis.
+lpatrius, -a, -um: di padre, da padre
+lconsuefacio 3, consuefeci, consuefactum: abituare
+lsua sponte: di propria iniziativa
+lintersum, interes, interfui, interesse: essere differente
+lnequeo, nequis, nequivi, nequire: non potere
+lfateor 2, fassus sum: ammettere
+hHoc patrium est anticipa l'infinito consuefacere, che regge a sua volta filium recte facere. Potius va con quam.
+hAlieno metu: "per paura degli altri", ablativo di causa.
+hHoc... interest: "in questo differiscono". Fateatur è congiuntivo esortativo: "ammetta".
+tQuesto è il compito di un padre: abituare il figlio ad agire bene di propria iniziativa, piuttosto che per paura degli altri. In questo sono diversi un padre e un padrone; chi non ne è capace, ammetta di non saper comandare ai figli.
 #phi0472|Catullo, 72
 qDicebas quondam solum te nosse Catullum,
 qLesbia, nec prae me velle tenere Iovem.
@@ -210,154 +1535,197 @@ hTe è soggetto dell'infinitiva: te nosse solum Catullum, "che conoscevi solo Ca
 hIuppiter fa Iovem all'accusativo.
 hUt con l'indicativo è comparativo; con vulgus amicam sottintendi diligit.
 tDicevi un tempo di conoscere solo Catullo, Lesbia, e di non volere Giove al posto mio. Allora ti amai non solo come la gente ama un'amante, ma come un padre ama i figli e i generi.
-#phi0472|Catullo, 3
-qLugete, o Veneres Cupidinesque
-qet quantum est hominum venustiorum!
-qPasser mortuus est meae puellae,
-qpasser, deliciae meae puellae,
-qquem plus illa oculis suis amabat.
-llugeo 2: piangere
-lvenustus, -a, -um: sensibile alla bellezza
-lpasser, -eris m.: passero
-ldeliciae, -arum f.: gioia, delizia
-hQuantum est + genitivo partitivo: "quanti uomini ci sono".
-hMeae puellae è genitivo nel terzo e nel quarto verso; deliciae è apposizione, plurale con senso singolare.
-hOculis suis è ablativo di paragone retto da plus.
-tPiangete, Veneri e Amorini, e quanti uomini sensibili alla bellezza ci sono! È morto il passero della mia ragazza, il passero, gioia della mia ragazza, che lei amava più dei suoi occhi.
-#phi0959|Ovidio, Metamorfosi 1, 89-93
-qAurea prima sata est aetas, quae vindice nullo,
-qsponte sua, sine lege fidem rectumque colebat.
-qPoena metusque aberant, nec verba minantia fixo
-qaere legebantur, nec supplex turba timebat
-qiudicis ora sui, sed erant sine vindice tuti.
-lsero 3, sevi, satum: seminare, generare
-lvindex, -icis m.: chi punisce
-lsponte sua: spontaneamente
-laes, aeris n.: bronzo
-lminor 1: minacciare
-hVindice nullo è ablativo assoluto nominale: "senza nessuno che punisse".
-hFixo aere: le leggi erano esposte su tavole di bronzo. Verba minantia è il soggetto di legebantur.
-hOra è accusativo plurale di os, oris: "il volto". Con erant tuti il soggetto passa a "gli uomini".
-tPer prima nacque l'età dell'oro, che senza nessuno che punisse, spontaneamente, senza legge, coltivava la lealtà e la giustizia. Non c'erano pena e paura, non si leggevano parole minacciose sul bronzo affisso, né la folla supplice temeva il volto del suo giudice: erano sicuri senza chi li difendesse.
-#phi0959|Ovidio, Metamorfosi 4, 55-58
-qPyramus et Thisbe, iuvenum pulcherrimus alter,
-qaltera, quas Oriens habuit, praelata puellis,
-qcontiguas tenuere domos, ubi dicitur altam
-qcoctilibus muris cinxisse Semiramis urbem.
-lalter... altera: l'uno... l'altra
-lpraefero, -fers, -tuli, praelatum (+ dativo): preferire a
-lcoctilis, -e: di mattoni cotti
-lcingo 3, cinxi, cinctum: circondare
-hAltera praelata puellis quas Oriens habuit: la relativa precede il suo antecedente.
-hTenuere = tenuerunt. Dicitur è personale: Semiramis dicitur cinxisse.
-hAltam va con urbem: è Babilonia.
-tPiramo e Tisbe, lui il più bello dei giovani, lei superiore a tutte le ragazze che ebbe l'Oriente, abitavano case vicine, là dove si dice che Semiramide abbia cinto l'alta città con mura di mattoni.
-#phi0975|Fedro, Favole 1, 1
-qAd rivum eundem lupus et agnus venerant
-qSiti compulsi; superior stabat lupus
-qLongeque inferior agnus. Tunc fauce improba
-qLatro incitatus iurgii causam intulit.
-lsitis, -is f. (abl. siti): sete
-lcompello 3, compuli, compulsum: spingere
-lfaux, faucis f.: gola; (figurato) ingordigia
-liurgium, -i n.: litigio
-linfero, -fers, intuli: portare, causare
-hSiti è ablativo di causa efficiente retto da compulsi.
-hSuperior e inferior sono predicativi: "più in alto... più in basso" lungo il ruscello.
-hFauce improba si lega a incitatus. Latro è il lupo.
-tAllo stesso ruscello erano venuti un lupo e un agnello, spinti dalla sete; il lupo stava più in alto e l'agnello molto più in basso. Allora il predone, stimolato dalla gola insaziabile, tirò fuori un pretesto per litigare.
-#phi0959|Ovidio, Metamorfosi 1, 548-551
-qVix prece finita torpor gravis occupat artus:
-qmollia cinguntur tenui praecordia libro,
-qin frondem crines, in ramos bracchia crescunt,
-qpes modo tam velox pigris radicibus haeret.
-lprex, precis f.: preghiera
-lartus, -us m.: arto
-lpraecordia, -orum n.: petto
-lliber, -bri m.: corteccia
-lpiger, -gra, -grum: pigro, immobile
-lhaereo 2: restare attaccato
-hÈ Dafne che si trasforma in alloro. Prece finita è ablativo assoluto; vix: "appena".
-hLiber qui non è "libro" ma "corteccia": tenui libro è ablativo di mezzo.
-hModo è avverbio: "poco fa".
-tAppena finita la preghiera, un pesante torpore le invade le membra: il morbido petto è avvolto da una corteccia sottile, i capelli crescono in fronde, le braccia in rami, il piede poco fa così veloce resta fisso in pigre radici.
-#phi1294|Marziale, Epigrammi 5, 34
-qHanc tibi, Fronto pater, genetrix Flaccilla, puellam
-qOscula commendo deliciasque meas,
-qParvola ne nigras horrescat Erotion umbras
-qOraque Tartarei prodigiosa canis.
-losculum, -i n.: bacio
-lcommendo 1: affidare
-lhorresco 3: rabbrividire davanti a
-los, oris n.: bocca, muso
-lprodigiosus, -a, -um: mostruoso
-hMarziale affida ai genitori morti la piccola schiava Erotion.
-hOscula e delicias sono apposizioni di puellam: "miei baci e mia gioia".
-hNe horrescat è finale negativa; parvola (= parvula) va con Erotion. Il cane è Cerbero.
-tA te, padre Frontone, a te, madre Flaccilla, affido questa bambina, miei baci e mia gioia, perché la piccola Erotion non rabbrividisca davanti alle nere ombre e alle bocche mostruose del cane del Tartaro.
+#phi0690|Virgilio, Bucoliche 7, 45-48
+qMuscosi fontes et somno mollior herba,
+qet quae vos rara viridis tegit arbutus umbra,
+qsolstitium pecori defendite; iam venit aestas
+qtorrida, iam lento turgent in palmite gemmae.
+larbutus, -i f.: corbezzolo
+lsolstitium, -ii n.: solstizio; (qui) calura estiva
+ldefendo 3, defendi, defensum: (qui) tenere lontano
+lturgeo 2: essere gonfio
+lpalmes, -itis m.: tralcio di vite
+lgemma, -ae f.: (qui) gemma, germoglio
+hFontes, herba e arbutus sono vocativi, a cui si rivolge l'imperativo defendite. Somno è ablativo di paragone.
+hOrdina: et viridis arbutus, quae vos tegit rara umbra. Rara umbra è ablativo.
+hPecori è dativo: "tenete lontana dal gregge la calura".
+tFonti muscose ed erba più morbida del sonno, e tu, verde corbezzolo, che le copri con la tua ombra rada, tenete lontana dal gregge la calura estiva; già viene l'estate torrida, già sul flessibile tralcio si gonfiano le gemme.
+#phi0959|Ovidio, Amori 3, 11, 37-40
+qNequitiam fugio, fugientem forma reducit;
+qaversor morum crimina, corpus amo.
+qSic ego nec sine te nec tecum vivere possum,
+qet videor voti nescius esse mei.
+lnequitia, -ae f.: dissolutezza, cattiva condotta
+lforma, -ae f.: bellezza
+laversor 1: respingere, detestare
+lmores, -um m.: costumi, condotta
+lvotum, -i n.: desiderio
+lnescius, -a, -um (+ genitivo): che non sa
+hFugientem è participio presente; sottintendi me: "mentre fuggo".
+hNota le antitesi: morum crimina e corpus, sine te e tecum.
+hVideor è costruito personalmente: "sembro non sapere".
+tFuggo la tua dissolutezza, ma mentre fuggo la tua bellezza mi riporta indietro; detesto le colpe della tua condotta, ma amo il tuo corpo. Così non posso vivere né senza di te né con te, e mi sembra di non sapere che cosa desidero.
+#phi0134|Terenzio, L'eunuco 59-63
+qIn amore haec omnia insunt vitia: iniuriae,
+qsuspiciones, inimicitiae, indutiae,
+qbellum, pax rursum. Incerta haec si tu postules
+qratione certa facere, nihilo plus agas
+qquam si des operam ut cum ratione insanias.
+linsum, ines, infui, inesse: esserci dentro, trovarsi in
+lindutiae, -arum f.: tregua
+lrursum: di nuovo
+lpostulo 1: pretendere
+loperam do 1: impegnarsi, darsi da fare
+linsanio 4: essere pazzo
+hUn servo parla al giovane padrone innamorato.
+hSi postules... agas: periodo ipotetico della possibilità. Certa è predicativo: "rendere certe queste cose incerte".
+hNihilo plus agas quam si: "non otterresti niente di più che se". Ratione è ablativo di strumento.
+tNell'amore ci sono tutti questi difetti: offese, sospetti, inimicizie, tregue, guerra, di nuovo pace. Se tu pretendessi di rendere certe con la ragione queste cose incerte, non otterresti niente di più che se ti impegnassi a essere pazzo in modo ragionevole.
+#phi0472|Catullo, 107
+qSi cui quid cupido optantique obtigit unquam
+qinsperanti, hoc est gratum animo proprie.
+qQuare hoc est gratum nobis quoque, carius auro,
+qquod te restituis, Lesbia, mi cupido.
+lcupidus, -a, -um: che desidera
+lobtingo 3, obtigi: toccare in sorte, capitare
+linsperans, -antis: che non spera
+lproprie: veramente, in senso proprio
+lrestituo 3, restitui, restitutum: restituire
+hDopo si, cui e quid stanno per alicui e aliquid: "se a qualcuno qualcosa...".
+hCupido, optanti, insperanti sono dativi concordati con cui; nell'ultimo verso cupido va con mi (= mihi).
+hAuro è ablativo di paragone. Quod te restituis spiega hoc: "il fatto che tu ti restituisci".
+tSe mai a qualcuno che lo desiderava e lo voleva è toccato qualcosa senza che lo sperasse, questo è veramente gradito al cuore. Perciò anche a me è gradito, più prezioso dell'oro, che tu, Lesbia, ti restituisca a me che ti desidero.
 @poesia difficile
-#phi0893|Orazio, Odi 1, 11
-qTu ne quaesieris, scire nefas, quem mihi, quem tibi
-qfinem di dederint, Leuconoe, nec Babylonios
-qtemptaris numeros. Ut melius, quidquid erit, pati,
-qseu pluris hiemes seu tribuit Iuppiter ultimam,
-qquae nunc oppositis debilitat pumicibus mare
-qTyrrhenum.
-lnefas n. indecl.: cosa non lecita
-lBabylonii numeri: calcoli degli astrologi
-lhiems, hiemis f.: inverno
-lpumex, -icis m.: scoglio poroso
-ldebilito 1: fiaccare
-hNe quaesieris e nec temptaris (= temptaveris): divieto con il congiuntivo perfetto.
-hQuem finem di dederint è interrogativa indiretta retta da quaesieris.
-hUt è esclamativo: "quanto è meglio sopportare". Pluris = plures. Quae è hiems, soggetto di debilitat.
-tNon chiedere, non è lecito saperlo, quale fine gli dèi abbiano dato a me, quale a te, Leuconoe, e non tentare i calcoli babilonesi. Quanto è meglio sopportare qualunque cosa sarà, sia che Giove ci abbia assegnato più inverni, sia che ci abbia dato per ultimo questo, che ora fiacca il mar Tirreno contro gli scogli.
-#phi0893|Orazio, Odi 1, 9
-qVides ut alta stet nive candidum
-qSoracte nec iam sustineant onus
-qsilvae laborantes geluque
-qflumina constiterint acuto?
-lnix, nivis f.: neve
-lSoracte, -is n.: Soratte (monte a nord di Roma)
+#phi0959|Ovidio, Metamorfosi 10, 57-59
+qFlexit amans oculos; et protinus illa relapsa est,
+qbracchiaque intendens prendique et prendere certans
+qnil nisi cedentes infelix arripit auras.
+lflecto 3, flexi, flexum: volgere
+lprotinus: subito
+lrelabor 3, relapsus sum: scivolare indietro
+lintendo 3: tendere
+lcerto 1 (+ infinito): sforzarsi di
+larripio 3: afferrare
+hAmans è Orfeo, illa Euridice.
+hCertans regge i due infiniti, uno passivo e uno attivo: "di essere presa e di prendere".
+hNil nisi: "null'altro che". Cedentes va con auras.
+tVolse gli occhi, innamorato; e subito lei scivolò indietro, e tendendo le braccia, sforzandosi di essere presa e di prendere, null'altro afferra, infelice, che l'aria che sfugge.
+#phi0690|Virgilio, Eneide 4, 625-629
+qExoriare aliquis nostris ex ossibus ultor,
+qqui face Dardanios ferroque sequare colonos,
+qnunc, olim, quocumque dabunt se tempore vires.
+qLitora litoribus contraria, fluctibus undas
+qimprecor, arma armis; pugnent ipsique nepotesque.
+lexorior 4, exortus sum: sorgere
+lultor, -oris m.: vendicatore
+lfax, facis f.: fiaccola
+lolim: (qui) un giorno, in futuro
+limprecor 1: augurare (un male)
+hDidone maledice i Troiani: il vendicatore sarà Annibale.
+hExoriare = exoriaris e sequare = sequaris, congiuntivi presenti di seconda persona. Qui sequare è relativa finale: "per perseguitare".
+hContraria vale per tutte e tre le coppie: litora litoribus, undas fluctibus, arma armis.
+tSorgi dalle nostre ossa, chiunque tu sia, vendicatore, per perseguitare con il fuoco e con il ferro i coloni dardani, ora, un giorno, in qualunque tempo se ne offriranno le forze. Lidi nemici ai lidi, onde ai flutti, armi alle armi: questo io impreco; combattano loro e i loro nipoti.
+#phi0550|Lucrezio, La natura 1, 62-67
+qHumana ante oculos foede cum vita iaceret
+qin terris oppressa gravi sub religione,
+qquae caput a caeli regionibus ostendebat
+qhorribili super aspectu mortalibus instans,
+qprimum Graius homo mortalis tollere contra
+qest oculos ausus primusque obsistere contra.
+lfoede: vergognosamente
+lopprimo 3, oppressi, oppressum: schiacciare
+linsto 1, institi (+ dativo): incombere su
+lGraius, -a, -um: greco
+laudeo 2, ausus sum: osare
+lobsisto 3, obstiti: opporsi
+hCum iaceret: cum e congiuntivo ("mentre, poiché"); il soggetto è humana vita, spezzato dall'iperbato.
+hQuae è religio, immaginata come un mostro che si affaccia dal cielo. Super è avverbio: "dall'alto".
+hOrdina: primum Graius homo ausus est tollere contra oculos mortalis (= mortales). È Epicuro.
+tMentre la vita umana giaceva vergognosamente in terra davanti agli occhi di tutti, schiacciata sotto il peso della religione, che mostrava il capo dalle regioni del cielo, incombendo dall'alto sui mortali con aspetto orribile, per primo un uomo greco osò levarle contro gli occhi mortali e per primo opporsi a lei.
+#phi0690|Virgilio, Eneide 6, 126-131
+qFacilis descensus Averno;
+qnoctes atque dies patet atri ianua Ditis;
+qsed revocare gradum superasque evadere ad auras,
+qhoc opus, hic labor est. Pauci, quos aequus amavit
+qIuppiter, aut ardens evexit ad aethera virtus,
+qdis geniti potuere.
+lpateo 2, patui: essere aperto
+later, atra, atrum: nero
+lDis, Ditis m.: Dite, dio degli inferi
+levado 3, evasi, evasum: uscire
+laequus, -a, -um: (qui) favorevole
+leveho 3, evexi, evectum: portare in alto
+hParla la Sibilla. Averno è dativo di direzione: "verso l'Averno". Noctes atque dies è accusativo di tempo continuato.
+hGli infiniti revocare ed evadere sono ripresi da hoc e hic, che concordano con opus e labor.
+hPotuere = potuerunt: sottintendi evadere. Dis (= deis) geniti: "nati da dèi", ablativo di origine. Aethera è accusativo singolare alla greca.
+tFacile è la discesa all'Averno: notte e giorno è aperta la porta del nero Dite; ma ritrarre il passo e uscire all'aria di lassù, questa è l'impresa, questa la fatica. Pochi, che Giove favorevole amò o che un ardente valore sollevò al cielo, figli di dèi, vi riuscirono.
+#phi0959|Ovidio, Metamorfosi 14, 147-153
+qTempus erit, cum de tanto me corpore parvam
+qlonga dies faciet consumptaque membra senecta
+qad minimum redigentur onus: nec amata videbor
+qnec placuisse deo; Phoebus quoque forsitan ipse
+qvel non cognoscet vel dilexisse negabit:
+qusque adeo mutata ferar, nullique videnda,
+qvoce tamen noscar; vocem mihi fata relinquent.
+lsenecta, -ae f.: vecchiaia
+lredigo 3, redegi, redactum: ridurre
 lonus, -eris n.: peso
-lgelu, -us n.: gelo
-lconsisto 3, constiti: fermarsi
-hUt introduce tre interrogative indirette (stet, sustineant, constiterint): "come".
-hAlta va con nive, ablativo di causa con candidum; candidum va con Soracte, neutro.
-hGelu acuto: ablativo di causa, con l'aggettivo lontano dal nome.
-tVedi come si erge il Soratte, bianco di neve profonda, come i boschi affaticati non reggono più il peso, e come i fiumi si sono fermati per il gelo pungente?
-#phi0893|Orazio, Odi 3, 30
-qExegi monumentum aere perennius
-qregalique situ pyramidum altius,
-qquod non imber edax, non aquilo impotens
-qpossit diruere aut innumerabilis
-qannorum series et fuga temporum.
-lexigo 3, exegi, exactum: portare a termine
-laes, aeris n.: bronzo
-lsitus, -us m.: (qui) mole, costruzione
-limber, -bris m.: pioggia
-ledax, -acis: che divora
-limpotens, -entis: sfrenato
-ldiruo 3: abbattere
-hAere e situ sono ablativi di paragone retti da perennius e altius.
-hQuod... possit è relativa consecutiva: "tale che non possa".
-hI soggetti di possit sono imber, aquilo, series e fuga; quod è oggetto di diruere.
-tHo portato a termine un monumento più duraturo del bronzo e più alto della mole regale delle piramidi, che né la pioggia che divora né l'aquilone sfrenato potrebbero abbattere, né l'innumerevole serie degli anni e la fuga del tempo.
-#phi0893|Orazio, Odi 1, 37
-qNunc est bibendum, nunc pede libero
-qpulsanda tellus; nunc Saliaribus
-qornare pulvinar deorum
-qtempus erat dapibus, sodales.
-lpulso 1: battere
-ltellus, -uris f.: terra
-lSaliaris, -e: dei Salii, (di banchetto) sontuoso
-lpulvinar, -aris n.: letto su cui si posavano le statue degli dèi
-ldaps, dapis f.: banchetto, vivanda
-lsodalis, -is m.: compagno
-hEst bibendum è perifrastica passiva impersonale; pulsanda (est) tellus è personale.
-hSaliaribus va con dapibus, ablativo di mezzo.
-hTempus erat + infinito: "sarebbe tempo, era ormai tempo". Si festeggia la caduta di Cleopatra.
-tOra si deve bere, ora si deve battere la terra con piede libero; ora era tempo di ornare i letti degli dèi con vivande degne dei Salii, compagni.
+ldiligo 3, dilexi, dilectum: amare
+lusque adeo: fino a tal punto
+lnosco 3, novi, notum: riconoscere
+hParla la Sibilla cumana: ebbe da Apollo tanti anni quanti granelli di polvere, ma dimenticò di chiedere la giovinezza.
+hLonga dies: "il lungo tempo", soggetto di faciet; me è l'oggetto e parvam il predicativo.
+hSenecta è ablativo retto da consumpta. Nulli è dativo d'agente con videnda: "che nessuno potrà vedere".
+tVerrà un tempo in cui i lunghi anni, da un corpo così grande, mi faranno piccola, e le membra consumate dalla vecchiaia si ridurranno a un peso minimo: non sembrerà che io sia stata amata né che sia piaciuta a un dio; forse anche Febo stesso o non mi riconoscerà o negherà di avermi amata: a tal punto si dirà che sono mutata, e, invisibile a tutti, sarò tuttavia riconosciuta dalla voce; la voce me la lasceranno i fati.
+#phi0690|Virgilio, Georgiche 1, 493-497
+qScilicet et tempus veniet, cum finibus illis
+qagricola incurvo terram molitus aratro
+qexesa inveniet scabra robigine pila
+qaut gravibus rastris galeas pulsabit inanis
+qgrandiaque effossis mirabitur ossa sepulchris.
+lmolior 4, molitus sum: smuovere a fatica
+lexedo 3, exedi, exesum: corrodere
+lrobigo, -inis f.: ruggine
+lrastrum, -i n.: rastrello, zappa a denti
+lgalea, -ae f.: elmo
+leffodio 3, effodi, effossum: scavare
+hSono i campi delle guerre civili, in Tessaglia e Macedonia. Finibus illis è ablativo di luogo.
+hExesa va con pila (pilum, -i n.: "giavellotto"), scabra con robigine, incurvo con aratro.
+hInanis = inanes, con galeas: gli elmi sono "vuoti". Effossis va con sepulchris.
+tE verrà certo un tempo in cui, in quelle terre, il contadino, smuovendo il suolo con l'aratro ricurvo, troverà giavellotti corrosi dalla ruvida ruggine, o con le pesanti zappe urterà elmi vuoti, e guarderà stupito, nei sepolcri scavati, le ossa enormi.
+#phi0893|Orazio, Satire 1, 1, 68-72
+qTantalus a labris sitiens fugientia captat
+qflumina... Quid rides? Mutato nomine de te
+qfabula narratur: congestis undique saccis
+qindormis inhians et tamquam parcere sacris
+qcogeris aut pictis tamquam gaudere tabellis.
+lsitio 4: avere sete
+lcapto 1: cercare di afferrare
+lcongero 3, congessi, congestum: ammucchiare
+lindormio 4 (+ dativo): dormire sopra
+linhio 1: stare a bocca aperta
+ltabella, -ae f.: (qui) quadretto
+hIl poeta parla a un avaro. A labris si lega a fugientia, che va con flumina.
+hMutato nomine è ablativo assoluto: "cambiato il nome".
+hCogeris è passivo e regge parcere e gaudere. Parcere sacris: non toccare il denaro, come se fosse sacro.
+tTantalo, assetato, cerca di afferrare le acque che fuggono dalle sue labbra... Perché ridi? Cambia il nome, e la favola parla di te: dormi a bocca aperta sopra i sacchi ammucchiati da ogni parte, e sei costretto a non toccarli come se fossero sacri, o a goderne come di quadri dipinti.
+#phi0690|Virgilio, Eneide 1, 198-203
+qO socii (neque enim ignari sumus ante malorum),
+qO passi graviora, dabit deus his quoque finem.
+qVos et Scyllaeam rabiem penitusque sonantis
+qaccestis scopulos, vos et Cyclopea saxa
+qexperti: revocate animos, maestumque timorem
+qmittite: forsan et haec olim meminisse iuvabit.
+lignarus, -a, -um (+ genitivo): che non conosce
+laccedo 3, accessi: avvicinarsi a
+lexperior 4, expertus sum: provare
+lmaestus, -a, -um: triste
+lmitto 3: (qui) lasciare andare
+lforsan: forse
+hAnte va con malorum: "dei mali di prima". Passi è vocativo del participio di patior.
+hAccestis = accessistis. Sonantis = sonantes, con scopulos. Con experti sottintendi estis.
+hHaec è oggetto di meminisse; l'infinito è soggetto di iuvabit: "farà piacere ricordare".
+tCompagni (non siamo infatti ignari dei mali passati), voi che avete sofferto cose più gravi, un dio darà fine anche a queste. Voi vi siete accostati alla rabbia di Scilla e agli scogli che risuonano nel profondo, voi avete provato anche le rupi dei Ciclopi: ritrovate il coraggio, cacciate la triste paura; forse un giorno farà piacere ricordare anche questo.
 #phi0893|Orazio, Odi 2, 14
 qEheu fugaces, Postume, Postume,
 qlabuntur anni nec pietas moram
@@ -373,6 +1741,114 @@ hFugaces è predicativo di anni: "scivolano via fuggendo".
 hRugis, senectae e morti sono dativi retti da moram adferet.
 hPietas è la devozione verso gli dèi.
 tAhimè, Postumo, Postumo, fuggendo scivolano via gli anni, e la devozione non porterà indugio alle rughe, alla vecchiaia che incalza e alla morte invincibile.
+#phi0690|Virgilio, Eneide 2, 3-8
+qInfandum, regina, iubes renovare dolorem,
+qTroianas ut opes et lamentabile regnum
+qeruerint Danai; quaeque ipse miserrima vidi,
+qet quorum pars magna fui. Quis talia fando
+qMyrmidonum Dolopumve aut duri miles Ulixi
+qtemperet a lacrimis?
+linfandus, -a, -um: indicibile
+lopes, -um f. pl.: potenza, ricchezza
+leruo 3, erui, erutum: abbattere, distruggere
+lfor, fatus sum, fari: parlare, raccontare
+ltempero 1 (a + ablativo): trattenersi da
+hEnea comincia a raccontare a Didone la caduta di Troia. Ut è interrogativo ("come") e introduce eruerint, congiuntivo.
+hQuaeque = et quae: "e le cose tristissime che io stesso vidi", anch'esse da raccontare. Quorum si riferisce agli stessi fatti.
+hTemperet è congiuntivo potenziale: "chi potrebbe...?". Myrmidonum e Dolopum sono partitivi retti da quis; Ulixi è genitivo.
+tIndicibile, regina, è il dolore che mi ordini di rinnovare: come i Danai abbiano distrutto la potenza troiana e il regno degno di pianto, e le cose tristissime che vidi io stesso e delle quali fui gran parte. Chi dei Mirmidoni o dei Dolopi, o quale soldato del duro Ulisse, raccontando tali fatti potrebbe trattenersi dalle lacrime?
+#phi0550|Lucrezio, La natura 2, 355-360
+qAt mater viridis saltus orbata peragrans
+qnovit humi pedibus vestigia pressa bisulcis,
+qomnia convisens oculis loca, si queat usquam
+qconspicere amissum fetum, completque querellis
+qfrondiferum nemus adsistens et crebra revisit
+qad stabulum desiderio perfixa iuvenci.
+lsaltus, -us m.: balza, pascolo boscoso
+lorbatus, -a, -um: privato (di un figlio)
+lbisulcus, -a, -um: diviso in due, fesso
+lqueo, quis, quivi, quire: potere
+lperfigo 3, perfixi, perfixum: trafiggere
+liuvencus, -i m.: giovenco, vitello
+hLa madre è una mucca, il cui vitello è stato sacrificato davanti a un altare. Viridis = virides, con saltus.
+hSi queat: "(per vedere) se può". Humi è locativo: "a terra".
+hCrebra è predicativo: "spesso". Iuvenci è genitivo oggettivo retto da desiderio.
+tMa la madre, privata del figlio, vagando per i verdi pascoli riconosce a terra le orme impresse dagli zoccoli fessi, scrutando con gli occhi ogni luogo, se mai possa scorgere da qualche parte il piccolo perduto; si ferma e riempie di lamenti il bosco frondoso, e spesso torna a guardare nella stalla, trafitta dal rimpianto del suo vitello.
+#phi0917|Lucano, Farsaglia 5, 527-531
+qO vitae tuta facultas
+qpauperis, angustique lares! O munera nondum
+qintellecta deum! Quibus hoc contingere templis
+qaut potuit muris, nullo trepidare tumultu,
+qCaesarea pulsante manu?
+lfacultas, -atis f.: (qui) possibilità, condizione
+llares, -um m. pl.: i Lari; (qui) la casa
+lmunus, -eris n.: dono
+lcontingo 3, contigi, contactum (+ dativo): toccare in sorte a
+ltrepido 1: tremare, agitarsi
+hDi notte Cesare in persona bussa alla capanna del povero pescatore Amiclate, che non si spaventa.
+hPauperis va con vitae. Deum = deorum, genitivo retto da munera.
+hOrdina: quibus templis aut muris potuit contingere hoc, trepidare nullo tumultu? Caesarea pulsante manu è ablativo assoluto.
+tO sicura condizione di una vita povera, o strette case! O doni degli dèi non ancora compresi! A quali templi o a quali mura poté toccare in sorte questo, di non tremare per nessuno scompiglio mentre bussa la mano di Cesare?
+#phi0690|Virgilio, Eneide 6, 893-896
+qSunt geminae Somni portae, quarum altera fertur
+qcornea, qua veris facilis datur exitus umbris;
+qaltera candenti perfecta nitens elephanto,
+qsed falsa ad caelum mittunt insomnia Manes.
+lgeminus, -a, -um: doppio; plurale: due
+lcorneus, -a, -um: di corno
+lcandens, -entis: bianco splendente
+lelephantus, -i m.: (qui) avorio
+linsomnium, -ii n.: sogno
+hFertur: "si dice" (sottintendi esse). Qua: "per la quale".
+hVeris va con umbris, dativo; facilis con exitus. Candenti va con elephanto, ablativo retto da perfecta.
+hAd caelum: verso il mondo dei vivi, che per i morti sta in alto.
+tDue sono le porte del Sonno: una si dice che sia di corno, e per essa è data facile uscita alle ombre vere; l'altra splende, fatta di candido avorio, ma per essa i Mani mandano verso il cielo sogni falsi.
+#phi0917|Lucano, Farsaglia 1, 135-140
+qStat magni nominis umbra:
+qqualis frugifero quercus sublimis in agro,
+qexuvias veteres populi sacrataque gestans
+qdona ducum, nec iam validis radicibus haerens,
+qpondere fixa suo est; nudosque per aera ramos
+qeffundens, trunco, non frondibus, efficit umbram.
+lquercus, -us f.: quercia
+lexuviae, -arum f.: spoglie, trofei
+lgesto 1: portare
+lhaereo 2, haesi, haesum: stare attaccato
+leffundo 3, effudi, effusum: (qui) allargare, protendere
+hÈ Pompeo ormai vecchio, paragonato a una quercia. Qualis: "come".
+hFrugifero va con agro, sacrata con dona, validis con radicibus, suo con pondere.
+hAera è accusativo singolare alla greca di aer, "aria". Trunco e frondibus sono ablativi di mezzo.
+tSta in piedi, ombra di un grande nome: come in un campo fertile una quercia maestosa, che porta antiche spoglie di popolo e doni consacrati di condottieri, e non si regge più su radici robuste, ma sta ferma per il suo solo peso, e protendendo nell'aria i rami nudi fa ombra con il tronco, non con le fronde.
+#phi0690|Virgilio, Eneide 6, 268-272
+qIbant obscuri sola sub nocte per umbram,
+qperque domos Ditis vacuas et inania regna:
+qquale per incertam lunam sub luce maligna
+qest iter in silvis, ubi caelum condidit umbra
+qIuppiter, et rebus nox abstulit atra colorem.
+lDis, Ditis m.: Dite, dio degli inferi
+linanis, -e: vuoto
+lmalignus, -a, -um: (di luce) scarsa
+lcondo 3, condidi: nascondere
+later, atra, atrum: nero
+hSono Enea e la Sibilla. Obscuri e sola sono scambiati (ipallage): soli nella notte oscura.
+hQuale... est iter: "come è il cammino". Umbra dopo condidit è ablativo di mezzo.
+hRebus è dativo retto da abstulit: "alle cose".
+tAndavano oscuri nella notte solitaria attraverso l'ombra, per le case vuote di Dite e i regni deserti: come quando si cammina nei boschi con la luna incerta, sotto una luce avara, quando Giove ha nascosto il cielo nell'ombra e la nera notte ha tolto il colore alle cose.
+#phi0893|Orazio, Epodi 7, 1-4
+qQuo, quo scelesti ruitis? Aut cur dexteris
+qaptantur enses conditi?
+qParumne campis atque Neptuno super
+qfusum est Latini sanguinis?
+lscelestus, -a, -um: scellerato
+lruo 3, rui: precipitarsi
+lapto 1: adattare
+lcondo 3, condidi, conditum: (qui) riporre
+lparum: troppo poco
+lfundo 3, fudi, fusum: versare
+hIl poeta parla ai Romani, sul punto di riprendere le guerre civili. Quo: "dove?", moto a luogo.
+hLatini sanguinis è genitivo partitivo retto da parum.
+hSuper è posposto: super campis atque Neptuno. Neptuno sta per "mare" (metonimia).
+tDove, dove correte, scellerati? E perché le vostre destre impugnano le spade già riposte? È stato forse versato troppo poco sangue latino sui campi e sul mare?
 #phi0690|Virgilio, Eneide 1, 1-7
 qArma virumque cano, Troiae qui primus ab oris
 qItaliam, fato profugus, Laviniaque venit
@@ -391,54 +1867,265 @@ hOrdina: cano arma virumque, qui primus ab oris Troiae venit Italiam Laviniaque 
 hMemorem va con iram, saevae con Iunonis. Iactatus e passus sono participi riferiti a ille.
 hDum + congiuntivo: "finché riuscisse a". Latio è dativo di direzione; unde = a quo.
 tCanto le armi e l'uomo che per primo dalle coste di Troia, profugo per volere del fato, giunse in Italia e ai lidi di Lavinio, molto sballottato per terra e per mare dalla forza degli dèi, per l'ira che non dimentica della crudele Giunone, e che molto soffrì anche in guerra, finché fondò la città e portò gli dèi nel Lazio: di qui la stirpe latina, i padri albani e le mura dell'alta Roma.
-#phi0690|Virgilio, Eneide 1, 198-203
-qO socii (neque enim ignari sumus ante malorum),
-qO passi graviora, dabit deus his quoque finem.
-qVos et Scyllaeam rabiem penitusque sonantis
-qaccestis scopulos, vos et Cyclopea saxa
-qexperti: revocate animos, maestumque timorem
-qmittite: forsan et haec olim meminisse iuvabit.
-lignarus, -a, -um (+ genitivo): che non conosce
-laccedo 3, accessi: avvicinarsi a
-lexperior 4, expertus sum: provare
-lmaestus, -a, -um: triste
-lmitto 3: (qui) lasciare andare
-lforsan: forse
-hAnte va con malorum: "dei mali di prima". Passi è vocativo del participio di patior.
-hAccestis = accessistis. Sonantis = sonantes, con scopulos. Con experti sottintendi estis.
-hHaec è oggetto di meminisse; l'infinito è soggetto di iuvabit: "farà piacere ricordare".
-tCompagni (non siamo infatti ignari dei mali passati), voi che avete sofferto cose più gravi, un dio darà fine anche a queste. Voi vi siete accostati alla rabbia di Scilla e agli scogli che risuonano nel profondo, voi avete provato anche le rupi dei Ciclopi: ritrovate il coraggio, cacciate la triste paura; forse un giorno farà piacere ricordare anche questo.
-#phi0690|Virgilio, Eneide 6, 268-272
-qIbant obscuri sola sub nocte per umbram,
-qperque domos Ditis vacuas et inania regna:
-qquale per incertam lunam sub luce maligna
-qest iter in silvis, ubi caelum condidit umbra
-qIuppiter, et rebus nox abstulit atra colorem.
-lDis, Ditis m.: Dite, dio degli inferi
-linanis, -e: vuoto
-lmalignus, -a, -um: (di luce) scarsa
-lcondo 3, condidi: nascondere
-later, atra, atrum: nero
-hSono Enea e la Sibilla. Obscuri e sola sono scambiati (ipallage): soli nella notte oscura.
-hQuale... est iter: "come è il cammino". Umbra dopo condidit è ablativo di mezzo.
-hRebus è dativo retto da abstulit: "alle cose".
-tAndavano oscuri nella notte solitaria attraverso l'ombra, per le case vuote di Dite e i regni deserti: come quando si cammina nei boschi con la luna incerta, sotto una luce avara, quando Giove ha nascosto il cielo nell'ombra e la nera notte ha tolto il colore alle cose.
-#phi0690|Virgilio, Eneide 4, 1-5
-qAt regina gravi iamdudum saucia cura
-qvolnus alit venis, et caeco carpitur igni.
-qMulta viri virtus animo, multusque recursat
-qgentis honos: haerent infixi pectore voltus
-qverbaque, nec placidam membris dat cura quietem.
-liamdudum: già da tempo
-lsaucius, -a, -um: ferito
-lcura, -ae f.: affanno, pena d'amore
-lalo 3: nutrire
-lcarpo 3: consumare
-lhonos, -oris m.: onore, gloria
-hLa regina è Didone, vir è Enea. Gravi va con cura, retto da saucia.
-hCaeco igni: "fuoco nascosto". Volnus e voltus = vulnus e vultus.
-hMulta e multus sono predicativi: "spesso, con insistenza".
-tMa la regina, ferita già da tempo da un grave affanno, nutre la piaga nelle vene ed è consumata da un fuoco nascosto. Con insistenza le torna alla mente il valore dell'eroe, con insistenza la gloria della stirpe: il volto e le parole le restano fissi nel petto, e l'affanno non concede alle membra una placida quiete.
+#phi0917|Lucano, Farsaglia 2, 380-383
+qHi mores, haec duri immota Catonis
+qsecta fuit: servare modum, finemque tenere,
+qnaturamque sequi, patriaeque impendere vitam;
+qnec sibi, sed toti genitum se credere mundo.
+lsecta, -ae f.: regola di vita
+lmodus, -i m.: misura
+lfinis, -is m.: limite
+limpendo 3, impendi, impensum: spendere, consacrare
+lgigno 3, genui, genitum: generare
+hDuri va con Catonis, immota con secta.
+hGli infiniti servare, tenere, sequi, impendere, credere spiegano secta: sono i principi stoici di Catone.
+hGenitum se è infinitiva retta da credere (sottintendi esse); sibi e toti mundo sono dativi: "per sé... per il mondo intero".
+tQuesti furono i costumi, questa l'incrollabile regola del severo Catone: conservare la misura, rispettare il limite, seguire la natura, consacrare la vita alla patria, e credersi nato non per sé, ma per il mondo intero.
+#phi0690|Virgilio, Eneide 9, 446-449
+qFortunati ambo! Siquid mea carmina possunt,
+qnulla dies umquam memori vos eximet aevo,
+qdum domus Aeneae Capitoli immobile saxum
+qaccolet imperiumque pater Romanus habebit.
+lambo, -ae, -o: entrambi
+leximo 3, exemi, exemptum: togliere via
+lmemor, -oris: che ricorda
+laevum, -i n.: tempo
+laccolo 3, accolui: abitare presso
+hIl poeta parla a Eurialo e Niso, appena caduti insieme. Siquid = si quid; quid è accusativo: "se possono qualcosa".
+hMemori va con aevo; vos è l'oggetto di eximet.
+hDum con il futuro: "finché". Capitoli = Capitolii.
+tFortunati entrambi! Se i miei canti possono qualcosa, nessun giorno mai vi toglierà dalla memoria del tempo, finché la casa di Enea abiterà presso l'immobile rupe del Campidoglio e il padre romano avrà il comando.
+#phi0893|Orazio, Odi 4, 9
+qVixere fortes ante Agamemnona
+qmulti; sed omnes inlacrimabiles
+qurgentur ignotique longa
+qnocte, carent quia vate sacro.
+linlacrimabilis, -e: (qui) non pianto
+lurgeo 2, ursi: premere, schiacciare
+lignotus, -a, -um: sconosciuto
+lcareo 2 (+ ablativo): essere privo di
+lvates, -is m.: poeta ispirato
+hVixere = vixerunt; il soggetto è multi fortes. Agamemnona è accusativo alla greca.
+hOrdina: quia carent vate sacro.
+hInlacrimabiles e ignoti sono predicativi di omnes; longa va con nocte, la notte della morte.
+tVissero molti eroi prima di Agamennone; ma tutti, senza pianto e sconosciuti, sono schiacciati da una lunga notte, perché mancano di un poeta sacro.
+#phi0690|Virgilio, Georgiche 2, 490-492
+qFelix qui potuit rerum cognoscere causas
+qatque metus omnis et inexorabile fatum
+qsubiecit pedibus strepitumque Acherontis avari.
+lmetus, -us m.: paura
+linexorabilis, -e: che non si lascia piegare
+lsubicio 3, subieci, subiectum (+ dativo): mettere sotto
+lstrepitus, -us m.: rumore, fragore
+hCon felix sottintendi est. Il verso allude al sapiente epicureo, e forse proprio a Lucrezio.
+hOmnis = omnes, accusativo plurale con metus.
+hSubiecit ha tre oggetti: metus, fatum, strepitum. Acheronte, il fiume infernale, è avaro perché non restituisce nessuno.
+tFelice chi ha potuto conoscere le cause delle cose, e ha messo sotto i piedi tutte le paure e il fato inesorabile e lo strepito dell'avido Acheronte.
+#phi0620|Properzio, Elegie 4, 11, 1-4
+qDesine, Paulle, meum lacrimis urgere sepulcrum:
+qpanditur ad nullas ianua nigra preces;
+qcum semel infernas intrarunt funera leges,
+qnon exorato stant adamante viae.
+ldesino 3, desii: smettere
+lurgeo 2, ursi: opprimere
+lpando 3, pandi, passum: aprire
+lfunus, -eris n.: funerale; (qui) il morto
+lexoro 1: piegare con le preghiere
+ladamas, -antis m.: acciaio, metallo durissimo
+hParla dalla tomba Cornelia, nobile matrona, al marito Paolo.
+hNullas va con preces: "a nessuna preghiera". Intrarunt = intraverunt.
+hNon exorato va con adamante: "acciaio che non si lascia piegare"; le vie del ritorno sono sbarrate.
+tSmetti, Paolo, di opprimere con le lacrime il mio sepolcro: a nessuna preghiera si apre la nera porta; una volta che i morti sono entrati sotto le leggi degli inferi, le vie restano sbarrate da un acciaio che non si piega.
+#phi0690|Virgilio, Georgiche 4, 511-515
+qQualis populea maerens philomela sub umbra
+qamissos queritur fetus, quos durus arator
+qobservans nido implumes detraxit; at illa
+qflet noctem ramoque sedens miserabile carmen
+qintegrat et maestis late loca questibus implet.
+lpopuleus, -a, -um: di pioppo
+lphilomela, -ae f.: usignolo
+lqueror 3, questus sum: lamentare, piangere
+lfetus, -us m.: (qui) piccolo, nato
+ldetraho 3, detraxi, detractum: strappare via
+lintegro 1: ricominciare
+hOrfeo che piange Euridice è paragonato all'usignolo. Qualis: "come".
+hPopulea va con umbra, implumes con quos, maestis con questibus. Nido è ablativo di allontanamento.
+hNoctem è accusativo di tempo continuato: "per tutta la notte".
+tCome l'usignolo, che afflitto sotto l'ombra di un pioppo piange i piccoli perduti, che un duro aratore, spiandoli, ha strappato ancora implumi dal nido: ma quello piange tutta la notte e, posato su un ramo, ricomincia il suo canto pietoso, e riempie i luoghi intorno per largo tratto di tristi lamenti.
+#phi1276|Giovenale, Satire 10, 356-362
+qOrandum est ut sit mens sana in corpore sano;
+qfortem posce animum mortis terrore carentem,
+qqui spatium vitae extremum inter munera ponat
+qnaturae, qui ferre queat quoscumque labores,
+qnesciat irasci, cupiat nihil et potiores
+qHerculis aerumnas credat saevosque labores
+qet venere et cenis et pluma Sardanapalli.
+lcareo 2 (+ ablativo): essere privo di
+lqueo, quis, quivi, quire: potere
+lpotior, -ius: preferibile
+laerumna, -ae f.: travaglio
+lpluma, -ae f.: piuma; (qui) cuscini di piume
+hOrandum est è perifrastica passiva impersonale; ut sit è completiva: è ciò che si deve chiedere agli dèi.
+hQui... ponat, queat, nesciat, cupiat, credat: relative consecutive, "(un animo) tale che".
+hVenere, cenis e pluma sono ablativi di paragone retti da potiores. Sardanapalo è il re assiro simbolo del lusso.
+tSi deve pregare di avere una mente sana in un corpo sano; chiedi un animo forte, libero dal terrore della morte, che ponga l'ultimo tratto della vita tra i doni della natura, che sappia sopportare qualsiasi fatica, che non conosca l'ira, che non desideri nulla e che creda i travagli e le dure fatiche di Ercole preferibili agli amori, alle cene e alle piume di Sardanapalo.
+#phi0690|Virgilio, Eneide 4, 173-177
+qExtemplo Libyae magnas it Fama per urbes,
+qFama, malum qua non aliud velocius ullum;
+qmobilitate viget, viresque adquirit eundo,
+qparva metu primo, mox sese attollit in auras,
+qingrediturque solo, et caput inter nubila condit.
+lextemplo: subito
+lvigeo 2, vigui: essere in forze
+ladquiro 3, adquisivi, adquisitum: acquistare
+lattollo 3: sollevare
+lsolum, -i n.: suolo
+lcondo 3, condidi, conditum: nascondere
+hLa Fama, cioè la diceria, è un mostro che cresce: qui diffonde la voce dell'amore di Didone ed Enea.
+hQua è ablativo di paragone retto da velocius: "della quale nessun altro male è più veloce" (sottintendi est).
+hEundo è ablativo del gerundio di eo: "con l'andare". Metu è ablativo di causa.
+tSubito la Fama va per le grandi città della Libia, la Fama, di cui nessun altro male è più veloce: trae vigore dal movimento e acquista forze andando; dapprima piccola per la paura, poi si solleva nell'aria, e cammina sul suolo e nasconde il capo tra le nubi.
+#phi0893|Orazio, Odi 1, 9
+qVides ut alta stet nive candidum
+qSoracte nec iam sustineant onus
+qsilvae laborantes geluque
+qflumina constiterint acuto?
+lnix, nivis f.: neve
+lSoracte, -is n.: Soratte (monte a nord di Roma)
+lonus, -eris n.: peso
+lgelu, -us n.: gelo
+lconsisto 3, constiti: fermarsi
+hUt introduce tre interrogative indirette (stet, sustineant, constiterint): "come".
+hAlta va con nive, ablativo di causa con candidum; candidum va con Soracte, neutro.
+hGelu acuto: ablativo di causa, con l'aggettivo lontano dal nome.
+tVedi come si erge il Soratte, bianco di neve profonda, come i boschi affaticati non reggono più il peso, e come i fiumi si sono fermati per il gelo pungente?
+#phi0690|Virgilio, Eneide 6, 309-314
+qQuam multa in silvis autumni frigore primo
+qlapsa cadunt folia, aut ad terram gurgite ab alto
+qquam multae glomerantur aves, ubi frigidus annus
+qtrans pontum fugat, et terris immittit apricis.
+qStabant orantes primi transmittere cursum,
+qtendebantque manus ripae ulterioris amore.
+llabor 3, lapsus sum: scivolare, staccarsi
+lgurges, -itis m.: (qui) mare profondo
+lglomero 1: raccogliere; passivo: affollarsi
+lfugo 1: mettere in fuga
+lapricus, -a, -um: soleggiato
+lulterior, -ius: che sta al di là
+hSono le anime che aspettano Caronte. Quam multa, quam multae: "(tante) quante sono".
+hFrigidus annus è la stagione fredda; l'oggetto sottinteso di fugat e immittit è aves. Attenzione: fugo 1, non fugio.
+hOrantes regge l'infinito, con primi al nominativo: "pregando di passare per primi". Ripae ulterioris è genitivo oggettivo.
+tTante quante sono nei boschi, al primo freddo d'autunno, le foglie che si staccano e cadono, o quanti gli uccelli che dal mare profondo si affollano verso terra, quando la stagione fredda li mette in fuga oltre il mare e li spinge verso terre soleggiate. Stavano in piedi, pregando di fare per primi la traversata, e tendevano le mani per il desiderio dell'altra riva.
+#phi0959|Ovidio, Metamorfosi 15, 165-168
+qOmnia mutantur, nihil interit: errat et illinc
+qhuc venit, hinc illuc, et quoslibet occupat artus
+qspiritus eque feris humana in corpora transit
+qinque feras noster nec tempore deperit ullo.
+lintereo, -is, interii, interitum: perire
+lquilibet, quaelibet, quodlibet: qualsiasi
+lartus, -us m.: membro, arto
+lspiritus, -us m.: anima, soffio vitale
+lfera, -ae f.: bestia
+ldepereo, -is, deperii: andare distrutto
+hParla Pitagora, che insegna la trasmigrazione delle anime.
+hSpiritus, nel terzo verso, è il soggetto di errat, venit, occupat, transit, deperit.
+hEque = et e: "e dalle bestie". Con noster sottintendi spiritus; ullo va con tempore.
+tTutto si trasforma, nulla perisce: l'anima vaga e di là viene qui, di qui va là, e occupa membra qualsiasi, e dalle bestie passa nei corpi umani e la nostra nelle bestie, e in nessun tempo va distrutta.
+#phi0550|Lucrezio, La natura 2, 1-6
+qSuave, mari magno turbantibus aequora ventis
+qe terra magnum alterius spectare laborem;
+qnon quia vexari quemquamst iucunda voluptas,
+qsed quibus ipse malis careas quia cernere suavest.
+qSuave etiam belli certamina magna tueri
+qper campos instructa tua sine parte pericli.
+laequor, -oris n.: distesa del mare
+lvexo 1: tormentare
+lcareo 2 (+ ablativo): essere privo di
+lcerno 3: vedere, distinguere
+ltueor 2: guardare
+linstruo 3, instruxi, instructum: schierare
+hCon suave sottintendi est; il soggetto è l'infinito spectare. Turbantibus ventis è ablativo assoluto.
+hQuemquamst = quemquam est; suavest = suave est. Quemquam vexari è infinitiva.
+hOrdina: quia suave est cernere (mala) quibus malis ipse careas. Pericli = periculi.
+tÈ dolce, quando sul vasto mare i venti sconvolgono le acque, guardare da terra il grande travaglio di un altro; non perché sia un piacere gradito che qualcuno soffra, ma perché è dolce vedere da quali mali tu sia libero. È dolce anche guardare le grandi battaglie schierate nei campi senza che tu abbia parte nel pericolo.
+#phi0893|Orazio, Satire 2, 7, 83-88
+qQuisnam igitur liber? Sapiens, sibi qui imperiosus,
+qquem neque pauperies neque mors neque vincula terrent,
+qresponsare cupidinibus, contemnere honores
+qfortis, et in se ipso totus, teres atque rotundus,
+qexterni nequid valeat per leve morari,
+qin quem manca ruit semper fortuna.
+limperiosus, -a, -um (+ dativo): che comanda a
+lresponso 1 (+ dativo): tenere testa a
+lteres, -etis: levigato
+llevis, -e: liscio
+lmancus, -a, -um: storpio, impotente
+hLo dice a Orazio il suo schiavo Davo. Sottintendi est con liber e con imperiosus.
+hFortis regge gli infiniti responsare e contemnere: "forte nel...".
+hNequid = ne quid; quid regge il partitivo externi: "così che nulla di esterno possa fermarsi". Il saggio è come una sfera liscia.
+tChi è dunque libero? Il saggio, che comanda a se stesso, che né la povertà né la morte né le catene atterriscono, forte nel tenere testa ai desideri e nel disprezzare gli onori, tutto raccolto in se stesso, levigato e rotondo, così che nulla di esterno possa fermarsi sulla sua superficie liscia, e contro il quale la fortuna si avventa sempre impotente.
+#phi0550|Lucrezio, La natura 3, 1063-1067
+qCurrit agens mannos ad villam praecipitanter
+qauxilium tectis quasi ferre ardentibus instans;
+qoscitat extemplo, tetigit cum limina villae,
+qaut abit in somnum gravis atque oblivia quaerit,
+qaut etiam properans urbem petit atque revisit.
+lmannus, -i m.: cavallino da tiro
+lpraecipitanter: a precipizio
+linsto 1, institi (+ infinito): affrettarsi a
+loscito 1: sbadigliare
+loblivium, -ii n.: oblio
+lpropero 1: affrettarsi
+hÈ il ritratto dell'uomo ricco che si annoia ovunque e cerca invano di fuggire da se stesso.
+hOrdina: quasi instans ferre auxilium tectis ardentibus. Tectis: "alla casa".
+hExtemplo... cum: "subito, appena". Gravis è predicativo: "pesante, intorpidito".
+tCorre alla villa a precipizio, spronando i cavallini, come se si affrettasse a portare aiuto alla casa in fiamme; appena ha toccato la soglia della villa, subito sbadiglia, o sprofonda pesante nel sonno e cerca l'oblio, oppure in tutta fretta riparte per la città e torna a vederla.
+#phi0893|Orazio, Odi 2, 3
+qOmnes eodem cogimur, omnium
+qversatur urna serius ocius
+qsors exitura et nos in aeternum
+qexilium inpositura cumbae.
+leodem: verso lo stesso luogo
+lverso 1: agitare
+locius: più presto
+lsors, sortis f.: sorte (la tessera estratta)
+linpono 3, inposui, inpositum (= impono; + dativo): mettere sopra
+lcumba, -ae f.: barca
+hOrdina: omnium sors versatur urna. Urna è ablativo: "nell'urna".
+hSerius ocius è in asindeto: "più tardi o più presto".
+hExitura e inpositura sono participi futuri concordati con sors. La barca è quella di Caronte.
+tTutti siamo spinti verso lo stesso luogo; di tutti si agita nell'urna la sorte, che più tardi o più presto uscirà e ci metterà sulla barca per l'eterno esilio.
+#phi0690|Virgilio, Eneide 12, 948-952
+q"Pallas te hoc volnere, Pallas
+qimmolat et poenam scelerato ex sanguine sumit",
+qhoc dicens ferrum adverso sub pectore condit
+qfervidus. Ast illi solvuntur frigore membra
+qvitaque cum gemitu fugit indignata sub umbras.
+limmolo 1: sacrificare
+lpoenam sumere (ex): far pagare la pena a
+lcondo 3, condidi, conditum: (qui) immergere
+last: ma
+lindignor 1: sdegnarsi
+hSono gli ultimi versi del poema: Enea uccide Turno, che aveva ucciso il giovane Pallante e ne portava il balteo.
+hIlli è dativo e indica Turno: "a lui si sciolgono le membra". Frigore è ablativo di causa: il gelo della morte.
+hVolnere = vulnere. Indignata è participio perfetto di un deponente, quindi attivo: "sdegnata".
+t"Pallante con questo colpo, Pallante ti immola, e si fa pagare la pena dal tuo sangue scellerato": così dicendo gli immerge la spada dritta nel petto, ardente d'ira. Ma a lui le membra si sciolgono nel gelo, e la vita con un gemito fugge sdegnata tra le ombre.
+#phi0893|Orazio, Odi 1, 11
+qTu ne quaesieris, scire nefas, quem mihi, quem tibi
+qfinem di dederint, Leuconoe, nec Babylonios
+qtemptaris numeros. Ut melius, quidquid erit, pati,
+qseu pluris hiemes seu tribuit Iuppiter ultimam,
+qquae nunc oppositis debilitat pumicibus mare
+qTyrrhenum.
+lnefas n. indecl.: cosa non lecita
+lBabylonii numeri: calcoli degli astrologi
+lhiems, hiemis f.: inverno
+lpumex, -icis m.: scoglio poroso
+ldebilito 1: fiaccare
+hNe quaesieris e nec temptaris (= temptaveris): divieto con il congiuntivo perfetto.
+hQuem finem di dederint è interrogativa indiretta retta da quaesieris.
+hUt è esclamativo: "quanto è meglio sopportare". Pluris = plures. Quae è hiems, soggetto di debilitat.
+tNon chiedere, non è lecito saperlo, quale fine gli dèi abbiano dato a me, quale a te, Leuconoe, e non tentare i calcoli babilonesi. Quanto è meglio sopportare qualunque cosa sarà, sia che Giove ci abbia assegnato più inverni, sia che ci abbia dato per ultimo questo, che ora fiacca il mar Tirreno contro gli scogli.
 #phi0690|Virgilio, Eneide 6, 847-853
 qExcudent alii spirantia mollius aera,
 qcredo equidem, vivos ducent de marmore voltus,
@@ -457,34 +2144,385 @@ hAlii sono soprattutto i Greci. Spirantia aera: bronzi che sembrano respirare; m
 hMemento è imperativo futuro di memini e regge regere.
 hHae è attratto da artes. Gli infiniti imponere, parcere, debellare spiegano artes.
 tAltri foggeranno con più morbidezza bronzi che respirano, lo credo, e trarranno dal marmo volti vivi, difenderanno meglio le cause, descriveranno con la bacchetta i moti del cielo e annunceranno il sorgere degli astri: tu, Romano, ricorda di reggere i popoli con il tuo dominio; queste saranno le tue arti: dare una regola alla pace, risparmiare chi si sottomette e abbattere i superbi.
-#phi0550|Lucrezio, La natura 2, 1-6
-qSuave, mari magno turbantibus aequora ventis
-qe terra magnum alterius spectare laborem;
-qnon quia vexari quemquamst iucunda voluptas,
-qsed quibus ipse malis careas quia cernere suavest.
-qSuave etiam belli certamina magna tueri
-qper campos instructa tua sine parte pericli.
-laequor, -oris n.: distesa del mare
-lvexo 1: tormentare
-lcareo 2 (+ ablativo): essere privo di
-lcerno 3: vedere, distinguere
-ltueor 2: guardare
-linstruo 3, instruxi, instructum: schierare
-hCon suave sottintendi est; il soggetto è l'infinito spectare. Turbantibus ventis è ablativo assoluto.
-hQuemquamst = quemquam est; suavest = suave est. Quemquam vexari è infinitiva.
-hOrdina: quia suave est cernere (mala) quibus malis ipse careas. Pericli = periculi.
-tÈ dolce, quando sul vasto mare i venti sconvolgono le acque, guardare da terra il grande travaglio di un altro; non perché sia un piacere gradito che qualcuno soffra, ma perché è dolce vedere da quali mali tu sia libero. È dolce anche guardare le grandi battaglie schierate nei campi senza che tu abbia parte nel pericolo.
-#phi0959|Ovidio, Metamorfosi 10, 57-59
-qFlexit amans oculos; et protinus illa relapsa est,
-qbracchiaque intendens prendique et prendere certans
-qnil nisi cedentes infelix arripit auras.
-lflecto 3, flexi, flexum: volgere
-lprotinus: subito
-lrelabor 3, relapsus sum: scivolare indietro
-lintendo 3: tendere
-lcerto 1 (+ infinito): sforzarsi di
-larripio 3: afferrare
-hAmans è Orfeo, illa Euridice.
-hCertans regge i due infiniti, uno passivo e uno attivo: "di essere presa e di prendere".
-hNil nisi: "null'altro che". Cedentes va con auras.
-tVolse gli occhi, innamorato; e subito lei scivolò indietro, e tendendo le braccia, sforzandosi di essere presa e di prendere, null'altro afferra, infelice, che l'aria che sfugge.
+#phi0620|Properzio, Elegie 3, 7, 1-4
+qErgo sollicitae tu causa, pecunia, vitae!
+qPer te immaturum mortis adimus iter;
+qtu vitiis hominum crudelia pabula praebes;
+qsemina curarum de capite orta tuo.
+lsollicitus, -a, -um: inquieto, tormentato
+limmaturus, -a, -um: prematuro
+ladeo, adis, adii, aditum: affrontare, andare verso
+lpabulum, -i n.: pascolo, alimento
+lorior 4, ortus sum: nascere
+hIl poeta piange Peto, morto in mare in un viaggio d'affari.
+hSollicitae va con vitae, genitivo; pecunia è vocativo. Con causa sottintendi es, con orta sunt.
+hPer te: "per causa tua". Immaturum si riferisce a iter, ma per il senso riguarda la morte.
+tDunque sei tu, denaro, la causa di una vita tormentata! Per causa tua ci mettiamo prima del tempo sulla strada della morte; tu offri ai vizi degli uomini un crudele alimento; dalla tua testa sono nati i semi degli affanni.
+#phi0893|Orazio, Odi 1, 37
+qNunc est bibendum, nunc pede libero
+qpulsanda tellus; nunc Saliaribus
+qornare pulvinar deorum
+qtempus erat dapibus, sodales.
+lpulso 1: battere
+ltellus, -uris f.: terra
+lSaliaris, -e: dei Salii, (di banchetto) sontuoso
+lpulvinar, -aris n.: letto su cui si posavano le statue degli dèi
+ldaps, dapis f.: banchetto, vivanda
+lsodalis, -is m.: compagno
+hEst bibendum è perifrastica passiva impersonale; pulsanda (est) tellus è personale.
+hSaliaribus va con dapibus, ablativo di mezzo.
+hTempus erat + infinito: "sarebbe tempo, era ormai tempo". Si festeggia la caduta di Cleopatra.
+tOra si deve bere, ora si deve battere la terra con piede libero; ora era tempo di ornare i letti degli dèi con vivande degne dei Salii, compagni.
+#phi0959|Ovidio, Metamorfosi 12, 43-47
+qFama tenet summaque domum sibi legit in arce,
+qinnumerosque aditus ac mille foramina tectis
+qaddidit et nullis inclusit limina portis:
+qnocte dieque patet. Tota est ex aere sonanti,
+qtota fremit vocesque refert iteratque quod audit.
+llego 3, legi, lectum: (qui) scegliere
+larx, arcis f.: rocca, cima
+laditus, -us m.: ingresso
+lforamen, -inis n.: apertura, foro
+laes, aeris n.: bronzo
+litero 1: ripetere
+hÈ la casa della Fama, al confine tra terra, mare e cielo. L'oggetto di tenet è sottinteso: "(quel luogo)".
+hSumma va con arce: "sulla cima della rocca". Nullis va con portis, ablativo di mezzo.
+hIl soggetto di patet e di tota est è domus.
+tLo abita la Fama, che si è scelta una casa sulla cima della rocca, e alla dimora ha aggiunto innumerevoli ingressi e mille aperture, e non ha chiuso le soglie con nessuna porta: notte e giorno è aperta. È tutta di bronzo sonante, tutta freme e riporta le voci e ripete ciò che ode.
+#phi0893|Orazio, Epistole 1, 1, 70-75
+qQuod si me populus Romanus forte roget, cur
+qnon ut porticibus sic iudiciis fruar isdem,
+qnec sequar aut fugiam quae diligit ipse vel odit,
+qolim quod volpes aegroto cauta leoni
+qrespondit, referam: "Quia me vestigia terrent,
+qomnia te adversum spectantia, nulla retrorsum".
+lporticus, -us f.: portico
+lfruor 3 (+ ablativo): godere di, usare
+lvolpes, -is f. (= vulpes): volpe
+laegrotus, -a, -um: malato
+lretrorsum: all'indietro
+hQuod si: "e se". Cur introduce un'interrogativa indiretta con tre congiuntivi: fruar, sequar, fugiam.
+hUt... sic: "come... così"; isdem (= iisdem) vale per porticibus e per iudiciis.
+hOrdina: referam (id) quod olim volpes cauta respondit leoni aegroto. Te adversum = adversum te: "verso di te".
+tE se per caso il popolo romano mi chiedesse perché, come uso gli stessi portici, così non condivido gli stessi giudizi, e non seguo o non fuggo ciò che esso ama oppure odia, riferirò quello che un giorno la volpe prudente rispose al leone malato: "Perché mi spaventano le orme, tutte rivolte verso di te, nessuna all'indietro".
+#phi1276|Giovenale, Satire 14, 47-49
+qMaxima debetur puero reverentia, siquid
+qturpe paras; nec tu pueri contempseris annos,
+qsed peccaturo obstet tibi filius infans.
+lreverentia, -ae f.: rispetto
+lturpis, -e: vergognoso
+lcontemno 3, contempsi, contemptum: disprezzare
+lpecco 1: commettere una colpa
+lobsto 1, obstiti (+ dativo): essere di ostacolo a
+linfans, -antis: piccolo, che non sa ancora parlare
+hSiquid = si quid: dopo si, quid vale "qualcosa". Turpe concorda con quid.
+hNec contempseris è un divieto con il congiuntivo perfetto; obstet è congiuntivo esortativo.
+hPeccaturo è participio futuro e concorda con tibi: "a te che stai per commettere una colpa".
+tAl bambino si deve il massimo rispetto, se prepari qualcosa di vergognoso; e tu non disprezzare la sua tenera età, ma, quando stai per commettere una colpa, ti sia di ostacolo il tuo figlio piccolo.
+#phi1017|Seneca, Medea 375-379
+qVenient annis saecula seris,
+qquibus Oceanus vincula rerum
+qlaxet et ingens pateat tellus
+qTethysque novos detegat orbes
+qnec sit terris ultima Thule.
+lserus, -a, -um: tardo, lontano nel tempo
+llaxo 1: allentare, sciogliere
+ltellus, -uris f.: terra
+ldetego 3, detexi, detectum: scoprire
+lorbis, -is m.: (qui) mondo
+hSeris va con annis, ablativo di tempo; il soggetto di venient è saecula.
+hQuibus: "nei quali". Laxet, pateat, detegat, sit sono congiuntivi di relativa consecutiva: "tempi tali che".
+hTeti è una dea del mare; Tule è l'isola all'estremo nord del mondo conosciuto. Nel Cinquecento vi si lesse la profezia dell'America.
+tVerranno, in anni lontani, tempi in cui l'Oceano scioglierà i vincoli delle cose, e la terra si aprirà immensa, e Teti scoprirà nuovi mondi, e Tule non sarà più l'ultima delle terre.
+#phi0969|Persio, Satire 3, 35-38
+qMagne pater divum, saevos punire tyrannos
+qhaut alia ratione velis, cum dira libido
+qmoverit ingenium ferventi tincta veneno:
+qvirtutem videant intabescantque relicta.
+lhaut (= haud): non
+lratio, -onis f.: modo
+llibido, -inis f.: brama, passione
+lferveo 2: ribollire
+ltingo 3, tinxi, tinctum: imbevere
+lintabesco 3, intabui: consumarsi, struggersi
+hDivum = divorum. Velis è congiuntivo e rende garbata la preghiera a Giove.
+hVideant e intabescant sono congiuntivi esortativi: la pena consiste in questo. Il soggetto è tyranni.
+hTincta va con libido; ferventi con veneno. Relicta è ablativo: sottintendi virtute.
+tGrande padre degli dèi, non voler punire in altro modo i tiranni crudeli, quando una brama funesta, imbevuta di ribollente veleno, ha sconvolto il loro animo: vedano la virtù, e si struggano per averla abbandonata.
+#phi1017|Seneca, Troiane 1-6
+qQuicumque regno fidit et magna potens
+qdominatur aula nec leves metuit deos
+qanimumque rebus credulum laetis dedit,
+qme videat et te, Troia: non umquam tulit
+qdocumenta fors maiora, quam fragili loco
+qstarent superbi.
+lfido 3, fisus sum (+ dativo): confidare in
+laula, -ae f.: reggia
+llevis, -e: (qui) volubile, incostante
+lcredulus, -a, -um: fiducioso
+ldocumentum, -i n.: prova, esempio
+lfors f. (abl. forte): la sorte
+hParla Ecuba, regina di Troia ormai distrutta. Magna va con aula: "in una grande reggia".
+hVideat è congiuntivo esortativo: "guardi me". Credulum va con animum, laetis con rebus.
+hQuam non è comparativo: con fragili introduce l'interrogativa indiretta con starent, "su che fragile base stessero".
+tChiunque confida nel regno e spadroneggia potente in una grande reggia, e non teme gli dèi volubili, e ha abbandonato l'animo fiducioso alla prosperità, guardi me e te, Troia: mai la sorte ha dato prove più grandi di quanto sia fragile la base su cui stanno i superbi.
+#phi1276|Giovenale, Satire 10, 78-81
+qNam qui dabat olim
+qimperium, fasces, legiones, omnia, nunc se
+qcontinet atque duas tantum res anxius optat,
+qpanem et circenses.
+lolim: un tempo
+lfasces, -ium m. pl.: fasci (insegna dei magistrati)
+lcontineo 2, continui, contentum: trattenere, limitare
+ltantum: soltanto
+lanxius, -a, -um: ansioso
+lcircenses, -ium m. pl.: giochi del circo
+hIl soggetto è il popolo romano, che un tempo eleggeva i magistrati: sottintendi is davanti a qui.
+hImperium, fasces, legiones, omnia: accumulazione in asindeto, tutti oggetti di dabat.
+hAnxius è predicativo: "con ansia". Panem et circenses è apposizione di duas res.
+tInfatti quello che un tempo assegnava il comando, i fasci, le legioni, tutto, ora si limita, e con ansia desidera due cose soltanto: il pane e i giochi del circo.
+#phi0959|Ovidio, Metamorfosi 11, 127-130
+qAttonitus novitate mali, divesque miserque,
+qeffugere optat opes et, quae modo voverat, odit.
+qCopia nulla famem relevat; sitis arida guttur
+qurit, et inviso meritus torquetur ab auro.
+lvoveo 2, vovi, votum: desiderare, chiedere in voto
+lsitis, -is f.: sete
+lguttur, -uris n.: gola
+luro 3, ussi, ustum: bruciare
+linvisus, -a, -um: odiato
+ltorqueo 2, torsi, tortum: tormentare
+hÈ re Mida: ha ottenuto che tutto ciò che tocca, anche il cibo, diventi oro.
+hModo è avverbio: "poco fa". Davanti a quae sottintendi ea, oggetto di odit.
+hInviso va con auro. Meritus: "meritatamente, come si è meritato".
+tSbigottito dalla novità del male, ricco e insieme infelice, desidera fuggire le ricchezze, e ciò che poco fa aveva chiesto lo odia. Nessuna abbondanza allevia la fame; l'arida sete gli brucia la gola, e come ha meritato è tormentato dall'oro odiato.
+#phi0893|Orazio, Odi 1, 4
+qPallida Mors aequo pulsat pede pauperum tabernas
+qregumque turris. O beate Sesti,
+qvitae summa brevis spem nos vetat inchoare longam.
+laequus, -a, -um: uguale, imparziale
+lpulso 1: battere, bussare
+ltaberna, -ae f.: capanna, tugurio
+lsumma, -ae f.: somma, totale
+lveto 1, vetui, vetitum: vietare
+lincoho 1 (qui inchoo): cominciare
+hAequo va con pede: la Morte bussa con il piede, allo stesso modo da tutti. Turris = turres, accusativo plurale.
+hVetat regge accusativo e infinito: vetat nos inchoare.
+hBrevis va con summa, longam con spem: la vita breve si oppone alla speranza lunga.
+tLa pallida Morte batte con piede imparziale ai tuguri dei poveri e alle torri dei re. O felice Sestio, la breve somma della vita ci vieta di cominciare una lunga speranza.
+#phi0690|Virgilio, Eneide 4, 522-527
+qNox erat, et placidum carpebant fessa soporem
+qcorpora per terras, silvaeque et saeva quierant
+qaequora: cum medio volvuntur sidera lapsu,
+qcum tacet omnis ager, pecudes pictaeque volucres,
+qquaeque lacus late liquidos, quaeque aspera dumis
+qrura tenent, somno positae sub nocte silenti.
+lsopor, -oris m.: sonno
+lquiesco 3, quievi, quietum: riposare, placarsi
+llapsus, -us m.: corso, movimento che scivola
+lpictus, -a, -um: variopinto
+ldumus, -i m.: rovo, cespuglio
+hPlacidum va con soporem, fessa con corpora, saeva con aequora. Quierant = quieverant.
+hCum con l'indicativo è temporale: "(l'ora) in cui".
+hPecudes e volucres sono altri soggetti di tacere. Quaeque... quaeque = et quae... et quae: "sia quelli che... sia quelli che".
+tEra notte, e sulla terra i corpi stanchi coglievano un placido sonno, e le selve e il mare crudele si erano quietati: l'ora in cui gli astri volgono a metà del loro corso, in cui tace ogni campo, e tacciono le bestie e gli uccelli variopinti, quelli che abitano per largo tratto i limpidi laghi e quelli che abitano le campagne irte di rovi, adagiati nel sonno sotto la notte silenziosa.
+#phi0959|Ovidio, Metamorfosi 15, 871-876
+qIamque opus exegi, quod nec Iovis ira nec ignis
+qnec poterit ferrum nec edax abolere vetustas.
+qCum volet, illa dies, quae nil nisi corporis huius
+qius habet, incerti spatium mihi finiat aevi:
+qparte tamen meliore mei super alta perennis
+qastra ferar, nomenque erit indelebile nostrum.
+lexigo 3, exegi, exactum: portare a termine
+ledax, -acis: che divora
+laboleo 2, abolevi, abolitum: distruggere
+lvetustas, -atis f.: il lungo tempo
+lius, iuris n.: diritto, potere
+lindelebilis, -e: che non si può cancellare
+hAbolere dipende da poterit; i quattro soggetti sono ira, ignis, ferrum, vetustas.
+hOrdina: cum volet, illa dies finiat mihi spatium incerti aevi. Finiat è congiuntivo: "metta pure fine".
+hMei è genitivo partitivo del pronome ego: "con la parte migliore di me". Perennis è riferito al poeta; alta va con astra.
+tE ormai ho compiuto un'opera che né l'ira di Giove né il fuoco né il ferro né il tempo che divora potranno distruggere. Quando vorrà, quel giorno che ha potere soltanto su questo corpo ponga pure fine allo spazio della mia vita incerta: con la parte migliore di me sarò però portato, eterno, al di sopra delle alte stelle, e il nostro nome sarà incancellabile.
+#phi0893|Orazio, Epistole 2, 1, 156-160
+qGraecia capta ferum victorem cepit et artis
+qintulit agresti Latio, sic horridus ille
+qdefluxit numerus Saturnius, et grave virus
+qmunditiae pepulere; sed in longum tamen aevum
+qmanserunt hodieque manent vestigia ruris.
+lferus, -a, -um: rozzo, selvaggio
+lnumerus, -i m.: (qui) ritmo, verso
+ldefluo 3, defluxi: scorrere via, sparire
+lvirus, -i n.: umore malsano, lezzo
+lmunditiae, -arum f.: raffinatezza
+lpello 3, pepuli, pulsum: scacciare
+hCapta... cepit: gioco di parole tra il participio passivo e il perfetto attivo di capio. Artis = artes.
+hIl saturnio è l'antico verso italico, abbandonato per i metri greci.
+hMunditiae è il soggetto di pepulere (= pepulerunt); virus è neutro, qui accusativo.
+tLa Grecia conquistata conquistò il rozzo vincitore e portò le arti nel Lazio contadino; così sparì quell'ispido verso saturnio, e la raffinatezza scacciò il lezzo pesante; ma per lungo tempo rimasero, e ancora oggi rimangono, le tracce della campagna.
+#phi1020|Stazio, Selve 5, 4, 1-6
+qCrimine quo merui, iuvenis placidissime divum,
+qquove errore miser, donis ut solus egerem,
+qSomne, tuis? Tacet omne pecus volucresque feraeque
+qet simulant fessos curvata cacumina somnos,
+qnec trucibus fluviis idem sonus; occidit horror
+qaequoris, et terris maria adclinata quiescunt.
+legeo 2, egui (+ ablativo): mancare di
+lpecus, -oris n.: bestiame, gregge
+lcacumen, -inis n.: cima
+ltrux, trucis: minaccioso, violento
+lhorror, -oris m.: increspatura, agitazione
+ladclino 1: appoggiare
+hIl poeta insonne prega il dio Sonno. Divum = divorum, partitivo retto dal superlativo.
+hOrdina: quo crimine quove errore merui, miser, ut solus egerem donis tuis, Somne?
+hFluviis è dativo di possesso: sottintendi est. Terris è dativo retto da adclinata.
+tPer quale delitto, o giovane, il più mite degli dèi, o per quale errore ho meritato, infelice, di essere il solo a mancare dei tuoi doni, o Sonno? Tace ogni gregge, e tacciono gli uccelli e le fiere, e le cime ricurve sembrano imitare un sonno stanco, e i fiumi violenti non hanno più lo stesso suono; è caduta l'agitazione delle acque, e il mare riposa appoggiato alla terra.
+#phi0893|Orazio, Arte poetica 1-5
+qHumano capiti cervicem pictor equinam
+qiungere si velit, et varias inducere plumas,
+qundique conlatis membris, ut turpiter atrum
+qdesinat in piscem mulier formosa superne,
+qspectatum admissi risum teneatis, amici?
+lcervix, -icis f.: collo
+linduco 3, induxi, inductum: stendere sopra
+lconfero, -fers, contuli, conlatum: mettere insieme
+ldesino 3, desii (in + accusativo): terminare
+lsuperne: nella parte di sopra
+hOrdina: si pictor velit iungere cervicem equinam humano capiti. Conlatis = collatis.
+hUt desinat è consecutiva; il soggetto è mulier formosa superne, e atrum va con piscem.
+hSpectatum è supino attivo retto da admissi: "ammessi a vedere". Velit... teneatis: periodo ipotetico della possibilità.
+tSe un pittore volesse unire a una testa umana un collo di cavallo, e stendere piume di vari colori su membra raccolte da ogni parte, così che una donna bella di sopra terminasse sconciamente in un nero pesce, ammessi a vederlo, trattereste le risa, amici?
+#phi0550|Lucrezio, La natura 5, 222-227
+qTum porro puer, ut saevis proiectus ab undis
+qnavita, nudus humi iacet, infans, indigus omni
+qvitali auxilio, cum primum in luminis oras
+qnixibus ex alvo matris natura profudit,
+qvagituque locum lugubri complet, ut aequumst
+qcui tantum in vita restet transire malorum.
+lnavita, -ae m. (= nauta): marinaio
+linfans, -antis: che non sa parlare
+lindigus, -a, -um (+ ablativo): bisognoso di
+lnixus, -us m.: sforzo, doglia del parto
+lalvus, -i f.: ventre
+lvagitus, -us m.: vagito
+hUt con navita è comparativo: "come un marinaio". Humi è locativo.
+hCum primum: "appena"; l'oggetto sottinteso di profudit è puer. Vagitu va con lugubri.
+hAequumst = aequum est: sottintendi ei, "come è giusto per uno a cui...". Malorum è partitivo retto da tantum.
+tE poi il bambino, come un marinaio gettato a riva dalle onde crudeli, giace nudo a terra, senza parola, bisognoso di ogni aiuto per vivere, appena la natura con le doglie lo ha gettato fuori dal ventre della madre alle rive della luce, e riempie il luogo di un lugubre vagito, come è giusto per uno a cui nella vita resta da attraversare tanto male.
+#phi0893|Orazio, Odi 1, 5
+qQuis multa gracilis te puer in rosa
+qperfusus liquidis urget odoribus
+qgrato, Pyrrha, sub antro?
+qCui flavam religas comam
+qsimplex munditiis?
+lgracilis, -e: snello, esile
+lperfundo 3, perfudi, perfusum: cospargere
+lodor, -oris m.: (qui) profumo
+lurgeo 2, ursi: stringere, incalzare
+lreligo 1: legare, annodare
+lmunditiae, -arum f.: eleganza
+hOrdina: quis puer gracilis, perfusus liquidis odoribus, urget te in multa rosa sub grato antro?
+hMulta... in rosa è singolare collettivo: "tra molte rose".
+hCui è dativo di vantaggio: "per chi?". Munditiis è ablativo di limitazione retto da simplex.
+tQuale esile ragazzo, tra molte rose, cosparso di limpidi profumi, ti stringe, Pirra, in una grotta deliziosa? Per chi annodi la bionda chioma, semplice nella tua eleganza?
+#phi1017|Seneca, Tieste 401-403
+qIlli mors gravis incubat,
+qqui, notus nimis omnibus,
+qignotus moritur sibi.
+lincubo 1, incubui (+ dativo): stare sopra, gravare su
+lnotus, -a, -um: conosciuto
+lnimis: troppo
+lignotus, -a, -um: sconosciuto
+hIlli è dativo retto da incubat ed è l'antecedente di qui.
+hGravis è predicativo: "la morte grava pesante". Notus e ignotus si oppongono, come omnibus e sibi.
+hÈ il coro che loda la vita nascosta, lontana dal potere.
+tLa morte grava pesante su colui che, troppo noto a tutti, muore ignoto a se stesso.
+#phi0620|Properzio, Elegie 2, 12, 1-6
+qQuicumque ille fuit, puerum qui pinxit Amorem,
+qnonne putas miras hunc habuisse manus?
+qIs primum vidit sine sensu vivere amantis,
+qet levibus curis magna perire bona.
+qIdem non frustra ventosas addidit alas,
+qfecit et humano corde volare deum.
+lpingo 3, pinxi, pictum: dipingere
+lsensus, -us m.: (qui) senno
+lcura, -ae f.: affanno d'amore
+lventosus, -a, -um: veloce come il vento
+lala, -ae f.: ala
+hPuerum è predicativo: "dipinse Amore come un fanciullo".
+hVidit regge due infinitive: amantis (= amantes) vivere; magna bona perire. Levibus curis è ablativo di causa.
+hFecit con l'infinito: "fece volare il dio". Humano corde è ablativo di luogo senza preposizione.
+tChiunque fu colui che dipinse Amore fanciullo, non credi che abbia avuto mani meravigliose? Egli per primo vide che gli amanti vivono senza senno, e che per futili affanni vanno perduti grandi beni. E non a caso gli aggiunse ali di vento, e fece volare il dio nel cuore dell'uomo.
+#phi0917|Lucano, Farsaglia 1, 126-128
+qQuis iustius induit arma,
+qscire nefas: magno se iudice quisque tuetur:
+qvictrix caussa deis placuit, sed victa Catoni.
+linduo 3, indui, indutum: indossare
+lnefas n. indecl.: cosa non lecita
+ltueor 2: difendere
+lvictrix, -icis: vincitrice
+lcaussa, -ae f. (= causa): causa
+hI due sono Cesare e Pompeo. Quis... induit dipende da scire, con l'indicativo al posto del congiuntivo; iustius è avverbio.
+hCon nefas sottintendi est. Magno iudice: "con un grande giudice (dalla sua parte)".
+hNell'ultimo verso si oppongono victrix e victa, deis e Catoni: Catone, da solo, vale quanto gli dèi.
+tChi abbia preso le armi con più giustizia, non è lecito saperlo: ciascuno si difende con un grande giudice. La causa vincitrice piacque agli dèi, ma quella vinta a Catone.
+#phi0690|Virgilio, Eneide 4, 1-5
+qAt regina gravi iamdudum saucia cura
+qvolnus alit venis, et caeco carpitur igni.
+qMulta viri virtus animo, multusque recursat
+qgentis honos: haerent infixi pectore voltus
+qverbaque, nec placidam membris dat cura quietem.
+liamdudum: già da tempo
+lsaucius, -a, -um: ferito
+lcura, -ae f.: affanno, pena d'amore
+lalo 3: nutrire
+lcarpo 3: consumare
+lhonos, -oris m.: onore, gloria
+hLa regina è Didone, vir è Enea. Gravi va con cura, retto da saucia.
+hCaeco igni: "fuoco nascosto". Volnus e voltus = vulnus e vultus.
+hMulta e multus sono predicativi: "spesso, con insistenza".
+tMa la regina, ferita già da tempo da un grave affanno, nutre la piaga nelle vene ed è consumata da un fuoco nascosto. Con insistenza le torna alla mente il valore dell'eroe, con insistenza la gloria della stirpe: il volto e le parole le restano fissi nel petto, e l'affanno non concede alle membra una placida quiete.
+#phi0893|Orazio, Odi 3, 30
+qExegi monumentum aere perennius
+qregalique situ pyramidum altius,
+qquod non imber edax, non aquilo impotens
+qpossit diruere aut innumerabilis
+qannorum series et fuga temporum.
+lexigo 3, exegi, exactum: portare a termine
+laes, aeris n.: bronzo
+lsitus, -us m.: (qui) mole, costruzione
+limber, -bris m.: pioggia
+ledax, -acis: che divora
+limpotens, -entis: sfrenato
+ldiruo 3: abbattere
+hAere e situ sono ablativi di paragone retti da perennius e altius.
+hQuod... possit è relativa consecutiva: "tale che non possa".
+hI soggetti di possit sono imber, aquilo, series e fuga; quod è oggetto di diruere.
+tHo portato a termine un monumento più duraturo del bronzo e più alto della mole regale delle piramidi, che né la pioggia che divora né l'aquilone sfrenato potrebbero abbattere, né l'innumerevole serie degli anni e la fuga del tempo.
+#phi0550|Lucrezio, La natura 2, 14-16
+qO miseras hominum mentes, o pectora caeca!
+qQualibus in tenebris vitae quantisque periclis
+qdegitur hoc aevi quod cumquest!
+lpectus, -oris n.: petto, (qui) animo
+lcaecus, -a, -um: cieco
+lpericlum, -i n. (= periculum): pericolo
+ldego 3, degi: trascorrere
+laevum, -i n.: tempo, vita
+hMiseras mentes e pectora caeca sono accusativi esclamativi.
+hQualibus e quantis sono esclamativi: "in quali tenebre, in quanto grandi pericoli".
+hQuod cumquest = quodcumque est: "qualunque cosa sia". Hoc regge il partitivo aevi: "questo poco di vita".
+tO misere menti degli uomini, o animi ciechi! In quali tenebre di vita e in quanto grandi pericoli si trascorre questo poco di tempo, qualunque esso sia!
+#phi0893|Orazio, Odi 3, 1
+qDestrictus ensis cui super inpia
+qcervice pendet, non Siculae dapes
+qdulcem elaborabunt saporem,
+qnon avium citharaeque cantus
+qsomnum reducent.
+ldestringo 3, destrinxi, destrictum: sguainare
+lcervix, -icis f.: collo
+ldaps, dapis f.: vivanda, banchetto
+lelaboro 1: produrre con arte
+lavis, -is f.: uccello
+hÈ la storia di Damocle, invitato a tavola dal tiranno di Siracusa con una spada appesa sopra la testa.
+hOrdina: (ei) cui destrictus ensis pendet super inpia cervice, non Siculae dapes elaborabunt dulcem saporem.
+hInpia = impia. Cantus è nominativo plurale, soggetto di reducent; avium e citharae sono genitivi.
+tA colui sul cui empio collo pende una spada sguainata, le vivande siciliane non daranno un dolce sapore, né i canti degli uccelli e della cetra gli ricondurranno il sonno.

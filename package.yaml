@@ -1,7 +1,7 @@
 name: Daily Latin
 id: io.github.badruk.daily-latin
 type: widget
-version: 0.1.0
+version: 0.2.0
 author: Davide Barbieri
 description: A Latin passage a day to translate, prose or verse, by difficulty, with vocabulary, hints and Italian translation.
 license: MIT
@@ -10,8 +10,8 @@ min_grimoire_version: 2.3.0
 platforms: [all]
 artifact:
   path: daily-latin.bin
-  sha256: 39ebc843b1e3d2a355311f1e40783be206c2c194fed36f31b3e6e7a3b71e767e
-  size: 107892
+  sha256: 70214d74e5b74fbf26a13d4b88ef28bb3da55370e0aabc51aaf6470e318767b2
+  size: 366143
 capabilities: [editor:overlay, storage:widget-local]
 spec:
   runtime: wasm
