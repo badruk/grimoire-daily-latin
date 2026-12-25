@@ -1,0 +1,390 @@
+@prosa facile
+#phi0448|Cesare, De bello Gallico 1, 1
+qGallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur. Hi omnes lingua, institutis, legibus inter se differunt.
+lincolo 3: abitare
+linstitutum, -i n.: istituzione, usanza
+ldiffero, differs, distuli, dilatum, differre: essere diverso
+hCostruisci: Gallia omnis divisa est. Omnis al singolare vale "nel suo insieme".
+hQuarum è partitivo: "delle quali". Davanti a qui sottintendi ii: (ii) qui... appellantur, "quelli che si chiamano...".
+hLingua, institutis, legibus sono ablativi di limitazione: "per lingua...".
+tLa Gallia, nel suo insieme, è divisa in tre parti: una la abitano i Belgi, un'altra gli Aquitani, la terza quelli che nella loro lingua si chiamano Celti, nella nostra Galli. Tutti questi popoli differiscono tra loro per lingua, istituzioni e leggi.
+#phi0448|Cesare, De bello Gallico 1, 1
+qHorum omnium fortissimi sunt Belgae, propterea quod a cultu atque humanitate provinciae longissime absunt, minimeque ad eos mercatores saepe commeant atque ea quae ad effeminandos animos pertinent important.
+lpropterea quod: per il fatto che
+lcultus, -us m.: civiltà, raffinatezza
+lcommeo 1: andare e venire, recarsi
+lpertineo 2 (ad): riguardare, servire a
+hImportant regge ea, antecedente di quae: "importano quelle cose che...".
+hAd effeminandos animos: ad + gerundivo, valore finale.
+hHorum omnium è partitivo retto dal superlativo fortissimi.
+tI più valorosi di tutti questi sono i Belgi, perché sono i più lontani dalla raffinatezza e dalla civiltà della provincia, e molto di rado i mercanti si recano da loro e vi importano ciò che serve a infiacchire gli animi.
+#phi0448|Cesare, De bello Gallico 5, 14
+qOmnes vero se Britanni vitro inficiunt, quod caeruleum efficit colorem, atque hoc horridiores sunt in pugna aspectu; capilloque sunt promisso atque omni parte corporis rasa praeter caput et labrum superius.
+lvitrum, -i n.: guado (erba che tinge di azzurro)
+linficio 3: tingere
+lhorridus, -a, -um: spaventoso
+lpromissus, -a, -um: lungo, lasciato crescere
+lrado 3, rasi, rasum: radere
+hHoc è ablativo di causa: "per questo". Aspectu è ablativo di limitazione.
+hCapillo promisso e omni parte... rasa sono ablativi di qualità retti da sunt: "sono di capelli lunghi", cioè li portano lunghi.
+tTutti i Britanni poi si tingono con il guado, che produce un colore azzurro, e per questo in battaglia sono di aspetto più spaventoso; portano i capelli lunghi e si radono in ogni parte del corpo tranne la testa e il labbro superiore.
+#phi0448|Cesare, De bello Gallico 6, 17
+qDeum maxime Mercurium colunt. Huius sunt plurima simulacra: hunc omnium inventorem artium ferunt, hunc viarum atque itinerum ducem, hunc ad quaestus pecuniae mercaturasque habere vim maximam arbitrantur.
+lcolo 3, colui, cultum: venerare
+lsimulacrum, -i n.: statua, immagine
+lfero, fers, tuli, latum, ferre: (qui) dire, tramandare
+lquaestus, -us m.: guadagno
+lmercatura, -ae f.: commercio
+hIl soggetto sottinteso è Galli.
+hHunc... inventorem ferunt: accusativo con predicativo, "dicono che lui sia l'inventore".
+hHunc... habere vim maximam è infinitiva retta da arbitrantur.
+tTra gli dèi venerano soprattutto Mercurio. Di lui ci sono moltissime statue: lo dicono inventore di tutte le arti e guida delle strade e dei viaggi, e credono che abbia il massimo potere sui guadagni di denaro e sui commerci.
+#phi0448|Cesare, De bello Gallico 6, 21
+qVita omnis in venationibus atque in studiis rei militaris consistit: ab parvulis labori ac duritiae student.
+lvenatio, -onis f.: caccia
+lres militaris: arte della guerra
+lconsisto 3: consistere
+lduritia, -ae f.: durezza, vita dura
+lstudeo 2 (+ dativo): dedicarsi a
+hSi parla dei Germani, soggetto sottinteso di student.
+hAb parvulis: "fin da piccoli". Labori e duritiae sono dativi retti da student.
+tTutta la loro vita consiste nella caccia e nella pratica della guerra: fin da piccoli si dedicano alla fatica e a una vita dura.
+#phi1017|Seneca, Lettere a Lucilio 1, 1
+qIta fac, mi Lucili; vindica te tibi, et tempus, quod adhuc aut auferebatur aut subripiebatur aut excidebat, collige et serva.
+lvindico 1: rivendicare
+laufero, -fers, abstuli, ablatum: portare via
+lsubripio 3: sottrarre di nascosto
+lexcido 3: cadere, sfuggire
+lcolligo 3: raccogliere
+hFac, vindica, collige, serva sono imperativi. Mi è il vocativo di meus.
+hVindica te tibi: "rivendica te a te stesso", cioè torna padrone di te.
+hI tre imperfetti hanno per soggetto quod, riferito a tempus.
+tFa' così, caro Lucilio: rivendica il possesso di te stesso, e il tempo che finora ti veniva portato via o rubato, o che ti sfuggiva, raccoglilo e conservalo.
+#phi1017|Seneca, Lettere a Lucilio 2, 2
+qNusquam est, qui ubique est. Vitam in peregrinatione exigentibus hoc evenit, ut multa hospitia habeant, nullas amicitias.
+lnusquam: in nessun luogo
+lubique: dappertutto
+lperegrinatio, -onis f.: viaggio all'estero
+lexigo 3: trascorrere
+lhospitium, -i n.: ospitalità, relazione di ospitalità
+hDavanti a qui sottintendi is.
+hExigentibus è participio sostantivato al dativo: "a quelli che trascorrono la vita...".
+hUt... habeant è completiva di fatto e spiega hoc.
+tNon è in nessun luogo chi è dappertutto. A chi passa la vita viaggiando accade questo: ha molti che lo ospitano e nessun amico.
+#phi1017|Seneca, Lettere a Lucilio 47, 1
+qServi sunt. Immo homines. Servi sunt. Immo contubernales. Servi sunt. Immo humiles amici. Servi sunt. Immo conservi, si cogitaveris tantundem in utrosque licere fortunae.
+limmo: no, anzi
+lcontubernalis, -is m.: compagno di casa
+lconservus, -i m.: compagno di schiavitù
+ltantundem: altrettanto
+luterque, utraque, utrumque: l'uno e l'altro
+licet 2 (+ dativo): è lecito, è possibile
+hServi sunt è l'obiezione di un altro; con immo Seneca risponde.
+hTantundem licere fortunae è infinitiva retta da cogitaveris: "che alla sorte è lecito altrettanto".
+hCogitaveris è futuro anteriore.
+t"Sono schiavi." No, uomini. "Sono schiavi." No, compagni di casa. "Sono schiavi." No, umili amici. "Sono schiavi." No, compagni di schiavitù, se penserai che la sorte ha lo stesso potere su loro e su di noi.
+#phi0474|Cicerone, Catilinarie 1, 2
+qO tempora, o mores! Senatus haec intellegit, consul videt; hic tamen vivit. Vivit? Immo vero etiam in senatum venit, fit publici consili particeps, notat et designat oculis ad caedem unum quemque nostrum.
+lmos, moris m.: costume
+limmo vero: anzi
+lparticeps, -cipis (+ genitivo): partecipe
+lnoto 1: segnare
+lcaedes, -is f.: strage, uccisione
+lunusquisque: ciascuno
+hO tempora, o mores: accusativi esclamativi.
+hConsili è genitivo, per consilii. Hic è Catilina.
+hNostrum è genitivo partitivo di nos: "ciascuno di noi".
+tChe tempi, che costumi! Il senato capisce queste cose, il console le vede; eppure costui vive. Vive? Anzi, viene perfino in senato, prende parte alla deliberazione pubblica, segna e designa con gli occhi alla morte ciascuno di noi.
+#phi0474|Cicerone, Catilinarie 1, 1
+qQuo usque tandem abutere, Catilina, patientia nostra? Quam diu etiam furor iste tuus nos eludet? Quem ad finem sese effrenata iactabit audacia?
+lquo usque: fino a quando
+labutor 3 (+ ablativo): abusare
+leludo 3: prendersi gioco di
+leffrenatus, -a, -um: sfrenato
+liacto 1: agitare; se iactare: imperversare
+hAbutere sta per abuteris, futuro deponente, e regge l'ablativo patientia nostra.
+hTandem in una domanda vale "insomma, dunque".
+hQuem ad finem = ad quem finem: "fino a che punto".
+tFino a quando dunque, Catilina, abuserai della nostra pazienza? Per quanto tempo ancora questa tua follia si prenderà gioco di noi? Fino a che punto si scatenerà la tua sfrenata audacia?
+#phi1351|Tacito, Annali 1, 1
+qUrbem Romam a principio reges habuere; libertatem et consulatum L. Brutus instituit.
+la principio: all'inizio
+lhabeo 2: (qui) tenere, governare
+linstituo 3, institui, institutum: istituire
+hHabuere = habuerunt. Il soggetto è reges, Urbem Romam è l'oggetto.
+hÈ la prima frase degli Annali: nota l'opposizione tra reges e libertatem.
+tLa città di Roma all'inizio la governarono i re; la libertà e il consolato li istituì Lucio Bruto.
+#phi0448|Cesare, De bello Gallico 4, 25
+q"Desilite", inquit, "milites, nisi vultis aquilam hostibus prodere; ego certe meum rei publicae atque imperatori officium praestitero."
+ldesilio 4: saltare giù
+laquila, -ae f.: aquila, insegna della legione
+lprodo 3: consegnare, tradire
+lofficium, -i n.: dovere
+lpraesto 1, praestiti: compiere
+hParla l'aquilifero della decima legione, sulla nave davanti alla Britannia.
+hVultis viene da volo. Praestitero è futuro anteriore: l'azione è vista come già compiuta.
+hRei publicae e imperatori sono dativi.
+t"Saltate giù, soldati," disse, "se non volete consegnare l'aquila ai nemici; io, almeno, avrò fatto il mio dovere verso la repubblica e verso il comandante."
+@prosa medio
+#phi0631|Sallustio, La congiura di Catilina 5
+qL. Catilina, nobili genere natus, fuit magna vi et animi et corporis, sed ingenio malo pravoque. Huic ab adulescentia bella intestina, caedes, rapinae, discordia civilis grata fuere, ibique iuventutem suam exercuit.
+lvis f. (acc. vim, abl. vi): forza
+lpravus, -a, -um: depravato
+lintestinus, -a, -um: interno, civile
+lgratus, -a, -um: gradito
+hNobili genere è ablativo di origine retto da natus; magna vi e ingenio malo sono ablativi di qualità.
+hFuere = fuerunt. Grata è neutro plurale perché riferito a più cose.
+hIbi non è di luogo: "in queste cose".
+tLucio Catilina, nato da nobile famiglia, fu di grande vigore d'animo e di corpo, ma d'indole malvagia e depravata. Fin dalla giovinezza gli furono gradite le guerre interne, le stragi, le rapine, la discordia civile, e in esse esercitò la sua gioventù.
+#phi0914|Livio, Storia di Roma 1, 7
+qVulgatior fama est ludibrio fratris Remum novos transiluisse muros; inde ab irato Romulo, cum verbis quoque increpitans adiecisset "sic deinde, quicumque alius transiliet moenia mea", interfectum.
+lvulgatus, -a, -um: diffuso
+lludibrium, -i n.: scherno
+ltransilio 4, transilui: saltare al di là di
+lincrepito 1: rimproverare aspramente
+ladicio 3, adieci, adiectum: aggiungere
+hFama est regge due infinitive: Remum transiluisse e (Remum) interfectum (esse).
+hLudibrio è dativo di fine: "per scherno".
+hCum adiecisset è cum narrativo; dopo sic deinde sottintendi pereat: "così muoia".
+tÈ più diffusa la tradizione secondo cui Remo, per schernire il fratello, saltò le nuove mura e fu poi ucciso da Romolo adirato, che inveendo anche a parole aveva aggiunto: "Così d'ora in poi chiunque altro salterà le mie mura".
+#phi1318|Plinio il Giovane, Lettere 7, 27
+qErat Athenis spatiosa et capax domus sed infamis et pestilens. Per silentium noctis sonus ferri, et si attenderes acrius, strepitus vinculorum longius primo, deinde e proximo reddebatur.
+lcapax, -acis: ampio
+linfamis, -e: malfamato
+lpestilens, -entis: funesto
+lferrum, -i n.: ferro
+lvinculum, -i n.: catena
+lreddo 3: (qui, al passivo) risuonare
+hAthenis è locativo. Domus è femminile.
+hSi attenderes: tu generico, congiuntivo di possibilità ripetuta, "se si ascoltava con più attenzione". Acrius e longius sono avverbi comparativi.
+hFerri è genitivo di ferrum, non infinito di fero.
+tC'era ad Atene una casa spaziosa e ampia, ma malfamata e funesta. Nel silenzio della notte risuonava un rumore di ferro e, se si ascoltava con più attenzione, uno strepito di catene, prima più lontano, poi da vicino.
+#phi1318|Plinio il Giovane, Lettere 6, 16
+qNubes (incertum procul intuentibus ex quo monte; Vesuvium fuisse postea cognitum est) oriebatur, cuius similitudinem et formam non alia magis arbor quam pinus expresserit.
+lintueor 2: guardare
+lcognosco 3, cognovi, cognitum: venire a sapere
+lorior 4: sorgere
+lpinus, -i (o -us) f.: pino
+lexprimo 3, expressi: rappresentare, riprodurre
+hLa principale è nubes oriebatur; la parentesi la interrompe.
+hIntuentibus è participio al dativo: "per chi guardava". Sottintendi erat con incertum.
+hExpresserit è congiuntivo potenziale: "potrebbe rappresentare".
+tSorgeva una nube (chi guardava da lontano non capiva da quale monte; si seppe poi che era il Vesuvio), e nessun altro albero meglio del pino potrebbe renderne l'aspetto e la forma.
+#phi0474|Cicerone, Tusculane 5, 5
+qO vitae philosophia dux, o virtutis indagatrix expultrixque vitiorum! Quid non modo nos, sed omnino vita hominum sine te esse potuisset?
+ldux, ducis m. e f.: guida
+lindagatrix, -icis f.: colei che ricerca
+lexpultrix, -icis f.: colei che scaccia
+lomnino: in generale
+hL'ordine è: o philosophia, vitae dux. Ai vocativi si legano i genitivi vitae, virtutis, vitiorum.
+hQuid è predicativo: "che cosa".
+hPotuisset è congiuntivo irreale; sine te equivale a una protasi: "se tu non ci fossi stata".
+tO filosofia, guida della vita, tu che ricerchi la virtù e scacci i vizi! Che cosa avremmo potuto essere senza di te non solo noi, ma in generale la vita degli uomini?
+#phi0474|Cicerone, Sui doveri 1, 151
+qOmnium autem rerum, ex quibus aliquid acquiritur, nihil est agri cultura melius, nihil uberius, nihil dulcius, nihil homine libero dignius.
+lacquiro 3: ricavare, guadagnare
+lagri cultura, -ae f.: agricoltura
+luber, -eris: fecondo, ricco
+ldignus, -a, -um (+ ablativo): degno di
+hMelius, uberius, dulcius, dignius sono comparativi neutri accordati con nihil.
+hAgri cultura è ablativo di paragone; homine libero invece dipende da dignius.
+hOmnium rerum è partitivo retto da nihil.
+tMa di tutte le attività da cui si ricava un guadagno nessuna è migliore dell'agricoltura, nessuna più feconda, nessuna più dolce, nessuna più degna di un uomo libero.
+#phi0474|Cicerone, L'amicizia 20
+qEst enim amicitia nihil aliud nisi omnium divinarum humanarumque rerum cum benevolentia et caritate consensio, qua quidem haud scio an excepta sapientia nil quicquam melius homini sit a dis immortalibus datum.
+lconsensio, -onis f.: accordo
+lcaritas, -atis f.: affetto
+lhaud scio an: forse, direi che
+lexcipio 3, excepi, exceptum: eccettuare
+hOmnium... rerum è genitivo oggettivo retto da consensio: "accordo su tutte le cose".
+hQua (= amicitia) è ablativo di paragone retto da melius.
+hExcepta sapientia è ablativo assoluto. Sit datum è congiuntivo perfetto passivo in dipendenza da haud scio an.
+tL'amicizia infatti non è altro che un accordo su tutte le cose divine e umane, unito a benevolenza e affetto; e forse, eccettuata la sapienza, nulla di migliore è stato dato all'uomo dagli dèi immortali.
+#phi0474|Cicerone, L'amicizia 47
+qSolem enim e mundo tollere videntur ei, qui amicitiam e vita tollunt, qua nihil a dis immortalibus melius habemus, nihil iucundius.
+ltollo 3, sustuli, sublatum: togliere
+lvideor 2: sembrare
+liucundus, -a, -um: piacevole
+hVidentur è costruito personalmente: ei videntur tollere, "sembra che tolgano".
+hQua è ablativo di paragone retto da melius e iucundius; il suo antecedente è amicitiam.
+hDis = deis.
+tSembrano infatti togliere il sole dal mondo coloro che tolgono dalla vita l'amicizia, della quale nulla di migliore, nulla di più piacevole abbiamo dagli dèi immortali.
+#phi1017|Seneca, Lettere a Lucilio 28, 1
+qAnimum debes mutare, non caelum. Licet vastum traieceris mare, licet, ut ait Vergilius noster, terraeque urbesque recedant, sequentur te, quocumque perveneris, vitia.
+lcaelum, -i n.: cielo, clima
+ltraicio 3, traieci: attraversare
+lrecedo 3: allontanarsi
+lquocumque: dovunque
+hLicet con il congiuntivo è concessivo: "anche se". Traieceris è congiuntivo perfetto.
+hUt con l'indicativo (ait) vale "come".
+hIl soggetto di sequentur è vitia, in fondo alla frase.
+tDevi cambiare l'animo, non il cielo. Anche se avrai attraversato il vasto mare, anche se, come dice il nostro Virgilio, "terre e città si allontanano", dovunque arriverai ti seguiranno i tuoi vizi.
+#phi1351|Tacito, Germania 7
+qReges ex nobilitate, duces ex virtute sumunt. Nec regibus infinita ac libera potestas, et duces exemplo potius quam imperio, si prompti, si conspicui, si ante aciem agant, admiratione praesunt.
+lsumo 3: scegliere
+lpotius quam: piuttosto che
+lpromptus, -a, -um: pronto
+lconspicuus, -a, -um: ben visibile
+lacies, -ei f.: schiera
+lpraesum, -es, -esse: essere a capo
+hIl soggetto sottinteso di sumunt è Germani.
+hRegibus è dativo di possesso; sottintendi est.
+hExemplo, imperio e admiratione sono ablativi di mezzo e di causa.
+tScelgono i re in base alla nobiltà, i comandanti in base al valore. Ma i re non hanno un potere illimitato e arbitrario, e i comandanti guidano con l'esempio più che con l'autorità, per l'ammirazione che suscitano se sono pronti, se si fanno vedere, se stanno davanti alla schiera.
+#phi0448|Cesare, De bello Gallico 6, 14
+qDruides a bello abesse consuerunt neque tributa una cum reliquis pendunt; militiae vacationem omniumque rerum habent immunitatem.
+lconsuesco 3, consuevi: abituarsi; al perfetto: essere solito
+ltributum, -i n.: tributo
+lpendo 3: pagare
+lvacatio, -onis f.: esenzione
+lmilitia, -ae f.: servizio militare
+hConsuerunt = consueverunt: perfetto con valore di presente.
+hUna cum: "insieme con". Militiae e omnium rerum sono genitivi retti da vacationem e immunitatem.
+tI druidi sono soliti tenersi lontani dalla guerra e non pagano i tributi insieme con gli altri; hanno l'esenzione dal servizio militare e la dispensa da ogni obbligo.
+#phi0448|Cesare, De bello Gallico 6, 14
+qIn primis hoc volunt persuadere, non interire animas, sed ab aliis post mortem transire ad alios, atque hoc maxime ad virtutem excitari putant metu mortis neglecto.
+lin primis: prima di tutto
+lintereo 4: morire, perire
+lexcito 1: spingere, stimolare
+lneglego 3, neglexi, neglectum: trascurare, non curarsi di
+hIl soggetto sono i druidi. Le infinitive animas non interire e transire spiegano hoc.
+hAb aliis... ad alios: "dagli uni agli altri". Il secondo hoc è ablativo: "per questo".
+hMetu neglecto è ablativo assoluto; con excitari sottintendi homines.
+tVogliono far credere prima di tutto questo: che le anime non muoiono, ma dopo la morte passano dagli uni agli altri; e pensano che proprio per questo gli uomini siano spinti al valore, perché non si curano più della paura della morte.
+@prosa difficile
+#phi1351|Tacito, Agricola 30
+qRaptores orbis, postquam cuncta vastantibus defuere terrae, iam et mare scrutantur: si locuples hostis est, avari, si pauper, ambitiosi, quos non Oriens, non Occidens satiaverit. Soli omnium opes atque inopiam pari adfectu concupiscunt. Auferre trucidare rapere falsis nominibus imperium, atque ubi solitudinem faciunt, pacem appellant.
+ldesum, dees, defui, deesse: mancare
+lscrutor 1: frugare
+llocuples, -etis: ricco
+lsatio 1: saziare
+linopia, -ae f.: povertà
+lsolitudo, -inis f.: deserto
+hParla Calgaco, capo dei Caledoni; il soggetto sono i Romani.
+hDefuere = defuerunt; vastantibus è dativo: "a loro che devastano tutto".
+hSatiaverit è congiuntivo in una relativa consecutiva: "tali che né l'Oriente...".
+hAuferre, trucidare, rapere sono gli oggetti di appellant, imperium il predicativo.
+tPredoni del mondo, da quando a loro che tutto devastano sono mancate le terre, frugano ormai anche il mare: avidi, se il nemico è ricco, smaniosi di dominio, se è povero, tali che né l'Oriente né l'Occidente potrebbe saziarli. Soli fra tutti bramano con pari passione la ricchezza e la miseria. Rubare, massacrare, rapinare lo chiamano con falso nome impero, e dove fanno il deserto lo chiamano pace.
+#phi1351|Tacito, Germania 19
+qNemo enim illic vitia ridet, nec corrumpere et corrumpi saeculum vocatur. Melius quidem adhuc eae civitates, in quibus tantum virgines nubunt et cum spe votoque uxoris semel transigitur.
+lillic: là
+lsaeculum, -i n.: (qui) spirito dei tempi, moda
+ltantum: soltanto
+lnubo 3: sposarsi (della donna)
+ltransigo 3: concludere, farla finita
+hCorrumpere et corrumpi è il soggetto di vocatur, saeculum il predicativo.
+hCon melius sottintendi agunt: "fanno ancora meglio".
+hTransigitur è passivo impersonale: "si conclude una volta per tutte".
+tLà infatti nessuno ride dei vizi, e corrompere ed essere corrotti non si chiama "andare coi tempi". Ancora meglio fanno quelle tribù in cui si sposano soltanto le vergini, e con la speranza e il voto di essere moglie si chiude una volta per sempre.
+#phi0914|Livio, Storia di Roma 21, 1
+qIn parte operis mei licet mihi praefari, quod in principio summae totius professi plerique sunt rerum scriptores, bellum maxime omnium memorabile, quae umquam gesta sint, me scripturum, quod Hannibale duce Carthaginienses cum populo Romano gessere.
+lpraefor 1: premettere
+lsumma, -ae f.: insieme dell'opera
+lprofiteor 2, professus sum: dichiarare
+lplerique, -aeque, -aque: moltissimi
+lrerum scriptor, -oris m.: storico
+hIl primo quod introduce una relativa: anticipa bellum... me scripturum (esse), l'infinitiva retta da praefari.
+hMaxime memorabile vale come un superlativo e regge omnium (bellorum), a cui si riferisce quae.
+hHannibale duce è ablativo assoluto nominale. Gessere = gesserunt.
+tIn una parte della mia opera mi è lecito premettere ciò che moltissimi storici hanno dichiarato all'inizio dell'intero lavoro: che sto per scrivere la guerra più memorabile di tutte quelle mai combattute, quella che i Cartaginesi, sotto la guida di Annibale, condussero contro il popolo romano.
+#phi0914|Livio, Storia di Roma, prefazione 1-2
+qFacturusne operae pretium sim, si a primordio urbis res populi Romani perscripserim, nec satis scio nec, si sciam, dicere ausim, quippe qui cum veterem tum vulgatam esse rem videam, dum novi semper scriptores aut in rebus certius aliquid allaturos se aut scribendi arte rudem vetustatem superaturos credunt.
+loperae pretium facere: fare cosa che valga la fatica
+lperscribo 3: scrivere per esteso
+lausim: oserei (antico congiuntivo di audeo)
+lquippe qui (+ congiuntivo): dal momento che io
+ladfero, adfers, attuli, allatum: portare
+hFacturusne sim è interrogativa indiretta, perifrastica attiva, retta da nec satis scio.
+hCum... tum: "sia... sia". L'infinitiva è rem esse veterem et vulgatam.
+hAllaturos e superaturos (esse) sono infiniti futuri retti da credunt.
+tSe farò cosa che valga la fatica scrivendo per intero, fin dall'origine della città, la storia del popolo romano, non lo so bene né, se lo sapessi, oserei dirlo: vedo infatti che il tema è antico e anche assai trattato, poiché sempre nuovi storici credono o di portare nei fatti qualcosa di più certo o di superare con l'arte dello scrivere la rozzezza degli antichi.
+#phi0914|Livio, Storia di Roma, prefazione 10
+qHoc illud est praecipue in cognitione rerum salubre ac frugiferum, omnis te exempli documenta in inlustri posita monumento intueri: inde tibi tuaeque rei publicae quod imitere capias, inde foedum inceptu, foedum exitu, quod vites.
+lsaluber, -bris, -bre: salutare
+lfrugifer, -era, -erum: fruttuoso
+ldocumentum, -i n.: insegnamento, prova
+linlustris, -e: splendido, ben visibile
+lfoedus, -a, -um: vergognoso
+lvito 1: evitare
+hL'infinitiva te intueri documenta spiega hoc. Omnis è genitivo con exempli: "di ogni genere di esempio".
+hImitere = imiteris; quod imitere e quod vites sono relative finali: "che cosa imitare, che cosa evitare".
+hInceptu ed exitu sono supini passivi o ablativi di limitazione: "nell'inizio... nell'esito".
+tNella conoscenza della storia questo soprattutto è salutare e fruttuoso: che tu guardi insegnamenti di ogni genere posti in uno splendido monumento. Di lì puoi prendere, per te e per il tuo Stato, ciò che è da imitare; di lì ciò che è da evitare, perché vergognoso all'inizio e vergognoso alla fine.
+#phi0914|Livio, Storia di Roma, prefazione 9
+qAd illa mihi pro se quisque acriter intendat animum, quae vita, qui mores fuerint, per quos viros quibusque artibus domi militiaeque et partum et auctum imperium sit.
+lpro se quisque: ciascuno per parte sua
+lintendo 3 (animum ad): rivolgere l'attenzione a
+lars, artis f.: (qui) mezzo, qualità
+lpario 3, peperi, partum: procurare, conquistare
+laugeo 2, auxi, auctum: accrescere
+hMihi è dativo etico: "ti prego". Intendat è congiuntivo esortativo.
+hIlla anticipa le interrogative indirette: quae vita, qui mores..., per quos viros....
+hDomi militiaeque: locativi, "in pace e in guerra".
+tA questo, vorrei, ciascuno per parte sua rivolga con impegno la mente: quale fu la vita, quali i costumi, per opera di quali uomini e con quali mezzi, in pace e in guerra, il dominio fu conquistato e accresciuto.
+#phi0631|Sallustio, La congiura di Catilina 1
+qOmnis homines, qui sese student praestare ceteris animalibus, summa ope niti decet, ne vitam silentio transeant veluti pecora, quae natura prona atque ventri oboedientia finxit.
+lpraesto 1 (+ dativo): essere superiore a
+lops, opis f.: forza, mezzo
+lnitor 3: sforzarsi
+lpronus, -a, -um: chino, rivolto a terra
+lfingo 3, finxi, fictum: plasmare
+hDecet è impersonale: costruisci decet omnis (= omnes) homines niti.
+hSumma ope è ablativo di mezzo o modo. Ne transeant è finale negativa.
+hQuae è oggetto di finxit, natura il soggetto; prona e oboedientia sono predicativi.
+tTutti gli uomini che aspirano a essere superiori agli altri animali devono sforzarsi con tutte le energie di non passare la vita sotto silenzio come le bestie, che la natura ha plasmato chine a terra e obbedienti al ventre.
+#phi0631|Sallustio, La congiura di Catilina 5
+qCorpus patiens inediae algoris vigiliae supra quam quoiquam credibile est. Animus audax subdolus varius, quoius rei lubet simulator ac dissimulator, alieni adpetens sui profusus, ardens in cupiditatibus; satis eloquentiae, sapientiae parum.
+linedia, -ae f.: digiuno
+lalgor, -oris m.: freddo
+lsubdolus, -a, -um: subdolo
+ladpetens, -entis (+ genitivo): avido di
+lprofusus, -a, -um (+ genitivo): che sperpera
+hÈ il ritratto di Catilina; sottintendi sempre erat.
+hQuoiquam = cuiquam; quoius rei lubet = cuiuslibet rei, "di qualunque cosa".
+hAlieni e sui sono neutri sostantivati: "dell'altrui... del suo". Satis e parum reggono il genitivo partitivo.
+tIl corpo sopportava il digiuno, il freddo, le veglie più di quanto chiunque possa credere. L'animo era temerario, subdolo, mutevole, capace di simulare e dissimulare qualunque cosa, avido dell'altrui, prodigo del suo, ardente nelle passioni; abbastanza eloquenza, poco senno.
+#phi1017|Seneca, Lettere a Lucilio 41, 3
+qSi tibi occurrerit vetustis arboribus et solitam altitudinem egressis frequens lucus et conspectum caeli ramorum aliorum alios protegentium summovens obtentu, illa proceritas silvae et secretum loci et admiratio umbrae in aperto tam densae atque continuae fidem tibi numinis faciet.
+loccurro 3: presentarsi davanti
+legredior 3, egressus sum: oltrepassare
+llucus, -i m.: bosco sacro
+lobtentus, -us m.: intreccio, copertura
+lsummoveo 2: togliere, allontanare
+lproceritas, -atis f.: altezza
+hIl soggetto della protasi è lucus, con gli attributi frequens (+ ablativo) e summovens, che regge conspectum caeli.
+hOrdina: obtentu ramorum aliorum alios protegentium, "per l'intreccio dei rami che si coprono l'un l'altro".
+hFidem facere alicui: "far credere a qualcuno"; numinis è genitivo oggettivo.
+tSe ti si presenterà un bosco sacro folto di alberi antichi, più alti del solito, che toglie la vista del cielo con l'intreccio dei rami che si coprono l'un l'altro, quell'altezza della selva, la solitudine del luogo e lo stupore per un'ombra così fitta e ininterrotta all'aperto ti faranno credere in una presenza divina.
+#phi1318|Plinio il Giovane, Lettere 6, 16
+qEquidem beatos puto, quibus deorum munere datum est aut facere scribenda aut scribere legenda, beatissimos vero quibus utrumque.
+lequidem: io per me
+lmunus, -eris n.: dono
+luterque, utraque, utrumque: l'uno e l'altro
+hSottintendi eos con beatos: "considero fortunati quelli ai quali...".
+hDatum est ha per soggetto gli infiniti facere e scribere.
+hScribenda e legenda sono gerundivi neutri sostantivati: "cose degne di essere scritte... lette".
+tIo per me considero fortunati quelli ai quali per dono degli dèi è stato concesso o di fare cose degne di essere scritte o di scrivere cose degne di essere lette, ma fortunatissimi quelli ai quali sono state concesse entrambe.
+#phi1351|Tacito, Annali 15, 44
+qErgo abolendo rumori Nero subdidit reos et quaesitissimis poenis adfecit quos per flagitia invisos vulgus Christianos appellabat.
+laboleo 2: far cessare, distruggere
+lsubdo 3, subdidi, subditum: mettere falsamente al posto
+lquaesitus, -a, -um: ricercato, raffinato
+ladficio 3 (poena): colpire con una pena
+lflagitium, -i n.: infamia
+linvisus, -a, -um: odiato
+hAbolendo rumori è dativo del gerundivo, con valore finale: "per far cessare la voce" (che l'incendio fosse voluto da lui).
+hOggetto di adfecit è (eos) quos... appellabat; Christianos è predicativo, invisos si riferisce a quos.
+hVulgus, neutro, è il soggetto di appellabat.
+tPerciò, per far cessare quella voce, Nerone inventò dei colpevoli e colpì con pene raffinatissime quelli che il volgo, odiandoli per le loro infamie, chiamava Cristiani.
+#phi1318|Plinio il Giovane, Lettere 1, 13
+qMagnum proventum poetarum annus hic attulit: toto mense Aprili nullus fere dies, quo non recitaret aliquis. Iuvat me quod vigent studia, proferunt se ingenia hominum et ostentant, tametsi ad audiendum pigre coitur.
+lproventus, -us m.: raccolto, abbondanza
+lfere: quasi
+liuvo 1: fare piacere
+lvigeo 2: essere in fiore
+ltametsi: sebbene
+lcoeo 4: riunirsi
+hCon nullus dies sottintendi fuit; quo non recitaret è relativa consecutiva: "in cui non...".
+hIuvat me quod: "mi fa piacere che", con l'indicativo.
+hCoitur è passivo impersonale: "ci si riunisce". Ad audiendum: gerundio finale.
+tQuest'anno ha portato un grande raccolto di poeti: in tutto il mese di aprile non c'è stato quasi giorno in cui qualcuno non desse una lettura pubblica. Mi fa piacere che gli studi fioriscano e che gli ingegni si facciano avanti e si mostrino, sebbene ci si raduni ad ascoltare di malavoglia.
